@@ -19,7 +19,7 @@ karakterler/
 |---|---|---|
 | Mr. Atom | `mr-atom/` | taslak (ses ID'si hazır, görünüş değişmez) |
 | Gıdık | `gidik/` | taslak, bilgi bekleniyor |
-| Mr. Konak | `mr-konak/` | taslak, Lumen oyunundaki tasarım bekleniyor |
+| Mr. Konak | `mr-konak/` | onaylı (LUMEN kartından), ses ID bekleniyor |
 
 ## Kurallar
 
