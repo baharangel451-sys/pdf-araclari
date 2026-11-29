@@ -556,6 +556,7 @@ body.simMode .screen#scr-raceSim,body.simMode .screen#scr-golden{padding-left:12
 <div id="topbar">
   <div id="brand"></div>
   <button class="tbtn hidden" id="tbBack" title="Bir adım geri"></button>
+  <button class="tbtn hidden" id="tbFwd" title="İleri: kaldığın yere dön"></button>
   <button class="tbtn" id="tbHome" title="Ana Menü"></button>
   <div id="scorebar"></div>
   <button class="tbtn hidden" id="tbNote" title="Nikola'nın Not Defteri"></button>
@@ -836,6 +837,17 @@ body.w3on #mapSide{background:var(--glass)}
 .nextBtn.rpl{min-height:40px!important;font-size:.82em!important}
 #coreBody.doneMode #stageCol,#coreBody.doneMode #sideCol>*:not(.nextBtn){filter:brightness(.55) saturate(.6);pointer-events:none;transition:filter .5s}
 body.inCore #brand{display:none}
+#coreViz{display:none!important}
+.introP{width:min(760px,100%);margin:auto;padding:18px 22px!important}
+.introP h3{margin:0 0 12px}
+.introL{list-style:none;margin:0 0 14px;padding:0;display:flex;flex-direction:column;gap:8px}
+.introL li{display:flex;align-items:center;gap:12px;padding:10px 14px;clip-path:var(--cutS);background:rgba(3,16,24,.85);box-shadow:inset 0 0 0 1px rgba(95,243,255,.25)}
+.introL li b{width:36px;height:36px;flex:none;display:grid;place-items:center;clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%);background:rgba(95,243,255,.15);color:var(--cyan);font-family:var(--hf)}
+.introL li div{display:flex;flex-direction:column}.introL li strong{font-family:var(--hf);letter-spacing:.04em}.introL li span{color:var(--muted);font-size:.88em}
+.introL li.dn b{background:var(--green);color:#032a1a}
+.introL li.on{background:rgba(95,243,255,.12);box-shadow:inset 0 0 0 1.5px var(--cyan)}
+.introL li.on b{background:var(--cyan);color:#032029}
+#introGo{display:flex;margin:0 auto}
 #tbBack svg{transform:scaleX(-1)}
 .key,#expQ .qcard h4 b,#expQ .qcard h4 u{display:inline-block;padding:0 7px;margin:1px 0;color:#2a1000;text-decoration:none;text-shadow:none;font-weight:800;
   background:linear-gradient(90deg,#ffe066,#ffb84a);clip-path:var(--cutS);box-shadow:0 0 12px rgba(255,200,80,.6)}
@@ -1306,7 +1318,7 @@ function copyCanvases(a,b){const ca=$$('canvas',a),cb=$$('canvas',b);ca.forEach(
 let curScreen='title';
 const Screens={};
 function show(id,arg){Voice.cancel();Narr.stop();Stage.stop();Race.stopTimer();Place.setHandler(null);Tesla.quiet();Story.stop();
- $$('.screen').forEach(s=>s.classList.remove('on'));curScreen=id;document.body.classList.toggle('inCore',id==='core');$('#tbBack').classList.toggle('hidden',id!=='core');const s=$('#scr-'+id);s.classList.add('on');$('#tbHome').classList.toggle('hidden',id==='title');
+ $$('.screen').forEach(s=>s.classList.remove('on'));curScreen=id;document.body.classList.toggle('inCore',id==='core');$('#tbBack').classList.toggle('hidden',id!=='core');if(id!=='core')$('#tbFwd').classList.add('hidden');const s=$('#scr-'+id);s.classList.add('on');$('#tbHome').classList.toggle('hidden',id==='title');
  W3.setMode(['title','story','map','cere','final','ending'].includes(id)?id:'off');
  document.body.classList.toggle('simMode',id==='raceSim'||id==='golden');
  if(Screens[id])Screens[id](arg);renderScore();}
@@ -1323,7 +1335,8 @@ function initTopbar(){
  $('#tbInput').innerHTML=icon('hand');$('#tbFull').innerHTML=icon('full');$('#tbSet').innerHTML=icon('gear');$('#nbClose').innerHTML=icon('x');$('#nbIcon').innerHTML=`<svg viewBox="0 0 24 24" width="34" height="34" style="color:#7a3a12">${IC.book}</svg>`;
  const sync=()=>{$('#tbMusic').classList.toggle('off',!S.set.music);$('#tbVoice').classList.toggle('off',!S.set.voice);};sync();
  $('#tbHome').addEventListener('click',()=>{sfx('click');show(S.storySeen?'map':'title');});
- $('#tbBack').innerHTML=icon('arrowR');$('#tbBack').addEventListener('click',()=>{sfx('click');if(curScreen!=='core')return;if(CUR.step>0)goStep(CUR.step-1);else show('map');});
+ $('#tbBack').innerHTML=icon('arrowR');$('#tbBack').addEventListener('click',()=>{sfx('click');if(curScreen!=='core')return;if(CUR.intro)show('map');else if(CUR.step>0)goStep(CUR.step-1);else coreIntro(CUR.core);});
+ $('#tbFwd').innerHTML=icon('arrowR');$('#tbFwd').addEventListener('click',()=>{sfx('click');if(curScreen!=='core'||CUR.intro)return;if(CUR.step<3&&stepUnlocked(CUR.core,CUR.step+1))goStep(CUR.step+1);});
  $('#tbMusic').addEventListener('click',()=>{S.set.music=S.set.music?0:1;save();sync();Audio_.resume();toast(S.set.music?'Müzik açık':'Müzik kapalı');});
  $('#tbVoice').addEventListener('click',()=>{S.set.voice=S.set.voice?0:1;save();sync();if(!S.set.voice)VoiceQ.stop();Audio_.applyMusic();toast(S.set.voice?'Tesla\'nın sesi açık':'Tesla\'nın sesi kapalı (altyazı devam eder)');});
  $('#tbInput').addEventListener('click',()=>{const m=['both','tap','drag'];S.set.input=m[(m.indexOf(S.set.input)+1)%3];save();Place.clear();
@@ -1717,15 +1730,24 @@ function openCore(c){CUR.core=c;if(W3.ok&&W3.mode==='map'&&!openCore.busy){openC
   setTimeout(()=>{$('#warp').style.setProperty('--wc',CORE_META[c].color);$('#warp').classList.add('on');},550);
   setTimeout(()=>{openCore.busy=false;show('core');setTimeout(()=>$('#warp').classList.remove('on'),80);},1050);return;}
  show('core');}
-Screens.core=()=>{const c=CUR.core,m=CORE_META[c];const first=S.cores[c].findIndex(v=>!v);CUR.step=first<0?0:first;CoreViz.show(c);renderCoreHead();goStep(CUR.step);};
+Screens.core=()=>{const c=CUR.core;CoreViz.show(c);coreIntro(c);};
+const STEP_DESC={1:['Tesla görevi anlatır.','Devreni kur, maddeleri test uçlarında dene.','Maddeleri iletken ve yalıtkan diye ayır.','Soruları cevapla.'],
+ 2:['Tesla görevi anlatır.','Tellerin uzunluğunu, kalınlığını ve cinsini karşılaştır.','Benzetmeleri doğru kavramla eşleştir.','Soruları cevapla.'],
+ 3:['Tesla görevi anlatır.','Reostayla ampulün parlaklığını ayarla.','Reosta ve direnç kavramlarını eşleştir.','Soruları cevapla.']};
+function coreIntro(c){Voice.cancel();VoiceQ.stop();Stage.stop();Place.setHandler(null);$('#coreBody').classList.remove('briefMode');if(W3.mode==='brief')W3.setMode('off');
+ CUR.intro=true;CUR.step=0;CUR.sub=0;renderCoreHead();const first=S.cores[c].findIndex(v=>!v),cur=first<0?0:first;
+ $('#stageCol').innerHTML=`<div class="panel introP"><h3>${icon('flask')} Bu çekirdek 4 bölümden oluşuyor</h3><ol class="introL">${STEP_NAMES.map((n,i)=>`<li class="${S.cores[c][i]?'dn':''} ${i===cur?'on':''}"><b>${S.cores[c][i]?'✓':i+1}</b><div><strong>${n}</strong><span>${STEP_DESC[c][i]}</span></div></li>`).join('')}</ol>
+  <button class="btn gr" id="introGo">${icon('play')} ${first>0?'Kaldığın Yerden Devam Et':'Göreve Başla'}</button></div>`;
+ $('#sideCol').innerHTML='';$('#introGo').addEventListener('click',()=>{sfx('click');goStep(cur);});}
 function renderCoreHead(){const c=CUR.core,m=CORE_META[c];
  $('#coreHead').innerHTML=`${CoreViz.ok?'':EMB[c]}<div class="chT"><h2>${c}. Çekirdek: ${m.name}</h2>
-  <div class="pbar"><div class="pbar-l"><span>${STEP_NAMES[CUR.step]}</span><span>Bölüm ${CUR.step+1}/4</span></div><div class="pbar-tr"><i id="pbarFill" style="width:${pbarPct()}%"></i></div></div></div>`;
+  <div class="pbar"><div class="pbar-l"><span>${CUR.intro?'Bölümler':STEP_NAMES[CUR.step]}</span><span>${CUR.intro?S.cores[c].filter(Boolean).length+'/4 tamamlandı':'Bölüm '+(CUR.step+1)+'/4'}</span></div><div class="pbar-tr"><i id="pbarFill" style="width:${pbarPct()}%"></i></div></div></div>`;
  CoreViz.setFill(S.cores[c].filter(Boolean).length/4);
+ $('#tbFwd').classList.toggle('hidden',!!CUR.intro||CUR.step>=3||!S.cores[c][CUR.step]);
  $$('#tabs .tab').forEach(b=>b.addEventListener('click',()=>{const i=+b.dataset.i;if(!stepUnlocked(c,i)){sfx('bad');b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake');Tesla.say('Bu bölüm kilitli. Önce önceki bölümü tamamlayın!');return;}sfx('click');goStep(i);}));}
-function pbarPct(){return Math.round((CUR.step+clamp(CUR.sub||0,0,1))/4*100);}
+function pbarPct(){if(CUR.intro)return Math.round(S.cores[CUR.core].filter(Boolean).length/4*100);return Math.round((CUR.step+clamp(CUR.sub||0,0,1))/4*100);}
 function subProg(f){CUR.sub=f;const e=$('#pbarFill');if(e)e.style.width=pbarPct()+'%';}
-function goStep(i){CUR.sub=0;Voice.cancel();VoiceQ.stop();Stage.stop();Place.setHandler(null);$('#coreBody').classList.remove('briefMode');if(W3.mode==='brief')W3.setMode('off');CUR.step=i;Prog.begin(CUR.core,i);renderCoreHead();const c=CUR.core;
+function goStep(i){CUR.sub=0;CUR.intro=false;Voice.cancel();VoiceQ.stop();Stage.stop();Place.setHandler(null);$('#coreBody').classList.remove('briefMode');if(W3.mode==='brief')W3.setMode('off');CUR.step=i;Prog.begin(CUR.core,i);renderCoreHead();const c=CUR.core;
  const fns=[stepBrief,[null,expC1,expC2,expC3][c],[null,matchC1,matchPairs,matchPairs][c],stepTest];fns[i](c);}
 function completeStep(c,i){const first=!S.cores[c][i];if(first){S.cores[c][i]=1;save();}const stars=Prog.finish(c,i);renderCoreHead();sfx('unlock');
  if(i===1){goStep(2);return;}
@@ -1931,7 +1953,7 @@ function expC3(c){const st={pos:.5,n:2,flow:new Flow(),br:0,broken:0,task:0,phas
    3) EŞLEŞTİRME
    ========================================================= */
 /* Yan panel: bireysel yıldız göstergesi + açıklama. Enerji, başlıktaki 3D çekirdek kabına akar. */
-function vizTarget(){return $('#coreViz')||$('#coreHead');}
+function vizTarget(){return $('.pbar')||$('#coreHead');}
 function sideReactor(c,extra=''){$('#sideCol').innerHTML=extra?`<div class="panel" style="padding:12px">${extra}</div>`:'';
  if(!CoreViz.ok){$('#sideCol').insertAdjacentHTML('beforeend',stageHTML());Stage.mount($('#sideCol .stageWrap'));const r=reactorDraw(c);Stage.start(r);return r;}
  return{charge:v=>CoreViz.partial(v)};}
