@@ -831,6 +831,7 @@ body.w3on #mapSide{background:var(--glass)}
 .pick{border:0;border-radius:0;clip-path:var(--cutS);background:rgba(232,250,255,.08);color:var(--cream);box-shadow:inset 0 0 0 1.5px rgba(95,243,255,.4)}
 .pick canvas,.pick .mi{border-radius:0;background:rgba(2,10,16,.8)}
 .pick.used::after{color:var(--green)}
+.nextBtn{order:-1;align-self:center;min-height:46px!important;padding:6px 22px!important;font-size:.92em!important;flex:none}
 /* seçilen malzeme: pirinç-sarısı dolgu + parlayan ikon (köşe kesiminde kırpılmaz) */
 .pick.sel{transform:translateY(-3px) scale(1.06);color:#2a1405;text-shadow:none;background:linear-gradient(90deg,#ffe6a8,#ffc35a 60%,#e8963a);
   box-shadow:inset 0 0 0 2px #fff3c4,inset 0 0 18px rgba(255,255,255,.6);animation:selP 1s ease-in-out infinite}
@@ -1719,6 +1720,7 @@ function subProg(f){CUR.sub=f;const e=$('#pbarFill');if(e)e.style.width=pbarPct(
 function goStep(i){CUR.sub=0;Voice.cancel();VoiceQ.stop();Stage.stop();Place.setHandler(null);$('#coreBody').classList.remove('briefMode');if(W3.mode==='brief')W3.setMode('off');CUR.step=i;Prog.begin(CUR.core,i);renderCoreHead();const c=CUR.core;
  const fns=[stepBrief,[null,expC1,expC2,expC3][c],[null,matchC1,matchPairs,matchPairs][c],stepTest];fns[i](c);}
 function completeStep(c,i){const first=!S.cores[c][i];if(first){S.cores[c][i]=1;save();}const stars=Prog.finish(c,i);renderCoreHead();sfx('unlock');
+ if(i===1){goStep(2);return;}
  if(stars)showStars(stars,i);
  const coreFirst=i===3&&!S.rewards[c];
  if(i<3||!coreFirst){const next=i<3?i+1:null;
@@ -1793,7 +1795,7 @@ function expC2(c){const done=new Set(S.nb.wire.map(r=>r.key));let si=C2ST.findIn
    <div id="c2msg">${st.msg||''}</div></div><div id="expQ"></div>
    <div class="panel" style="padding:12px;${st.phase>0?'display:none':''}"><h3 style="margin:0 0 8px">${icon('flask')} Tel Kutusu</h3><div class="tray" id="tray">${s.wires.map((w,i)=>`<div class="pick ${st.phase>0?'locked':''} ${(st.A===w||st.B===w)?'used':''}" data-w="${i}"><span class="wi" data-w="${i}"></span>${wireLabel(w)}</div>`).join('')}</div></div>
    <div class="panel" style="padding:12px">${stepsHTML(['Adil deney: iki teli seç','Tahmin et: Hangi ampul daha parlak?','Anahtarları kapat ve gözlemle'],st.phase)}</div>
-   <button class="btn big gr ${all?'pulse':''}" id="finC2" ${all?'':'disabled'}>${icon('check')} Deneyi Tamamla</button>`;
+   <button class="btn gr nextBtn ${all?'':'hidden'}" id="finC2">${icon('arrowR')} Sıradaki Bölüme Geç</button>`;
   $$('#tray .wi').forEach(sp=>{const cv=wireIcon(s.wires[+sp.dataset.w]);cv.style.width='44px';cv.style.height='44px';sp.replaceWith(cv);});
   $$('#c2tabs .btn').forEach(b=>b.addEventListener('click',()=>{if(st.phase===-1)return;sfx('click');st.si=+b.dataset.i;reset();}));
   $('#finC2').addEventListener('click',()=>{sfx('ok');completeStep(c,1);});
@@ -1878,7 +1880,7 @@ function expC3(c){const st={pos:.5,n:2,flow:new Flow(),br:0,broken:0,task:0,phas
     <div style="position:absolute;left:${1/1.6*100}%;width:${.3/1.6*100}%;top:0;bottom:0;background:#62e07a55"></div><div style="position:absolute;left:${1.32/1.6*100}%;right:0;top:0;bottom:0;background:#ff5a3c55"></div>
     <div id="bm" style="position:absolute;left:0;top:6px;height:8px;border-radius:4px;transition:width .15s"></div></div><div id="holdT" style="font-weight:800;color:var(--green);min-height:1.2em"></div></div>
    <div class="panel" style="padding:12px">${stepsHTML(TASKS.map(x=>x.t.replace(/<[^>]+>/g,'')),st.task)}</div><div id="expQ"></div>
-   ${st.task>=TASKS.length?`<button class="btn big gr pulse" id="finC3">${icon('check')} Deneyi Tamamla</button>`:''}`;
+   ${st.task>=TASKS.length?`<button class="btn gr nextBtn" id="finC3">${icon('arrowR')} Sıradaki Bölüme Geç</button>`:''}`;
   updGauge();updMeter();if(st.task>=TASKS.length){$('#finC3').addEventListener('click',()=>{sfx('ok');completeStep(c,1);});return;}
   const t=null,box=$('#expQ');
   if(T.kind==='pred'&&st.phase===0){const card=el('div','qcard');card.innerHTML=`<span class="tag">TAHMİN ET</span><h4>${T.t}</h4><div class="opts row">${['Artar','Azalır','Değişmez'].map(o=>`<button class="opt" data-p="${o}"><b>${o==='Artar'?'↑':o==='Azalır'?'↓':'='}</b>Parlaklık ${o.toLowerCase()}</button>`).join('')}</div>`;box.appendChild(card);
@@ -2544,7 +2546,7 @@ function expC1(c){
    <div class="panel" style="padding:12px;${st.phase>0?'display:none':''}"><h3 style="margin:0 0 8px">${icon('flask')} Malzeme Rafı</h3><div class="tray" id="tray">${MATS.map(m=>`<div class="pick ${st.tested.has(m.id)?'used':''} ${st.phase>0?'locked':''}" data-id="${m.id}"><span class="mi" data-ic="${m.id}"></span>${m.name}</div>`).join('')}</div>
    <p style="margin:.6em 0 0;color:var(--muted);font-size:.85em">En az 6 madde test et (en az 1 sıvı). Test edilen: ${st.tested.size}</p></div>
    <div class="panel" style="padding:12px">${stepsHTML(['Bir maddeyi test uçlarına yerleştir','Tahmin et: Ampul yanacak mı?','Anahtarı kapat ve gözlemle','Sonuç not defterine yazılır'],Math.max(0,st.phase))}</div>
-   <button class="btn big gr ${can?'pulse':''}" id="finC1" ${can?'':'disabled'}>${icon('check')} Deneyi Tamamla</button>
+   <button class="btn gr nextBtn ${can?'':'hidden'}" id="finC1">${icon('arrowR')} Sıradaki Bölüme Geç</button>
    <button class="btn dk" id="rebuildBtn" style="width:100%">${icon('replay')} Kabloları Sök ve Baştan Kur</button>`;
   $$('#tray .mi').forEach(s=>{const cv=matIcon(s.dataset.ic,88);cv.style.width='44px';cv.style.height='44px';s.replaceWith(cv);});
   $('#finC1').addEventListener('click',()=>{sfx('ok');completeStep(c,1);});
