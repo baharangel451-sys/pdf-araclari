@@ -421,6 +421,7 @@ body.w3on #mapSide{background:linear-gradient(160deg,#3a2416e0,#22140cdd)}
 .modeIc{width:90px;height:56px;fill:#45e6ff33;stroke:var(--cyan2);stroke-width:3}
 .simGrid{flex:1;width:100%;display:grid;gap:10px;min-height:0}
 body.simMode #tesla{display:none}
+body.inCore #tesla{pointer-events:auto;cursor:pointer}
 /* ---------- Aşama 8: final ve oyun sonu ---------- */
 body.w3on .screen#scr-final,body.w3on .screen#scr-ending{padding-left:18px}
 .finTitle{font-size:clamp(1.8em,4.4vw,3.4em);margin:0;text-align:center;text-shadow:0 4px 0 #000,0 0 30px #45e6ff;animation:subIn .6s both}
@@ -610,7 +611,7 @@ body.simMode .screen#scr-raceSim,body.simMode .screen#scr-golden{padding-left:12
 
 <!-- CORE -->
 <section class="screen" id="scr-core">
-  <div id="coreTop"><div id="coreViz" title="Çekirdek enerjisi"></div><div id="coreHead"></div><div id="tSay" class="hidden"></div></div>
+  <div id="coreTop"><div id="coreViz" title="Çekirdek enerjisi"></div><div id="coreHead"></div></div>
   <div id="coreBody">
     <div id="stageCol"></div>
     <div id="sideCol"></div>
@@ -1282,7 +1283,7 @@ function copyCanvases(a,b){const ca=$$('canvas',a),cb=$$('canvas',b);ca.forEach(
 let curScreen='title';
 const Screens={};
 function show(id,arg){Voice.cancel();Narr.stop();Stage.stop();Race.stopTimer();Place.setHandler(null);Tesla.quiet();Story.stop();
- $$('.screen').forEach(s=>s.classList.remove('on'));curScreen=id;const s=$('#scr-'+id);s.classList.add('on');$('#tbHome').classList.toggle('hidden',id==='title');
+ $$('.screen').forEach(s=>s.classList.remove('on'));curScreen=id;document.body.classList.toggle('inCore',id==='core');const s=$('#scr-'+id);s.classList.add('on');$('#tbHome').classList.toggle('hidden',id==='title');
  W3.setMode(['title','story','map','cere','final','ending'].includes(id)?id:'off');
  document.body.classList.toggle('simMode',id==='raceSim'||id==='golden');
  if(Screens[id])Screens[id](arg);renderScore();}
@@ -1700,7 +1701,7 @@ function renderCoreHead(){const c=CUR.core,m=CORE_META[c];
  $$('#tabs .tab').forEach(b=>b.addEventListener('click',()=>{const i=+b.dataset.i;if(!stepUnlocked(c,i)){sfx('bad');b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake');Tesla.say('Bu bölüm kilitli. Önce önceki bölümü tamamlayın!');return;}sfx('click');goStep(i);}));}
 function pbarPct(){return Math.round((CUR.step+clamp(CUR.sub||0,0,1))/4*100);}
 function subProg(f){CUR.sub=f;const e=$('#pbarFill');if(e)e.style.width=pbarPct()+'%';}
-function goStep(i){CUR.sub=0;$('#tSay').classList.add('hidden');Voice.cancel();VoiceQ.stop();Stage.stop();Place.setHandler(null);$('#coreBody').classList.remove('briefMode');if(W3.mode==='brief')W3.setMode('off');CUR.step=i;Prog.begin(CUR.core,i);renderCoreHead();const c=CUR.core;
+function goStep(i){CUR.sub=0;Voice.cancel();VoiceQ.stop();Stage.stop();Place.setHandler(null);$('#coreBody').classList.remove('briefMode');if(W3.mode==='brief')W3.setMode('off');CUR.step=i;Prog.begin(CUR.core,i);renderCoreHead();const c=CUR.core;
  const fns=[stepBrief,[null,expC1,expC2,expC3][c],[null,matchC1,matchPairs,matchPairs][c],stepTest];fns[i](c);}
 function completeStep(c,i){const first=!S.cores[c][i];if(first){S.cores[c][i]=1;save();}const stars=Prog.finish(c,i);renderCoreHead();sfx('unlock');
  if(stars)showStars(stars,i);
@@ -1770,11 +1771,11 @@ function expC2(c){const done=new Set(S.nb.wire.map(r=>r.key));let si=C2ST.findIn
  Stage.start((cx,t,dt)=>{stageBG(cx,'#20160f');st.flA.update(dt);st.flB.update(dt);st.bA+=(st.tA-st.bA)*Math.min(1,dt*3);st.bB+=(st.tB-st.bB)*Math.min(1,dt*3);
   c2Draw(cx,0,st.A,st.run?st.flA:null,st.bA,st.A?'A: '+wireLabel(st.A):'A Devresi',{lc:'#ffd27a'});c2Draw(cx,500,st.B,st.run?st.flB:null,st.bB,st.B?'B: '+wireLabel(st.B):'B Devresi',{lc:'#ffd27a'});
   cx.strokeStyle='#ffffff22';cx.lineWidth=3;cx.setLineDash([10,10]);cx.beginPath();cx.moveTo(500,20);cx.lineTo(500,500);cx.stroke();cx.setLineDash([]);});
- const sub=tx=>{$('#subtitle').innerHTML=`<span class="tx">${tx}</span>`;};
+ const sub=tx=>{st.msg=tx;const e=$('#c2msg');if(e)e.innerHTML=tx;};$('#subtitle').remove();
  const S2=()=>C2ST[st.si];
  const render=()=>{const s=S2();const all=C2ST.every(x=>S.nb.wire.some(r=>r.key===x.key));subProg(all&&st.phase!==0?1:(st.si+Math.max(0,st.phase)/4)/C2ST.length);
   $('#sideCol').innerHTML=`${teamBanner()}<div class="panel" style="padding:12px">
-   <b>Adil deney:</b> Her denemede yalnızca bir özellik değişir. Şimdi yalnızca <b style="color:var(--cyan2)">${s.vn}</b> farklı olan iki teli seç, A ve B devrelerine yerleştir.</div><div id="expQ"></div>
+   <div id="c2msg">${st.msg||''}</div></div><div id="expQ"></div>
    <div class="panel" style="padding:12px;${st.phase>0?'display:none':''}"><h3 style="margin:0 0 8px">${icon('flask')} Tel Kutusu</h3><div class="tray" id="tray">${s.wires.map((w,i)=>`<div class="pick ${st.phase>0?'locked':''} ${(st.A===w||st.B===w)?'used':''}" data-w="${i}"><span class="wi" data-w="${i}"></span>${wireLabel(w)}</div>`).join('')}</div></div>
    <div class="panel" style="padding:12px">${stepsHTML(['Adil deney: iki teli seç','Tahmin et: Hangi ampul daha parlak?','Anahtarları kapat ve gözlemle'],st.phase)}</div>
    <button class="btn big gr ${all?'pulse':''}" id="finC2" ${all?'':'disabled'}>${icon('check')} Deneyi Tamamla</button>`;
@@ -1784,11 +1785,11 @@ function expC2(c){const done=new Set(S.nb.wire.map(r=>r.key));let si=C2ST.findIn
   if(st.phase===1)pred();if(st.phase===2)$('#expQ').innerHTML=`<div class="qcard"><span class="tag">DENE</span><h4>Tahmininiz: <b>${st.pred==='E'?'Eşit':st.pred+' daha parlak'}</b></h4><button class="btn big cy pulse" id="runC2" style="width:100%">${icon('bolt')} Anahtarları Kapat</button></div>`,$('#runC2').addEventListener('click',run);
   if(st.phase===3)result();};
  const reset=()=>{st.A=st.B=null;st.phase=0;st.run=false;st.solved=false;st.tA=st.tB=0;st.flA.tg=st.flB.tg=0;$('#zA').classList.remove('full');$('#zB').classList.remove('full');Stuck.phase();render();
-  sub(`${st.si+1}. aşama (${S2().title}): Sadece ${S2().vn} farklı olan iki teli A ve B devrelerine yerleştirin.`);};
+  sub(`${st.si+1}. aşama (${S2().title}): Yalnızca <b style="color:var(--cyan2)">${S2().vn}</b> farklı olan iki teli A ve B devrelerine yerleştir.`);};
  const check=()=>{if(!st.A||!st.B)return;const d=diffKeys(st.A,st.B),k=S2().key;
   if(d.length===1&&d[0]===k){st.phase=1;sfx('ok');FX.burstAt($('.stageWrap'),'#7be36b',20);Tesla.say('Harika! Bu adil bir deney: sadece '+VNAME[k]+' değişiyor, diğer her şey aynı.',{speak:false});render();sub('Adil deney kuruldu! Şimdi tahmin edin.');}
   else{Stuck.miss();sfx('spark');FX.sparks($('.stageWrap'));let msg;if(d.length===0)msg='İki tel tamamen aynı! Karşılaştırma için '+VNAME[k]+' farklı olmalı.';else if(d.length>1)msg='Eyvah! Aynı anda '+d.map(x=>VNAME[x]).join(' ve ')+' değişti. Adil deneyde sadece bir değişken değişmeli!';else msg='Bu çift '+VNAME[d[0]]+' etkisini test eder. Biz şimdi '+VNAME[k]+' etkisini inceliyoruz!';
-   Tesla.say(msg,{speak:false,ms:4200});setTimeout(()=>{st.A=st.B=null;$('#zA').classList.remove('full');$('#zB').classList.remove('full');render();},900);}};
+   Tesla.say(msg,{speak:false,ms:4200});sub(msg);setTimeout(()=>{st.A=st.B=null;$('#zA').classList.remove('full');$('#zB').classList.remove('full');render();},900);}};
  const pred=()=>{const t=null;const box=$('#expQ');box.innerHTML='';const card=el('div','qcard');card.innerHTML=`<span class="tag">TAHMİN ET</span><h4>A: ${wireLabel(st.A)}<br>B: ${wireLabel(st.B)}<br>Hangi devredeki ampul daha parlak yanar?</h4>
    <div class="opts row"><button class="opt" data-p="A"><b>A</b>A Devresi</button><button class="opt" data-p="B"><b>B</b>B Devresi</button><button class="opt" data-p="E"><b>=</b>Eşit</button></div>`;box.appendChild(card);
   $$('.opt',card).forEach(b=>b.addEventListener('click',()=>{sfx('click');st.pred=b.dataset.p;st.phase=2;render();sub('Tahmin alındı! Anahtarları kapatıp akışı izleyin.');}));};
@@ -3200,11 +3201,15 @@ function init(){W3.init();Voice.init();Tesla.init();FX.init();BG.init();Place.in
  document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal();toggleNotebook(false);}});
  show('title');requestAnimationFrame(loop);}
 init();
-/* Çekirdek ekranında Tesla'nın sözleri deneyin üzerine binmez: başlık satırındaki kutuda kalır */
-(function(){const _say=Tesla.say;Tesla.say=function(text,o){const r=_say.call(this,text,o);
- if(curScreen==='core'){clearTimeout(this.hideT);this.bubble.classList.remove('on');const t=$('#tSay');
-  if(t){t.innerHTML=`${icon('voice')}<span class="tx">${text}</span>`;t.classList.remove('hidden');}}
- return r;};})();
+/* Çekirdek ekranında Tesla'nın sözleri ekrana yazılmaz (deneyin üzerine binmez).
+   Tesla'ya dokunulunca son cümlesini tekrar söyler. */
+(function(){const _say=Tesla.say,_line=Tesla.line;let last=null,replay=false;
+ Tesla.line=function(id,o={}){if(CLIP_TEXT[id])last={id,text:CLIP_TEXT[id]};return _line.call(this,id,o);};
+ Tesla.say=function(text,o){if(!replay&&(!last||last.text!==text))last={id:null,text};const r=_say.call(this,text,o);
+  if(curScreen==='core'&&!replay){clearTimeout(this.hideT);this.bubble.classList.remove('on');}return r;};
+ $('#tesla').addEventListener('click',()=>{if(curScreen!=='core'||!last)return;
+  if(last.id&&VoiceQ.clips[last.id]&&S.set.voice){_line.call(Tesla,last.id,{interrupt:true,noText:true});return;}
+  replay=true;_say.call(Tesla,last.text,{speak:false});replay=false;});})();
 </script>
 </body>
 </html>
