@@ -153,6 +153,9 @@ h1,h2,h3{margin:.2em 0;font-family:Georgia,"DejaVu Serif","Times New Roman",seri
 @keyframes subIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .ctrlRow{display:flex;gap:8px;flex-wrap:wrap}
 .ctrlRow .btn{min-height:52px;padding:6px 16px}
+.ctrlRow{justify-content:center}
+.ctrlRow .btn{flex:0 0 auto!important;min-height:40px!important;padding:4px 16px!important;font-size:.8em!important}
+.ctrlRow .btn svg{width:18px;height:18px}
 .sceneDots{display:flex;gap:8px;align-items:center}
 .sceneDots i{width:16px;height:16px;border-radius:50%;background:#0009;border:3px solid #000}
 .sceneDots i.on{background:var(--cyan);box-shadow:0 0 10px var(--cyan)}
@@ -833,6 +836,8 @@ body.w3on #mapSide{background:var(--glass)}
 .pick{border:0;border-radius:0;clip-path:var(--cutS);background:rgba(232,250,255,.08);color:var(--cream);box-shadow:inset 0 0 0 1.5px rgba(95,243,255,.4)}
 .pick canvas,.pick .mi{border-radius:0;background:rgba(2,10,16,.8)}
 .pick.used::after{color:var(--green)}
+.qcard.res-ok{box-shadow:inset 0 0 0 3px var(--green),inset 0 0 60px -12px rgba(77,255,176,.75)}
+.qcard.res-no{box-shadow:inset 0 0 0 3px var(--red),inset 0 0 60px -12px rgba(255,106,85,.75)}
 .nextBtn{order:-1;align-self:center;min-height:46px!important;padding:6px 22px!important;font-size:.92em!important;flex:none}
 .nextBtn.rpl{min-height:40px!important;font-size:.82em!important}
 #coreBody.doneMode #stageCol,#coreBody.doneMode #sideCol>*:not(.nextBtn){filter:brightness(.55) saturate(.6);pointer-events:none;transition:filter .5s}
@@ -1838,12 +1843,12 @@ function expC2(c){const done=new Set(S.nb.wire.map(r=>r.key));let si=C2ST.findIn
  const reset=()=>{st.A=st.B=null;st.phase=0;st.run=false;st.solved=false;st.tA=st.tB=0;st.flA.tg=st.flB.tg=0;$('#zA').classList.remove('full');$('#zB').classList.remove('full');Stuck.phase();render();
   sub(`${st.si+1}. aşama (${S2().title}): Yalnızca <b class="key">${S2().vn}</b> farklı olan iki teli A ve B devrelerine yerleştir.`);};
  const check=()=>{if(!st.A||!st.B)return;const d=diffKeys(st.A,st.B),k=S2().key;
-  if(d.length===1&&d[0]===k){st.phase=1;sfx('ok');FX.burstAt($('.stageWrap'),'#7be36b',20);Tesla.say('Harika! Bu adil bir deney: sadece '+VNAME[k]+' değişiyor, diğer her şey aynı.',{speak:false});render();sub('Adil deney kuruldu! Şimdi tahmin edin.');}
+  if(d.length===1&&d[0]===k){st.phase=1;sfx('ok');FX.burstAt($('.stageWrap'),'#7be36b',20);Tesla.say('Harika! Bu adil bir deney: sadece '+VNAME[k]+' değişiyor, diğer her şey aynı.',{speak:false});render();Tesla.say('Adil deney kuruldu! Şimdi tahmin et.',{speak:false});}
   else{Stuck.miss();sfx('spark');FX.sparks($('.stageWrap'));let msg;if(d.length===0)msg='İki tel tamamen aynı! Karşılaştırma için '+VNAME[k]+' farklı olmalı.';else if(d.length>1)msg='Eyvah! Aynı anda '+d.map(x=>VNAME[x]).join(' ve ')+' değişti. Adil deneyde sadece bir değişken değişmeli!';else msg='Bu çift '+VNAME[d[0]]+' etkisini test eder. Biz şimdi '+VNAME[k]+' etkisini inceliyoruz!';
    Tesla.say(msg,{speak:false,ms:4200});sub(msg);setTimeout(()=>{st.A=st.B=null;$('#zA').classList.remove('full');$('#zB').classList.remove('full');render();},900);}};
  const pred=()=>{const t=null;const box=$('#expQ');box.innerHTML='';const card=el('div','qcard');card.innerHTML=`<span class="tag">TAHMİN ET</span><h4>A: ${wireLabel(st.A)}<br>B: ${wireLabel(st.B)}<br>Hangi devredeki ampul daha parlak yanar?</h4>
    <div class="opts row"><button class="opt" data-p="A"><b>A</b>A Devresi</button><button class="opt" data-p="B"><b>B</b>B Devresi</button><button class="opt" data-p="E"><b>=</b>Eşit</button></div>`;box.appendChild(card);
-  $$('.opt',card).forEach(b=>b.addEventListener('click',()=>{sfx('click');st.pred=b.dataset.p;st.phase=2;render();sub('Tahmin alındı! Anahtarları kapatıp akışı izleyin.');}));};
+  $$('.opt',card).forEach(b=>b.addEventListener('click',()=>{sfx('click');st.pred=b.dataset.p;st.phase=2;render();Tesla.say('Tahmin alındı! Anahtarları kapatıp akışı izle.',{speak:false});}));};
  const run=()=>{if(st.phase!==2)return;st.phase=-1;sfx('hum');st.run=true;const bA=wireBright(st.A),bB=wireBright(st.B);/* karşılaştırma belirgin olsun: az dirençli teldeki ampul ışıl ışıl, diğeri çok sönük */const vA=bA>=bB?1.15:.1,vB=bB>bA?1.15:.1;st.tA=vA;st.tB=vB;st.flA.tg=vA>1?95:12;st.flB.tg=vB>1?95:12;
   setTimeout(()=>{const br=bA>bB?'A':'B';const ok=st.pred===br,t=null,s=S2();const hi=br==='A'?st.A:st.B,lo=br==='A'?st.B:st.A;
    const sent={len:'Diğer değişkenler aynıyken tel uzadıkça direnç artar, ampul sönükleşir.',area:'Diğer değişkenler aynıyken telin kesit alanı (kalınlığı) arttıkça direnç azalır, ampul parlaklaşır.',type:`Uzunluk ve kalınlık aynıyken iletkenin cinsi değişince direnç değişir: ${WTYPE[hi.type].n} telin direnci ${WTYPE[lo.type].n} telden azdır.`}[s.key];
@@ -1852,8 +1857,8 @@ function expC2(c){const done=new Set(S.nb.wire.map(r=>r.key));let si=C2ST.findIn
    else{Prog.hit(ok);if(ok){FX.burstAt($('.stageWrap'),'#7be36b',24);sfx('ok');Tesla.react(true);}else{Stuck.miss();sfx('spark');FX.sparks($('.stageWrap'));Tesla.react(false);}}
    st.lastOk=ok&&!st.solved;st.sent=sent;st.phase=3;render();},1800);};
  const result=()=>{const next=C2ST.findIndex(x=>!S.nb.wire.some(r=>r.key===x.key));const r=S.nb.wire.find(r=>r.key===S2().key);
-  $('#expQ').innerHTML=`<div class="qcard"><span class="tag">GÖZLEMLE</span><h4>${r.br} devresindeki ampul daha parlak!</h4><p style="margin:.3em 0;font-weight:700">${st.sent}</p><div class="fb ${st.lastOk?'ok':'no'}">${st.lastOk?'Tahmin doğru! Harika gözlem.':'Gözlem not defterine yazıldı.'}</div>
-   ${next>=0?`<button class="btn" id="nextSt" style="width:100%;margin-top:10px">${icon('arrowR')} Sonraki Aşama: ${C2ST[next].title}</button>`:''}</div>`;
+  $('#expQ').innerHTML=`<div class="qcard ${st.solved?'':st.lastOk?'res-ok':'res-no'}"><span class="tag">GÖZLEMLE</span><h4>${r.br} devresindeki ampul daha parlak!</h4><p style="margin:.3em 0;font-weight:700">${st.sent}</p>
+   ${next>=0?`<button class="btn gr pulse" id="nextSt" style="width:100%;margin-top:10px">${icon('arrowR')} Sonraki Aşama: ${C2ST[next].title}</button>`:''}</div>`;
   if(next>=0)$('#nextSt').addEventListener('click',()=>{sfx('click');st.si=next;reset();});};
  Place.setHandler((item,target)=>{if(st.phase!==0||!target.dataset.s)return;const w=S2().wires[+item.dataset.w];if(st.A===w||st.B===w)return;if(target.dataset.s==='A')st.A=w;else st.B=w;target.classList.add('full');sfx('click');render();check();});
  $('#rstBtn').addEventListener('click',()=>{if(st.phase===-1)return;sfx('click');reset();});
@@ -2620,10 +2625,10 @@ function expC1(c){
   const box=$('#expQ');
   if(st.phase===1){const m=MAT[st.mat];const card=el('div','qcard');card.innerHTML=`<span class="tag">TAHMİN ET</span><h4>Test uçlarında: <u>${m.name}</u>. Sence ampul ışık verecek mi?</h4>
     <div class="opts row"><button class="opt" data-p="1"><b>${icon('bulb')}</b>Yanar (İletken)</button><button class="opt" data-p="0"><b>${icon('x')}</b>Yanmaz (Yalıtkan)</button></div>`;box.appendChild(card);
-   $$('.opt',card).forEach(b=>b.addEventListener('click',()=>{sfx('click');st.pred=+b.dataset.p;st.phase=2;renderSide();sub('Tahmin alındı! Şimdi anahtarı kapat (anahtara veya butona dokun).');}));}
+   $$('.opt',card).forEach(b=>b.addEventListener('click',()=>{sfx('click');st.pred=+b.dataset.p;st.phase=2;renderSide();Tesla.say('Tahmin alındı! Şimdi anahtarı kapat.',{speak:false});}));}
   if(st.phase===2){box.innerHTML=`<div class="qcard"><span class="tag">DENE</span><h4>Tahminin: <b>${st.pred?'Yanar':'Yanmaz'}</b>. Anahtarı kapatıp gözlemle!</h4><button class="btn big cy pulse" id="closeSw" style="width:100%">${icon('bolt')} Anahtarı Kapat</button></div>`;$('#closeSw').addEventListener('click',()=>setSwitch(true));}
-  if(st.phase===3){const m=MAT[st.mat];box.innerHTML=`<div class="qcard ${st.lastOk?'okFlash':''}"><span class="tag">GÖZLEMLE</span><h4>${m.name}: <span class="${m.cond?'yes':'noo'}">${m.cond?'İLETKEN (ampul yandı)':'YALITKAN (ampul yanmadı)'}</span></h4>
-    <div class="fb ${st.lastOk?'ok':'no'}">${st.lastOk?'Tahmin doğru! Harika gözlem.':st.hadPred?'Tahmin farklıydı. Gözlem not defterine yazıldı.':'Tahmin yapılmadan denendi. Gözlem not defterine yazıldı.'}</div><p style="margin:.5em 0 0;font-weight:700">Anahtarı açıp kapatarak tekrar gözlemleyebilirsin.</p><button class="btn" id="nextMat" style="width:100%;margin-top:10px">${icon('replay')} Yeni Madde Dene</button></div>`;
+  if(st.phase===3){const m=MAT[st.mat];box.innerHTML=`<div class="qcard ${st.lastOk?'okFlash res-ok':st.hadPred?'res-no':''}"><span class="tag">GÖZLEMLE</span><h4>${m.name}: <span class="${m.cond?'yes':'noo'}">${m.cond?'İLETKEN (ampul yandı)':'YALITKAN (ampul yanmadı)'}</span></h4>
+    <p style="margin:.5em 0 0;font-weight:700">Anahtarı açıp kapatarak tekrar gözlemleyebilirsin.</p><button class="btn" id="nextMat" style="width:100%;margin-top:10px">${icon('replay')} Yeni Madde Dene</button></div>`;
    $('#nextMat').addEventListener('click',()=>{sfx('click');clearMat();renderSide();sub('Yeni bir maddeyi test uçlarına yerleştir.');});}};
  const goTest=()=>{st.stage='test';st.joined=false;clearMat();recompute();renderTerms();renderSide();Stuck.phase();sub('Raftan bir maddeyi test uçlarına yerleştir. Önce tahmin et, sonra dene!');Tesla.say('Şimdi maddeleri test etme zamanı! Önce tahmin, sonra deney.');};
  /* ---------- sıfırla ---------- */
