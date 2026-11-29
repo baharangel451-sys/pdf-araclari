@@ -924,6 +924,7 @@ body.w3on #world,body.wbg #world{display:block}
 #wStage{position:absolute;left:50%;top:50%;width:max(100vw,177.78vh);height:max(56.25vw,100vh);transform-origin:50% 50%;will-change:transform}
 #wStage .wbg{position:absolute;inset:0;background-position:center;background-size:cover;background-repeat:no-repeat;opacity:0;transition:opacity 1s ease}
 #wStage .wbg.on{opacity:1}
+#wObj{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 #wFx{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;mix-blend-mode:screen}
 #wTint{position:absolute;inset:0;pointer-events:none;mix-blend-mode:multiply;opacity:0;transition:opacity .6s}
 #wFlash{position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen;opacity:0;background:radial-gradient(ellipse at 55% 25%,rgba(160,240,255,.6),rgba(80,200,255,.12) 40%,transparent 70%)}
@@ -2121,11 +2122,40 @@ const W3={ok:true,mode:'off',t:0,scene:'atolye',state:{power:0,glitch:0,broken:1
   const sc=this.walk?this.walk.s:1;e.style.transform=`translate(${x.toFixed(1)}px,${y.toFixed(1)}px) scale(${sc.toFixed(3)})`;},
  /* yuvalar ve ödüller (normal karışım) */
  drawObj(t){const c=this.oc,W=this.W,H=this.H;c.clearRect(0,0,W,H);const sc=SCN[this.scene];if(!sc||!sc.slots)return;
+   if(this.scene==='atolye'&&['title','map','cere'].includes(this.mode))this.drawDamage(c,t);
   for(const k of [1,2,3]){const p=sc.slots[k],x=p[0]*W,y=p[1]*H,s=this.slots[k],col=CORE_META[k].color,on=!!S.installed[k];const R=H*.024;
    if(s.flash>0)s.flash=Math.max(0,s.flash-1/60*.7);
    c.save();c.globalCompositeOperation='lighter';const gr=R*(on?3.2:1.6)*(1+s.flash*1.5);const g=c.createRadialGradient(x,y,0,x,y,gr);
    g.addColorStop(0,on||s.flash>0?col+'ee':'rgba(255,120,60,.25)');g.addColorStop(1,'rgba(0,0,0,0)');c.globalAlpha=on?(.7+.3*Math.sin(t*3+k)):(.35+.3*s.flash+(this.state.broken&&Math.random()<.03?.5:0));c.fillStyle=g;c.fillRect(x-gr,y-gr,gr*2,gr*2);c.restore();
    if(on&&imgOk('r_odul'+k)){const im=img('r_odul'+k),hh=R*2.3,ww=hh*im.naturalWidth/im.naturalHeight;c.globalAlpha=1;c.drawImage(im,x-ww/2,y-hh/2+Math.sin(t*2+k)*R*.08,ww,hh);}}},
+ /* Makine hasarı: başta bozuk; her takılan çekirdek ödülü bir grup hasarı onarır */
+  drawDamage(c,t){const W=this.W,H=this.H,P=(x,y)=>[x*W,y*H],n=[1,2,3].filter(k=>S.installed[k]).length,d=1-n/3;
+   const sr=i=>{const v=Math.sin(i*127.1+311.7)*43758.5453;return v-Math.floor(v);};
+   c.save();
+   if(d>0){ // is ve kurum: makine gövdesi kararır
+    let [x,y]=P(.603,.44);let g=c.createRadialGradient(x,y,H*.02,x,y,H*.2);g.addColorStop(0,`rgba(12,7,4,${.5*d})`);g.addColorStop(.7,`rgba(12,7,4,${.32*d})`);g.addColorStop(1,'rgba(12,7,4,0)');
+    c.fillStyle=g;c.beginPath();c.ellipse(x,y,H*.12,H*.2,0,0,7);c.fill();
+    for(let i=0;i<7;i++){if(sr(i)>d+.15)continue;const [px,py]=P(.565+sr(i+9)*.08,.33+sr(i+19)*.22),r=H*(.012+sr(i+29)*.016); // pas lekeleri
+     const rg=c.createRadialGradient(px,py,0,px,py,r);rg.addColorStop(0,'rgba(120,52,18,.55)');rg.addColorStop(1,'rgba(90,40,14,0)');c.fillStyle=rg;c.beginPath();c.arc(px,py,r,0,7);c.fill();}}
+   // çatlaklar: her çekirdeğin kendi çatlağı, o ödül takılınca kapanır
+   const CR={1:[[.566,.36],[.574,.40],[.569,.44],[.579,.49],[.574,.53]],2:[[.592,.315],[.601,.335],[.596,.35],[.611,.37],[.606,.39]],3:[[.646,.41],[.639,.45],[.648,.49],[.641,.53],[.65,.565]]};
+   for(const k of [1,2,3]){if(S.installed[k])continue;const pts=CR[k].map(p=>P(p[0],p[1]));const hot=.45+.35*Math.sin(t*4+k*2)+(Math.random()<.04?.4:0);
+    c.lineJoin='round';c.lineCap='round';c.strokeStyle='rgba(0,0,0,.85)';c.lineWidth=H*.007;c.beginPath();pts.forEach((p,i)=>i?c.lineTo(p[0],p[1]):c.moveTo(p[0],p[1]));c.stroke();
+    c.globalCompositeOperation='lighter';c.strokeStyle=`rgba(255,120,40,${hot})`;c.lineWidth=H*.0025;c.stroke();c.globalCompositeOperation='source-over';
+    pts.slice(1,-1).forEach((p,i)=>{c.strokeStyle='rgba(0,0,0,.7)';c.lineWidth=H*.003;c.beginPath();c.moveTo(p[0],p[1]);c.lineTo(p[0]+(i%2?1:-1)*H*.018,p[1]+H*.012);c.stroke();});}
+   // kopuk kablo: iki çekirdek takılana kadar sarkar ve kıvılcım saçar
+   if(n<2){const [ax,ay]=P(.656,.40),sw=Math.sin(t*1.6)*H*.012,[ex,ey]=[ax+H*.035+sw,ay+H*.16];
+    c.strokeStyle='#120a06';c.lineWidth=H*.011;c.beginPath();c.moveTo(ax,ay);c.quadraticCurveTo(ax+H*.06,ay+H*.04,ex,ey);c.stroke();
+    c.strokeStyle='#8a2a1a';c.lineWidth=H*.006;c.stroke();c.fillStyle='#c98a3a';c.beginPath();c.arc(ex,ey,H*.005,0,7);c.fill();
+    if(Math.random()<.18){c.globalCompositeOperation='lighter';for(let i=0;i<5;i++){const a=rand(0,6.3),l=H*rand(.008,.025);c.strokeStyle=`rgba(255,${rand(170,240)|0},120,.9)`;c.lineWidth=1.6;c.beginPath();c.moveTo(ex,ey);c.lineTo(ex+Math.cos(a)*l,ey+Math.sin(a)*l);c.stroke();}c.globalCompositeOperation='source-over';}}
+   // gövdedeki göçük plaka: ilk çekirdekle düzelir
+   if(n<1){const [x,y]=P(.622,.5);c.fillStyle='rgba(20,12,8,.6)';c.beginPath();c.moveTo(x,y);c.lineTo(x+H*.03,y-H*.01);c.lineTo(x+H*.035,y+H*.03);c.lineTo(x+H*.005,y+H*.035);c.closePath();c.fill();
+    c.strokeStyle='rgba(200,130,70,.5)';c.lineWidth=1.5;c.stroke();}
+   // taban uyarı ışıkları: onarılmamış = yanıp sönen kırmızı, onarılmış = sabit yeşil
+   for(const k of [1,2,3]){const [x,y]=P(.575+(k-1)*.028,.585),on=!!S.installed[k],a=on?.9:(Math.sin(t*6+k)>0?1:.25);
+    c.globalCompositeOperation='lighter';const col=on?'77,255,140':'255,50,30';const g=c.createRadialGradient(x,y,0,x,y,H*.03);g.addColorStop(0,`rgba(${col},${.9*a})`);g.addColorStop(1,`rgba(${col},0)`);c.fillStyle=g;c.beginPath();c.arc(x,y,H*.03,0,7);c.fill();
+    c.globalCompositeOperation='source-over';c.fillStyle=`rgba(${col},${a})`;c.beginPath();c.arc(x,y,H*.006,0,7);c.fill();}
+   c.restore();},
  /* şimşek, ışıltı, toz, duman (ekran karışımı) */
  drawFx(t,dt){const c=this.fc,W=this.W,H=this.H,st=this.state,sc=SCN[this.scene];c.clearRect(0,0,W,H);if(!sc)return;c.globalCompositeOperation='lighter';
   const P=a=>[a[0]*W,a[1]*H];const pw=(this.scene==='atolye'||this.scene==='sabah')?st.power:1;
