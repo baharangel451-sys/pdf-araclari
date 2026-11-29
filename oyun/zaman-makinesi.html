@@ -770,6 +770,12 @@ body.w3on #mapSide{background:var(--glass)}
 
 /* ---------- çekirdek ekranı ---------- */
 #coreHead h2{font-size:1.25em}
+.chT{flex:1;min-width:0}
+.pbar{margin-top:6px;width:min(460px,100%)}
+.pbar-l{display:flex;justify-content:space-between;font-family:var(--hf);font-size:.68em;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.pbar-l span:first-child{color:var(--cyan2)}
+.pbar-tr{height:6px;margin-top:3px;background:rgba(0,0,0,.6);box-shadow:inset 0 0 0 1px var(--line);overflow:hidden}
+.pbar-tr i{display:block;height:100%;background:linear-gradient(90deg,#119fc4,#5ff3ff);box-shadow:0 0 8px var(--cyan);transition:width .6s}
 .tab{border:0;border-radius:0;clip-path:var(--cutS);background:rgba(3,16,24,.8);box-shadow:inset 0 0 0 1.5px rgba(95,243,255,.3);color:var(--muted);font-family:var(--hf);font-weight:700;letter-spacing:.04em}
 .tab b{border-radius:0;clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%)}
 .tab.on{color:#032029;background:linear-gradient(90deg,#8ff8ff,#2ccbe8);box-shadow:0 0 18px rgba(95,243,255,.5)}
@@ -1683,11 +1689,13 @@ function openCore(c){CUR.core=c;if(W3.ok&&W3.mode==='map'&&!openCore.busy){openC
  show('core');}
 Screens.core=()=>{const c=CUR.core,m=CORE_META[c];const first=S.cores[c].findIndex(v=>!v);CUR.step=first<0?0:first;CoreViz.show(c);renderCoreHead();goStep(CUR.step);};
 function renderCoreHead(){const c=CUR.core,m=CORE_META[c];
- $('#coreHead').innerHTML=`${CoreViz.ok?'':EMB[c]}<div><h2>${c}. Çekirdek: ${m.name}</h2><div style="color:var(--brass2);font-weight:800;font-size:.9em"><b>${icon('star')}</b> ${coreStars(c)}/9 yıldız</div></div><div id="tabs">${STEP_NAMES.map((n,i)=>{const dn=S.cores[c][i],un=stepUnlocked(c,i),st=S.stars[c][i];
-  return `<button class="tab ${i===CUR.step?'on':''} ${dn?'dn':''} ${un?'':'lk'}" data-i="${i}"><b>${dn?'✓':i+1}</b><span style="display:flex;flex-direction:column;line-height:1.05">${n}${i&&dn?`<small style="color:${i===CUR.step?'#7a3a12':'#ffd84a'};letter-spacing:1px">${starStr(st||0)}</small>`:''}</span>${un?'':icon('lock')}</button>`;}).join('')}</div>`;
+ $('#coreHead').innerHTML=`${CoreViz.ok?'':EMB[c]}<div class="chT"><h2>${c}. Çekirdek: ${m.name}</h2>
+  <div class="pbar"><div class="pbar-l"><span>${STEP_NAMES[CUR.step]}</span><span>Bölüm ${CUR.step+1}/4</span></div><div class="pbar-tr"><i id="pbarFill" style="width:${pbarPct()}%"></i></div></div></div>`;
  CoreViz.setFill(S.cores[c].filter(Boolean).length/4);
  $$('#tabs .tab').forEach(b=>b.addEventListener('click',()=>{const i=+b.dataset.i;if(!stepUnlocked(c,i)){sfx('bad');b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake');Tesla.say('Bu bölüm kilitli. Önce önceki bölümü tamamlayın!');return;}sfx('click');goStep(i);}));}
-function goStep(i){Voice.cancel();VoiceQ.stop();Stage.stop();Place.setHandler(null);$('#coreBody').classList.remove('briefMode');if(W3.mode==='brief')W3.setMode('off');CUR.step=i;Prog.begin(CUR.core,i);renderCoreHead();const c=CUR.core;
+function pbarPct(){return Math.round((CUR.step+clamp(CUR.sub||0,0,1))/4*100);}
+function subProg(f){CUR.sub=f;const e=$('#pbarFill');if(e)e.style.width=pbarPct()+'%';}
+function goStep(i){CUR.sub=0;Voice.cancel();VoiceQ.stop();Stage.stop();Place.setHandler(null);$('#coreBody').classList.remove('briefMode');if(W3.mode==='brief')W3.setMode('off');CUR.step=i;Prog.begin(CUR.core,i);renderCoreHead();const c=CUR.core;
  const fns=[stepBrief,[null,expC1,expC2,expC3][c],[null,matchC1,matchPairs,matchPairs][c],stepTest];fns[i](c);}
 function completeStep(c,i){const first=!S.cores[c][i];if(first){S.cores[c][i]=1;save();}const stars=Prog.finish(c,i);renderCoreHead();sfx('unlock');
  if(stars)showStars(stars,i);
@@ -1719,7 +1727,7 @@ const Prog={c:0,step:0,ok:0,tot:0,
  finish(c,i){if(i===0)return 0;const s=this.stars();S.stars[c][i]=Math.max(S.stars[c][i]||0,s);save();return s;}};
 function starStr(n,max=3){return '★'.repeat(n)+'☆'.repeat(max-n);}
 function coreStars(c){return S.stars[c].slice(1).reduce((a,b)=>a+(b||0),0);}
-function teamBanner(){if(CUR.step===0)return '';return `<div class="lbRow" id="starHud" style="--c:#ffd84a">${starHudInner()}</div>`;}
+function teamBanner(){return '';}
 function starHudInner(){const s=Prog.tot?Prog.stars():3;return `<span class="ic">${icon('star')}</span><div style="flex:1;text-align:left"><b style="color:var(--c)">${STEP_NAMES[CUR.step]} yıldızları: <span style="font-size:1.2em;letter-spacing:2px">${starStr(s)}</span></b>
  <div style="font-size:.78em;color:var(--muted)">İlk denemede doğru: ${Prog.ok}/${Prog.tot}${S.stars[CUR.core][CUR.step]?` · En iyi: ${starStr(S.stars[CUR.core][CUR.step])}`:''}</div></div>`;}
 function updateStarHud(){const h=$('#starHud');if(h)h.innerHTML=starHudInner();}
@@ -1759,8 +1767,8 @@ function expC2(c){const done=new Set(S.nb.wire.map(r=>r.key));let si=C2ST.findIn
   cx.strokeStyle='#ffffff22';cx.lineWidth=3;cx.setLineDash([10,10]);cx.beginPath();cx.moveTo(500,20);cx.lineTo(500,500);cx.stroke();cx.setLineDash([]);});
  const sub=tx=>{$('#subtitle').innerHTML=`<span class="tx">${tx}</span>`;};
  const S2=()=>C2ST[st.si];
- const render=()=>{const s=S2();const all=C2ST.every(x=>S.nb.wire.some(r=>r.key===x.key));
-  $('#sideCol').innerHTML=`${teamBanner()}<div class="panel" style="padding:12px"><div class="seg" id="c2tabs" style="margin-bottom:8px">${C2ST.map((x,i)=>`<button class="btn ${i===st.si?'sel':''}" data-i="${i}">${S.nb.wire.some(r=>r.key===x.key)?'✓ ':''}${i+1}. ${x.title}</button>`).join('')}</div>
+ const render=()=>{const s=S2();const all=C2ST.every(x=>S.nb.wire.some(r=>r.key===x.key));subProg(all&&st.phase!==0?1:(st.si+Math.max(0,st.phase)/4)/C2ST.length);
+  $('#sideCol').innerHTML=`${teamBanner()}<div class="panel" style="padding:12px">
    <b>Adil deney:</b> sadece <b style="color:var(--cyan2)">${s.vn}</b> farklı olan iki teli A ve B devrelerine yerleştirin.</div><div id="expQ"></div>
    <div class="panel" style="padding:12px;${st.phase>0?'display:none':''}"><h3 style="margin:0 0 8px">${icon('flask')} Tel Kutusu</h3><div class="tray" id="tray">${s.wires.map((w,i)=>`<div class="pick ${st.phase>0?'locked':''} ${(st.A===w||st.B===w)?'used':''}" data-w="${i}"><span class="wi" data-w="${i}"></span>${wireLabel(w)}</div>`).join('')}</div></div>
    <div class="panel" style="padding:12px">${stepsHTML(['Adil deney: iki teli seç','Tahmin et: Hangi ampul daha parlak?','Anahtarları kapat ve gözlemle'],st.phase)}</div>
@@ -1843,7 +1851,7 @@ function expC3(c){const st={pos:.5,n:2,flow:new Flow(),br:0,broken:0,task:0,phas
    <text x="100" y="92" text-anchor="middle" font-size="16" font-weight="900" fill="#ffd27a" font-family="Georgia">Direnç (Ω)</text></svg>`;
  const updGauge=()=>{const n=$('#needle');if(n){const k=(rheoR(st.pos)-.2)/3;n.style.transform=`rotate(${-80+160*k}deg)`;}};
  const updMeter=()=>{const m=$('#bm');if(!m)return;const b=rheoB(st.pos,st.n);m.style.width=clamp(b/1.6*100,0,100)+'%';m.style.background=b>1.32?'#ff5a3c':b>=1?'#62e07a':'#ffd84a';const h=$('#holdT');if(h)h.textContent=st.hold>0?('Yeşil bölgede: '+st.hold.toFixed(1)+' sn'):'';};
- const render=()=>{const T=TASKS[st.task];
+ const render=()=>{const T=TASKS[st.task];subProg(st.task/TASKS.length);
   $('#sideCol').innerHTML=`${teamBanner()}<div class="panel" style="padding:12px"><h3 style="margin:0 0 6px">${icon('clock')} Direnç Kadranı</h3>${gauge()}
    <div style="margin-top:8px;font-weight:800;font-size:.85em">Ampul zorlanma göstergesi</div><div style="position:relative;height:26px;border:3px solid #000;border-radius:12px;background:#0008;overflow:hidden">
     <div style="position:absolute;left:${1/1.6*100}%;width:${.3/1.6*100}%;top:0;bottom:0;background:#62e07a55"></div><div style="position:absolute;left:${1.32/1.6*100}%;right:0;top:0;bottom:0;background:#ff5a3c55"></div>
@@ -1903,7 +1911,7 @@ function matchC1(c){const items=shuffle([['Altın yüzük',1],['Nikel tel',1],['
   <div class="bins"><div class="bin drop" data-v="1" style="--bc:#45e6ff"><svg class="binIcon" viewBox="0 0 24 24" style="color:#ffd84a;filter:drop-shadow(0 0 10px #ffd84a)">${IC.bulb}</svg><h3>İLETKEN</h3><small>Ampul yanar</small><div class="got"></div></div>
   <div class="bin drop" data-v="0" style="--bc:#ff9a4a"><svg class="binIcon" viewBox="0 0 24 24" style="color:#5a4a3a">${IC.bulb}</svg><h3>YALITKAN</h3><small>Ampul yanmaz</small><div class="got"></div></div></div>`;
  Place.setHandler((item,bin)=>{if(!bin.classList.contains('bin'))return;const it=items[+item.dataset.i],t=null;
-  if(+bin.dataset.v===it[1]){item.classList.add('used');$('.got',bin).insertAdjacentHTML('beforeend',`<span>${it[0]}</span>`);ok++;Prog.hit(!missed.has(item.dataset.i),bin);sfx('ok');r.charge(ok/items.length);FX.flow(bin,vizTarget(),CORE_META[c].color,18);
+  if(+bin.dataset.v===it[1]){item.classList.add('used');$('.got',bin).insertAdjacentHTML('beforeend',`<span>${it[0]}</span>`);ok++;subProg(ok/items.length);Prog.hit(!missed.has(item.dataset.i),bin);sfx('ok');r.charge(ok/items.length);FX.flow(bin,vizTarget(),CORE_META[c].color,18);
    if(ok===items.length){Tesla.say('Tüm maddeler doğru yerde! Çekirdek enerjisi doldu!',{mood:'jump'});setTimeout(()=>completeStep(c,2),900);}else Tesla.say(pick(QUIP_OK),{speak:false,ms:1800});}
   else{missed.add(item.dataset.i);item.classList.remove('shake');void item.offsetWidth;item.classList.add('shake');FX.sparks(item);sfx('spark');Tesla.say(`${pick(QUIP_NO)} ${it[0]} ${it[1]?'elektriği iletir.':'elektriği iletmez.'}`,{speak:false,ms:3000});}
   updateStarHud();});
@@ -1915,7 +1923,7 @@ function matchPairs(c){const P=PAIRS[c];const L=shuffle(P.map((p,i)=>i)),R=shuff
  $('#stageCol').innerHTML=`<div class="panel" style="width:100%"><h3 style="margin-top:0">${icon('swap')} Eşleştirme: ${c===2?'Benzetme ve değişkenler':'Reosta ve direnç'}</h3>
   <div class="mcols"><div class="mcol">${L.map(i=>`<div class="pick mL" data-i="${i}">${P[i][0]}</div>`).join('')}</div><div class="mcol">${R.map(i=>`<div class="mR drop" data-i="${i}">${P[i][1]}</div>`).join('')}</div></div></div>`;
  Place.setHandler((item,tg)=>{if(!tg.classList.contains('mR')||tg.classList.contains('ok'))return;const t=null;
-  if(item.dataset.i===tg.dataset.i){item.classList.add('used','ok');tg.classList.add('ok');tg.insertAdjacentHTML('beforeend',`<span class="lab">✓</span>`);ok++;Prog.hit(!missed.has(item.dataset.i),tg);sfx('ok');r.charge(ok/P.length);FX.flow(tg,vizTarget(),CORE_META[c].color,18);
+  if(item.dataset.i===tg.dataset.i){item.classList.add('used','ok');tg.classList.add('ok');tg.insertAdjacentHTML('beforeend',`<span class="lab">✓</span>`);ok++;subProg(ok/P.length);Prog.hit(!missed.has(item.dataset.i),tg);sfx('ok');r.charge(ok/P.length);FX.flow(tg,vizTarget(),CORE_META[c].color,18);
    if(ok===P.length){Tesla.say('Bütün eşleşmeler doğru! Çekirdek enerjisi doldu!',{mood:'jump'});setTimeout(()=>completeStep(c,2),900);}}
   else{missed.add(item.dataset.i);tg.classList.remove('shake');void tg.offsetWidth;tg.classList.add('shake');FX.sparks(tg);sfx('spark');Tesla.say(pick(QUIP_NO),{speak:false,ms:2200});}
   updateStarHud();});
@@ -1941,7 +1949,7 @@ const CTEST={
  {q:'Ampulü daha parlak yakmak isteyen öğrenci reostada ne yapmalıdır?',o:['Elektriğin geçtiği direnç telini kısaltmalı','Elektriğin geçtiği direnç telini uzatmalı','Pili çıkarmalı','Anahtarı açmalı'],a:0,e:'Tel kısalınca direnç azalır, ampul parlaklaşır.'},
  {q:'Ω sembolü neyi gösterir?',o:['Pil sayısını','Ampulün parlaklığını','Direncin birimi olan ohm\'u','Telin uzunluğunu'],a:2,e:'Ω, direncin birimi olan ohm\'un sembolüdür.'}]};
 function stepTest(c){const Q=CTEST[c];let qi=0;const r=sideReactor(c,'<b>Soruları sırayla cevapla.</b> Yanlış cevapta tekrar deneyebilirsin. İlk denemede doğru cevaplar yıldız kazandırır.');
- const showQ=()=>{const t=null;$('#stageCol').innerHTML=`<div style="width:100%;max-width:900px"><div id="qHost"></div></div>`;
+ const showQ=()=>{const t=null;subProg(qi/Q.length);$('#stageCol').innerHTML=`<div style="width:100%;max-width:900px"><div id="qHost"></div></div>`;
   const card=qCard($('#qHost'),Q[qi],{tagText:`Soru ${qi+1}/${Q.length}`,onRight:(tries,cd)=>{Prog.hit(tries===1,cd);r.charge((qi+1)/Q.length);FX.flow(cd,vizTarget(),CORE_META[c].color,22);
     const b=el('button','btn big cy',qi<Q.length-1?icon('arrowR')+' Sonraki Soru':icon('check')+' Testi Bitir');b.style.marginTop='12px';b.style.width='100%';cd.appendChild(b);
     b.addEventListener('click',()=>{sfx('click');updateStarHud();qi++;if(qi<Q.length)showQ();else completeStep(c,3);});}});
@@ -2498,6 +2506,7 @@ function expC1(c){
  /* ---------- yan panel ---------- */
  const renderSide=()=>{_renderSide();const rb=$('#rebuildBtn');if(rb)rb.onclick=rebuild;};
  const _renderSide=()=>{const side=$('#sideCol');
+  subProg(st.stage==='build'?0:st.stage==='check'?.2:.2+.8*Math.min(6,st.tested.size)/6);
   if(st.stage==='build'){side.innerHTML=`${teamBanner()}<div class="qcard"><span class="tag">1. ADIM · DEVREYİ KUR</span><h4>Pil, anahtar, ampul ve iki test ucunu <u>4 kabloyla</u> tek bir halka olacak şekilde bağla.</h4>
     <p style="margin:.2em 0 .5em;font-weight:700">Bir uca dokun, sonra bağlanacak diğer uca dokun (ya da uçtan uca sürükle). Bağlı bir uca dokunursan kablo sökülür.</p>
     <div class="cabCount">${[0,1,2,3].map(i=>`<i class="${i<st.cables.length?'on':''}"></i>`).join('')}<b>Kablolar: ${st.cables.length}/4</b></div></div>
