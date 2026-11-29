@@ -487,7 +487,7 @@ body.simMode .screen#scr-raceSim,body.simMode .screen#scr-golden{padding-left:12
   #subtitle{font-size:.95em;min-height:64px}
   .ctrlRow .btn{flex:1;min-width:0;font-size:.85em;padding:6px 8px}
 }
-@media (max-width:760px){#brand span{display:none}.tbtn{width:44px;height:44px}.tbtn svg{width:24px;height:24px}#topbar{gap:6px;padding:0 6px}#tbFull{display:none}}
+@media (max-width:760px){#brand span{display:none}.tbtn{width:44px;height:44px}.tbtn svg{width:24px;height:24px}#topbar{gap:6px;padding:0 6px}}
 /* dikey ekran (telefon/tablet): makine üstte, kartlar altta */
 @media (orientation:portrait){
   body.w3on #mapWrap{display:flex;flex-direction:column;justify-content:flex-start;gap:8px;overflow:auto;padding-top:27vh}
@@ -550,7 +550,7 @@ body.simMode .screen#scr-raceSim,body.simMode .screen#scr-golden{padding-left:12
   <button class="tbtn hidden" id="tbMusic" title="Müzik Aç/Kapat"></button>
   <button class="tbtn hidden" id="tbVoice" title="Sesli Anlatım Aç/Kapat"></button>
   <button class="tbtn hidden" id="tbInput" title="Etkileşim Modu"></button>
-  <button class="tbtn hidden" id="tbFull" title="Tam Ekran"></button>
+  <button class="tbtn" id="tbFull" title="Tam Ekran"></button>
   <button class="tbtn" id="tbSet" title="Ayarlar"></button>
 </div>
 
@@ -564,7 +564,7 @@ body.simMode .screen#scr-raceSim,body.simMode .screen#scr-golden{padding-left:12
     <button class="btn dk hidden" id="btnStory"></button>
     <button class="btn cy hidden" id="btnRaceMenu"></button>
     <button class="btn dk hidden" id="btnReportMenu"></button>
-    <button class="btn dk" id="btnSetMenu"></button>
+    <button class="btn dk hidden" id="btnSetMenu"></button>
   </div>
 </section>
 
@@ -1320,8 +1320,7 @@ function openSettings(){sfx('click');
    ${S.storySeen?`<button class="btn dk" id="stStory">${icon('replay')} Hikâyeyi İzle</button>`:''}
    <button class="btn cy" id="stRace">${icon('trophy')} Takım Yarışı</button>
    <button class="btn dk" id="stReport">${icon('book')} Gözlem Karnesi</button>
-   <button class="btn dk" id="stNote">${icon('book')} Not Defteri</button>
-   <button class="btn dk" id="stFull">${icon('full')} Tam Ekran</button></div>
+   <button class="btn dk" id="stNote">${icon('book')} Not Defteri</button></div>
   <p style="color:var(--muted);font-size:.85em">Konuşmalar oyuna gömülü kayıtlı seslerdir; internet gerekmez. Kayıtlı olmayan mesajlar yalnızca altyazı olarak gösterilir.</p>
   <h3>Öğretmen Seçenekleri</h3>
   <div class="menu" style="justify-content:flex-start">
@@ -1336,7 +1335,6 @@ function openSettings(){sfx('click');
   $('#stRace',box).addEventListener('click',()=>{closeModal();$('#btnRaceMenu').click();});
   $('#stReport',box).addEventListener('click',()=>{closeModal();$('#btnReportMenu').click();});
   $('#stNote',box).addEventListener('click',()=>{closeModal();$('#tbNote').click();});
-  $('#stFull',box).addEventListener('click',()=>{closeModal();$('#tbFull').click();});
   $$('.volR',box).forEach(r=>r.addEventListener('input',()=>{S.set[r.dataset.k]=r.value/100;save();Audio_.resume();Audio_.applyMusic();VoiceQ.setVolume();}));
   $('#stVoiceTest',box).addEventListener('click',()=>{Audio_.resume();Tesla.react(true);});
   $('#stSfxTest',box).addEventListener('click',()=>{Audio_.resume();sfx('ok');});
