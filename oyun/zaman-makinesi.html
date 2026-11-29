@@ -422,6 +422,16 @@ body.w3on #mapSide{background:linear-gradient(160deg,#3a2416e0,#22140cdd)}
 .simGrid{flex:1;width:100%;display:grid;gap:10px;min-height:0}
 body.simMode #tesla{display:none}
 body.inCore #tesla{pointer-events:auto;cursor:pointer}
+#tAv{display:none}
+/* küçük ekranlarda Tesla çekirdek ekranında başlığa taşınır: düğmelerin üstüne binmez */
+@media (max-width:760px),(orientation:landscape) and (max-height:520px){
+ body.inCore #tesla{display:none}
+ #coreTop{flex-wrap:nowrap!important}
+ #tAv{display:block;flex:none;width:50px;height:62px;padding:0;border:0;cursor:pointer;background:rgba(6,26,38,.8);clip-path:var(--cutS);box-shadow:inset 0 0 0 1.5px var(--line)}
+ #tAv i{display:block;width:100%;height:100%;background-size:contain;background-position:center bottom;background-repeat:no-repeat}
+ #tAv:active{transform:scale(.94)}
+ body.inCore #bubble{left:10px;right:10px;bottom:10px;top:auto;max-width:none}
+}
 /* ---------- Aşama 8: final ve oyun sonu ---------- */
 body.w3on .screen#scr-final,body.w3on .screen#scr-ending{padding-left:18px}
 .finTitle{font-size:clamp(1.8em,4.4vw,3.4em);margin:0;text-align:center;text-shadow:0 4px 0 #000,0 0 30px #45e6ff;animation:subIn .6s both}
@@ -611,7 +621,7 @@ body.simMode .screen#scr-raceSim,body.simMode .screen#scr-golden{padding-left:12
 
 <!-- CORE -->
 <section class="screen" id="scr-core">
-  <div id="coreTop"><div id="coreViz" title="Çekirdek enerjisi"></div><div id="coreHead"></div></div>
+  <div id="coreTop"><div id="coreViz" title="Çekirdek enerjisi"></div><div id="coreHead"></div><button id="tAv" title="Tesla: son cümleyi tekrar söyle" aria-label="Tesla"><i class="im-t_bekle"></i></button></div>
   <div id="coreBody">
     <div id="stageCol"></div>
     <div id="sideCol"></div>
@@ -3212,9 +3222,10 @@ init();
  Tesla.line=function(id,o={}){if(CLIP_TEXT[id])last={id,text:CLIP_TEXT[id]};return _line.call(this,id,o);};
  Tesla.say=function(text,o){if(!replay&&(!last||last.text!==text))last={id:null,text};const r=_say.call(this,text,o);
   if(curScreen==='core'&&!replay){clearTimeout(this.hideT);this.bubble.classList.remove('on');}return r;};
- $('#tesla').addEventListener('click',()=>{if(curScreen!=='core'||!last)return;
+ Tesla.replay=()=>{if(curScreen!=='core'||!last)return;
   if(last.id&&VoiceQ.clips[last.id]&&S.set.voice){_line.call(Tesla,last.id,{interrupt:true,noText:true});return;}
-  replay=true;_say.call(Tesla,last.text,{speak:false});replay=false;});})();
+  replay=true;_say.call(Tesla,last.text,{speak:false});replay=false;};
+ $('#tesla').addEventListener('click',Tesla.replay);$('#tAv').addEventListener('click',Tesla.replay);})();
 </script>
 </body>
 </html>
