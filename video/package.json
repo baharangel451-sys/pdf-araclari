@@ -1,0 +1,9 @@
+{
+  "name": "meb-fen-video",
+  "private": true,
+  "type": "module",
+  "description": "MEB Fen Bilimleri 3B egitim videolari: Blender varliklari + Three.js sahneleri + deterministik kare isleme",
+  "dependencies": {
+    "three": "^0.170.0"
+  }
+}

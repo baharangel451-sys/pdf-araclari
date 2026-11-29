@@ -1,3 +1,10 @@
 node_modules/
 .cache/
 cikti/
+video/node_modules/
+video/ortak/modeller/
+video/_perf.mjs
+video/test-perf.html
+video/**/kareler/
+video/**/ses/katmanlar/
+video/**/ses/karisim.wav

@@ -1,0 +1,14 @@
+{
+  "ses": {"model": "tr_TR-fahrettin-medium", "hiz": 1.12, "perde_hz": 126, "formant": 1.0, "aralik": 1.4, "uzat": 1.08},
+  "satirlar": [
+    {"id": "s1", "sahne": 1, "metin": "Doğada birbirinden farklı binlerce canlı yaşadığını biliyor muydunuz?"},
+    {"id": "s2a", "sahne": 2, "metin": "Bir bölgede yaşayan canlı türlerinin çeşitliliğine, biyoçeşitlilik denir."},
+    {"id": "s2b", "sahne": 2, "metin": "Ağaçlar, çiçekler, kuşlar, böcekler, mantarlar ve sudaki canlılar. Her biri kendi yaşam alanında yaşar."},
+    {"id": "s3a", "sahne": 3, "metin": "Arı, nektar toplarken polenleri çiçekten çiçeğe taşır. Böylece meyve ve tohum oluşur."},
+    {"id": "s3b", "sahne": 3, "metin": "Kuşlar meyveleri yer ve tohumları uzaklara yayar."},
+    {"id": "s3c", "sahne": 3, "metin": "Mantarlar ise ölü yaprakları ayrıştırır. Maddeler yeniden toprağa karışır."},
+    {"id": "s4a", "sahne": 4, "metin": "Bir örnek düşünelim. Bu ormanda tozlaşmayı sağlayan böcekler çok azalırsa ne olur?"},
+    {"id": "s4b", "sahne": 4, "metin": "Daha az çiçek tozlaşır, daha az meyve oluşur. Bu meyvelerle beslenen canlılar da etkilenebilir."},
+    {"id": "s5", "sahne": 5, "metin": "Şimdi düşünün: Bir canlı türünün yok olması, başka canlıların yaşamını nasıl etkileyebilir?"}
+  ]
+}

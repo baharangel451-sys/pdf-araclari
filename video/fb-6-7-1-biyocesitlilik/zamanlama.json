@@ -1,0 +1,26 @@
+{
+  "baslik": "Doğanın Gizli Dengesi",
+  "kazanim": "FB.6.7.1. Biyoçeşitliliğin doğal yaşam için önemini sorgulayabilme",
+  "sure": 60,
+  "fps": 30,
+  "genislik": 1920,
+  "yukseklik": 1080,
+  "sahneler": [
+    {"no": 1, "ad": "Gizemli Orman", "bas": 0, "son": 10},
+    {"no": 2, "ad": "Biyoçeşitlilik Nedir?", "bas": 10, "son": 22},
+    {"no": 3, "ad": "Gizli Bağlantı", "bas": 22, "son": 38},
+    {"no": 4, "ad": "Bir Tür Azalınca", "bas": 38, "son": 52},
+    {"no": 5, "ad": "Büyük Soru", "bas": 52, "son": 60}
+  ],
+  "anlatim": [
+    {"id": "s1", "bas": 5.45},
+    {"id": "s2a", "bas": 10.3},
+    {"id": "s2b", "bas": 15.0},
+    {"id": "s3a", "bas": 22.5},
+    {"id": "s3b", "bas": 28.6},
+    {"id": "s3c", "bas": 32.6},
+    {"id": "s4a", "bas": 38.5},
+    {"id": "s4b", "bas": 44.4},
+    {"id": "s5", "bas": 52.4}
+  ]
+}
