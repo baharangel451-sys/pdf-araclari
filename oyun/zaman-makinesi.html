@@ -864,6 +864,11 @@ body.w3on #mapSide{background:var(--glass)}
 /* bölümler ekranı */
 .introP{font-size:clamp(1em,2.1vh,1.6em);width:min(1000px,100%)!important;flex:none!important;margin:auto!important}.introL li{padding:clamp(10px,1.6vh,18px) 16px}
 .underQ{width:100%}
+#coreBody.exp.tall{overflow-y:auto!important;align-items:flex-start}
+#coreBody.exp.tall #sideCol{overflow:visible!important}
+#coreBody.exp.tall #sideCol>.panel{flex:none!important}
+.pick.sel{animation:none!important}
+@media (max-width:1000px),(orientation:portrait){#coreBody:not(.stack):not(.briefMode){flex-direction:column;overflow-y:auto!important;justify-content:flex-start}#coreBody:not(.stack):not(.briefMode) #stageCol{flex:none!important}#coreBody:not(.stack):not(.briefMode) #sideCol{flex:none!important;width:100%!important;max-width:none!important;min-width:0!important;height:auto!important;overflow:visible!important}}
 #coreBody.stack #stageCol{justify-content:safe center!important}
 @media (orientation:landscape) and (max-height:520px){#coreBody.stack{overflow-y:auto!important;align-items:stretch}#coreBody.stack #stageCol{flex:none}}
 /* görsel sorunun üstünde, boşluksuz */
@@ -900,9 +905,9 @@ body.testOn #coreBody.stack #stageCol{max-width:1500px}
 #coreBody[data-cs="3-1"] #sideCol .step.dn{opacity:.42;filter:saturate(.4)}
 /* Şimdi yapılacak iş: diğerlerinden belirgin, yumuşak nabız */
 @keyframes doP{0%,100%{filter:brightness(1)}50%{filter:brightness(1.22)}}
-.btn.doNow{background:linear-gradient(90deg,#fff0b0,#ffcf4a 60%,#f0a52a)!important;color:#2a1405!important;text-shadow:none!important;box-shadow:inset 0 0 0 2px #fff6d0,0 0 0 0 transparent!important;animation:doP 1.6s ease-in-out infinite}
+.btn.doNow{background:linear-gradient(90deg,#fff0b0,#ffcf4a 60%,#f0a52a)!important;color:#2a1405!important;text-shadow:none!important;box-shadow:inset 0 0 0 2px #fff6d0!important}
 .btn.doNow svg{filter:none!important;color:#2a1405}
-.panel.doNow,.qcard.doNow,.probeZone.doNow{box-shadow:inset 0 0 0 3px #ffe066,inset 0 0 50px -10px rgba(255,214,90,.7)!important;animation:doP 1.6s ease-in-out infinite}
+.panel.doNow,.qcard.doNow,.probeZone.doNow{box-shadow:inset 0 0 0 3px #ffe066,inset 0 0 40px -12px rgba(255,214,90,.6)!important}
 .probeZone.doNow{border-color:#ffe066!important;color:#ffe066!important}
 #stageCol>.panel.doNow{background:linear-gradient(90deg,rgba(255,214,90,.32),rgba(255,214,90,.14))!important;box-shadow:inset 0 0 0 3px #ffe066,0 0 18px rgba(255,214,90,.6)!important}
 #stageCol>.panel.doNow b{color:#ffe066}
@@ -920,7 +925,7 @@ body.testOn #coreBody.stack #stageCol{max-width:1500px}
 #coreBody.exp #sideCol>*{flex-shrink:0}
 #coreBody.exp #sideCol>.grow{display:flex;flex-direction:column}
 #coreBody.exp #sideCol>.grow .tray{flex:1 1 auto;align-content:space-evenly}
-#coreBody.exp #sideCol>.grow>.step{flex:1 1 auto;margin-bottom:6px}
+#coreBody.exp #sideCol>.grow>.step{flex:1 1 auto}
 @media (min-height:901px){#coreBody[data-cs="3-1"] #sideCol .step>span:last-child{white-space:normal!important;overflow:visible!important}}#coreBody.exp #sideCol{overflow:hidden}
 #coreBody[data-cs="3-1"] #sideCol .step{padding:4px 8px;margin-bottom:3px;font-size:.76em;align-items:center}
 #coreBody[data-cs="3-1"] #sideCol .step>span:last-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -3469,11 +3474,15 @@ function fitCore(){const b=$('#coreBody'),sc=$('#stageCol'),sd=$('#sideCol');if(
  const sum=()=>[...sc.children].reduce((a,ch)=>a+(getComputedStyle(ch).display==='none'?0:ch.offsetHeight+10),-10);
  let w=Math.min(W-sideW-gap,(H-(sum()-wrap.offsetHeight))*1000/560);sc.style.width=Math.floor(w)+'px';
  const over=sum()-H;if(over>0){w-=over*1000/560;sc.style.width=Math.floor(w)+'px';}
- sd.style.height=wrap.offsetHeight+'px';const ps=$$('#sideCol>.panel');if(ps.length){const g=ps[ps.length-1];g.classList.add('grow');
-  /* büyük ekranda (akıllı tahta) kutunun içi boş kalmasın: yazılar kutuyu dolduracak kadar büyür */
-  g.style.fontSize='';if(innerHeight>900){let f=1;while(f<1.5){g.style.fontSize=(f+.05).toFixed(2)+'em';if(g.scrollHeight>g.clientHeight+1)break;f+=.05;}g.style.fontSize=f.toFixed(2)+'em';}}}
+ const ps=$$('#sideCol>.panel'),g=ps.length?ps[ps.length-1]:null;if(g)g.style.fontSize='';
+ sd.style.height='auto';const kids=[...sd.children].filter(c=>getComputedStyle(c).display!=='none'),nat=kids.reduce((t,c)=>t+Math.max(c.offsetHeight,c.scrollHeight),0)+10*Math.max(0,kids.length-1),wh=wrap.offsetHeight;
+ if(nat>wh+1){sd.style.height='auto';b.classList.add('tall');return;}b.classList.remove('tall');
+ sd.style.height=wh+'px';if(g){g.classList.add('grow');
+  /* büyük ekranda kutunun içi boş kalmasın: yazılar taşmadan büyür */
+  if(innerHeight>900){let f=1;while(f<1.5){g.style.fontSize=(f+.05).toFixed(2)+'em';if(g.scrollHeight>g.clientHeight+1)break;f+=.05;}g.style.fontSize=f.toFixed(2)+'em';}}}
 let _fitT=0;const fitSoon=()=>{cancelAnimationFrame(_fitT);_fitT=requestAnimationFrame(()=>{fitCore();requestAnimationFrame(fitCore);});};
-addEventListener('resize',fitSoon);new MutationObserver(fitSoon).observe($('#coreBody'),{childList:true,subtree:true,attributes:true,attributeFilter:['class']});
+addEventListener('resize',fitSoon);document.addEventListener('fullscreenchange',()=>setTimeout(fitSoon,150));
+new MutationObserver(fitSoon).observe($('#coreBody'),{childList:true,subtree:true});new MutationObserver(fitSoon).observe($('#coreBody'),{attributes:true,attributeFilter:['class']});
 /* Yarım görünen aşama cümlesine dokununca tam hâli 2 sn görünür */
 document.addEventListener('click',e=>{const st=e.target.closest('#stepStrip .step,#sideCol .step');if(!st)return;const sp=st.querySelector('span:last-child');if(!sp)return;
  $$('.peekTip').forEach(x=>x.remove());const r=st.getBoundingClientRect(),t=el('div','peekTip',sp.innerHTML);document.body.appendChild(t);
@@ -3487,7 +3496,7 @@ function markDo(){const b=$('#coreBody');if(!b)return;const prev=$$('.doNow');le
    if(tag&&/KONTROL/.test(tag.textContent))t=q('#swBtn');
    else if(CUR.core===3)t=$('#stageCol .panel')&&$('#stageCol .panel').closest('.panel');
    else{const tr=$('#tray');if(vis(tr)&&!$('.pick.locked',tr))t=$('.pick.sel')?(q('#probeZone')||$('.probeZone:not(.full)')):tr.closest('.panel');}}}
- prev.forEach(e=>{if(e!==t)e.classList.remove('doNow');});if(t)t.classList.add('doNow');b.classList.toggle('hasDo',!!t);}
+ prev.forEach(e=>{if(e!==t)e.classList.remove('doNow');});if(t&&!t.classList.contains('doNow'))t.classList.add('doNow');if(b.classList.contains('hasDo')!==!!t)b.classList.toggle('hasDo',!!t);}
 setInterval(markDo,400);
 /* Bölüm bitince yalnızca bitiş düğmeleri parlak kalır */
 new MutationObserver(()=>{$('#coreBody').classList.toggle('doneMode',!!$('#sideCol .nextBtn:not(.hidden),#sideCol .doneRow:not(.hidden)'));}).observe($('#sideCol'),{childList:true,subtree:true,attributes:true,attributeFilter:['class']});
