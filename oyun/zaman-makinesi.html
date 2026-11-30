@@ -154,7 +154,7 @@ h1,h2,h3{margin:.2em 0;font-family:Georgia,"DejaVu Serif","Times New Roman",seri
 .ctrlRow{display:flex;gap:8px;flex-wrap:wrap}
 .ctrlRow .btn{min-height:52px;padding:6px 16px}
 .ctrlRow{justify-content:center}
-.ctrlRow .btn{flex:0 0 auto!important;min-height:40px!important;padding:4px 16px!important;font-size:.8em!important}
+.ctrlRow .btn{flex:0 0 auto!important;min-height:34px!important;padding:3px 12px!important;font-size:.72em!important}
 .ctrlRow .btn svg{width:18px;height:18px}
 .sceneDots{display:flex;gap:8px;align-items:center}
 .sceneDots i{width:16px;height:16px;border-radius:50%;background:#0009;border:3px solid #000}
@@ -205,7 +205,8 @@ h1,h2,h3{margin:.2em 0;font-family:Georgia,"DejaVu Serif","Times New Roman",seri
 .drop.hov{box-shadow:0 0 0 6px var(--brass2),0 0 34px var(--brass2)!important}
 #ghost{position:fixed;z-index:200;pointer-events:none;transform:translate(-50%,-50%) rotate(-4deg) scale(1.08);opacity:.92;filter:drop-shadow(0 10px 10px #000a)}
 .probeZone{position:absolute;border-radius:18px;border:3px dashed var(--cyan2);background:#45e6ff1a;display:grid;place-items:center;color:var(--cyan2);font-weight:900;text-shadow:0 2px 0 #000;font-size:.8em;text-align:center;cursor:pointer}
-.probeZone.full{border-color:transparent;background:transparent;color:transparent}
+.probeZone.full{border-color:transparent;background:transparent;color:transparent;text-shadow:none}
+.probeZone:not(.full){color:#fff;background:rgba(95,243,255,.2);font-size:1em;text-shadow:0 0 6px #000,0 1px 2px #000;font-family:var(--hf)}
 
 /* sort bins & matching */
 .bins{display:flex;gap:14px;width:100%}
@@ -429,7 +430,7 @@ body.inCore #tesla{pointer-events:auto;cursor:pointer}
 /* küçük ekranlarda Tesla çekirdek ekranında başlığa taşınır: düğmelerin üstüne binmez */
 @media (max-width:760px),(orientation:landscape) and (max-height:520px){
  body.inCore #tesla{display:none}
- #coreTop{flex-wrap:nowrap!important}
+ #coreTop{flex-wrap:wrap!important}#coreTop #coreHead{flex:1 1 0;order:1}#tAv{order:2}#coreNote{order:3;flex:1 1 100%!important;max-width:none!important}
  #tAv{display:block;flex:none;width:50px;height:62px;padding:0;border:0;cursor:pointer;background:rgba(6,26,38,.8);clip-path:var(--cutS);box-shadow:inset 0 0 0 1.5px var(--line)}
  #tAv i{display:block;width:100%;height:100%;background-size:contain;background-position:center bottom;background-repeat:no-repeat}
  #tAv:active{transform:scale(.94)}
@@ -626,7 +627,7 @@ body.simMode .screen#scr-raceSim,body.simMode .screen#scr-golden{padding-left:12
 
 <!-- CORE -->
 <section class="screen" id="scr-core">
-  <div id="coreTop"><div id="coreViz" title="Çekirdek enerjisi"></div><div id="coreHead"></div><button id="tAv" title="Tesla: son cümleyi tekrar söyle" aria-label="Tesla"><i class="im-t_bekle"></i></button></div>
+  <div id="coreTop"><div id="coreViz" title="Çekirdek enerjisi"></div><div id="coreHead"></div><div id="coreNote" class="hidden"></div><button id="tAv" title="Tesla: son cümleyi tekrar söyle" aria-label="Tesla"><i class="im-t_bekle"></i></button></div>
   <div id="coreBody">
     <div id="stageCol"></div>
     <div id="sideCol"></div>
@@ -840,7 +841,16 @@ body.w3on #mapSide{background:var(--glass)}
 .qcard.res-no{box-shadow:inset 0 0 0 3px var(--red),inset 0 0 60px -12px rgba(255,106,85,.75)}
 .nextBtn{order:-1;align-self:center;min-height:46px!important;padding:6px 22px!important;font-size:.92em!important;flex:none}
 .nextBtn.rpl{min-height:40px!important;font-size:.82em!important}
-#coreBody.doneMode #stageCol,#coreBody.doneMode #sideCol>*:not(.nextBtn){filter:brightness(.55) saturate(.6);pointer-events:none;transition:filter .5s}
+.doneRow{order:-1;display:flex;gap:6px;justify-content:center;flex:none;flex-wrap:nowrap}
+.doneRow .btn{min-height:34px!important;padding:3px 10px!important;font-size:.68em!important;letter-spacing:.02em!important;white-space:nowrap}.doneRow .btn svg{width:16px;height:16px}
+#coreBody.stack{flex-direction:column}#coreBody.stack #stageCol{flex:1 1 auto;width:100%}#coreBody.stack #sideCol{flex:none;max-width:none;min-width:0;width:100%;overflow:visible}
+#coreBody.stack .doneRow{order:0}
+#sideCol{min-width:280px;max-width:380px}#stageCol{flex:2.2}
+#coreNote{flex:0 1 44%;max-width:560px;padding:8px 14px;clip-path:var(--cut);font-weight:600;font-size:.92em;line-height:1.3;color:#ffe2dc;background:#3a1612;box-shadow:inset 0 0 0 2px var(--red);animation:subIn .35s both}
+#coreNote.info{color:var(--cream);background:#0c2c3a;box-shadow:inset 0 0 0 2px var(--cyan)}
+#coreNote b{color:#ffe066}
+@media (max-width:1000px){#coreNote{flex:1 1 100%;max-width:none}}
+#coreBody.doneMode #stageCol,#coreBody.doneMode #sideCol>*:not(.nextBtn):not(.doneRow){filter:brightness(.55) saturate(.6);pointer-events:none;transition:filter .5s}
 body.inCore #brand{display:none}
 #coreViz{display:none!important}
 .introP{width:min(760px,100%);margin:auto;padding:18px 22px!important}
@@ -1746,7 +1756,7 @@ const STEP_DESC={1:['Tesla görevi anlatır.','Devreni kur, maddeleri test uçla
  3:['Tesla görevi anlatır.','Reostayla ampulün parlaklığını ayarla.','Reosta ve direnç kavramlarını eşleştir.','Soruları cevapla.']};
 function coreIntro(c){Voice.cancel();VoiceQ.stop();Stage.stop();Place.setHandler(null);$('#coreBody').classList.remove('briefMode');if(W3.mode==='brief')W3.setMode('off');
  CUR.intro=true;CUR.step=0;CUR.sub=0;renderCoreHead();const first=S.cores[c].findIndex(v=>!v),cur=first<0?0:first;
- $('#stageCol').innerHTML=`<div class="panel introP"><h3>${icon('flask')} Bu çekirdek 4 bölümden oluşuyor</h3><ol class="introL">${STEP_NAMES.map((n,i)=>`<li class="${S.cores[c][i]?'dn':''} ${i===cur?'on':''}"><b>${S.cores[c][i]?'✓':i+1}</b><div><strong>${n}</strong><span>${STEP_DESC[c][i]}</span></div></li>`).join('')}</ol>
+ $('#coreBody').classList.remove('stack');coreNote('');$('#stageCol').innerHTML=`<div class="panel introP"><h3>${icon('flask')} Bu çekirdek 4 bölümden oluşuyor</h3><ol class="introL">${STEP_NAMES.map((n,i)=>`<li class="${S.cores[c][i]?'dn':''} ${i===cur?'on':''}"><b>${S.cores[c][i]?'✓':i+1}</b><div><strong>${n}</strong><span>${STEP_DESC[c][i]}</span></div></li>`).join('')}</ol>
   <button class="btn gr" id="introGo">${icon('play')} ${first>0?'Kaldığın Yerden Devam Et':'Göreve Başla'}</button></div>`;
  $('#sideCol').innerHTML='';$('#introGo').addEventListener('click',()=>{sfx('click');goStep(cur);});}
 function renderCoreHead(){const c=CUR.core,m=CORE_META[c];
@@ -1755,18 +1765,22 @@ function renderCoreHead(){const c=CUR.core,m=CORE_META[c];
  CoreViz.setFill(S.cores[c].filter(Boolean).length/4);
  $('#tbFwd').classList.toggle('hidden',!!CUR.intro||CUR.step>=3||!S.cores[c][CUR.step]);
  $$('#tabs .tab').forEach(b=>b.addEventListener('click',()=>{const i=+b.dataset.i;if(!stepUnlocked(c,i)){sfx('bad');b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake');Tesla.say('Bu bölüm kilitli. Önce önceki bölümü tamamlayın!');return;}sfx('click');goStep(i);}));}
+function coreNote(html,kind){const n=$('#coreNote');if(!n)return;clearTimeout(coreNote.t);if(!html){n.classList.add('hidden');return;}
+ n.className=kind==='info'?'info':'';n.innerHTML=html;void n.offsetWidth;coreNote.t=setTimeout(()=>n.classList.add('hidden'),7000);}
+document.addEventListener('click',e=>{const b=e.target.closest('.rpBtn');if(!b||curScreen!=='core')return;sfx('click');const c=CUR.core,i=CUR.step;
+ if(i===1){if(c===1)S.nb.mat=[];if(c===2)S.nb.wire=[];if(c===3){S.nb.rheo=[];S.nb.rheoSafe=0;}save();}goStep(i);});
 function pbarPct(){if(CUR.intro)return Math.round(S.cores[CUR.core].filter(Boolean).length/4*100);return Math.round((CUR.step+clamp(CUR.sub||0,0,1))/4*100);}
 function subProg(f){CUR.sub=f;const e=$('#pbarFill');if(e)e.style.width=pbarPct()+'%';}
-function goStep(i){CUR.sub=0;CUR.intro=false;Voice.cancel();VoiceQ.stop();Stage.stop();Place.setHandler(null);$('#coreBody').classList.remove('briefMode');if(W3.mode==='brief')W3.setMode('off');CUR.step=i;Prog.begin(CUR.core,i);renderCoreHead();const c=CUR.core;
+function goStep(i){CUR.sub=0;CUR.intro=false;$('#coreBody').classList.toggle('stack',i>=2);coreNote('');Voice.cancel();VoiceQ.stop();Stage.stop();Place.setHandler(null);$('#coreBody').classList.remove('briefMode');if(W3.mode==='brief')W3.setMode('off');CUR.step=i;Prog.begin(CUR.core,i);renderCoreHead();const c=CUR.core;
  const fns=[stepBrief,[null,expC1,expC2,expC3][c],[null,matchC1,matchPairs,matchPairs][c],stepTest];fns[i](c);}
 function completeStep(c,i){const first=!S.cores[c][i];if(first){S.cores[c][i]=1;save();}const stars=Prog.finish(c,i);renderCoreHead();sfx('unlock');
  if(i===1){goStep(2);return;}
  const coreFirst=i===3&&!S.rewards[c];
  if(i<3||!coreFirst){const next=i<3?i+1:null;
    Tesla.line('bolum_tamam',{mood:'jump',interrupt:true});
-   const side=$('#sideCol');$$('.nextBtn',side).forEach(x=>x.remove());const b=el('button','btn gr nextBtn',next!=null?icon('arrowR')+' Sıradaki Bölüme Geç':icon('home')+' Atölyeye Dön');
-   b.addEventListener('click',()=>{sfx('click');next!=null?goStep(next):show('map');});side.prepend(b);
-   if(i>0){const rb=el('button','btn dk nextBtn rpl',icon('replay')+' Bu Bölümü Tekrar Oyna');rb.addEventListener('click',()=>{sfx('click');goStep(i);});b.after(rb);}
+   const side=$('#sideCol');$$('.doneRow',side).forEach(x=>x.remove());const row=el('div','doneRow');
+   row.innerHTML=`<button class="btn dk rpBtn">${icon('replay')} Tekrar Oyna</button><button class="btn gr">${next!=null?icon('arrowR')+' Sıradaki Bölüme Geç':icon('home')+' Atölyeye Dön'}</button>`;
+   row.lastChild.addEventListener('click',()=>{sfx('click');next!=null?goStep(next):show('map');});side.prepend(row);
   }
  else setTimeout(()=>coreComplete(c),stars?1700:300);}
 /* Bölüm sonunda kazanılan yıldızları büyük gösterir */
@@ -1834,7 +1848,7 @@ function expC2(c){const done=new Set(S.nb.wire.map(r=>r.key));let si=C2ST.findIn
    <div id="c2msg">${st.msg||''}</div></div><div id="expQ"></div>
    <div class="panel" style="padding:12px;${st.phase>0?'display:none':''}"><h3 style="margin:0 0 8px">${icon('flask')} Tel Kutusu</h3><div class="tray" id="tray">${s.wires.map((w,i)=>`<div class="pick ${st.phase>0?'locked':''} ${(st.A===w||st.B===w)?'used':''}" data-w="${i}"><span class="wi" data-w="${i}"></span>${wireLabel(w)}</div>`).join('')}</div></div>
    <div class="panel" style="padding:12px">${stepsHTML(['Adil deney: iki teli seç','Tahmin et: Hangi ampul daha parlak?','Anahtarları kapat ve gözlemle'],st.phase)}</div>
-   <button class="btn gr nextBtn ${all?'':'hidden'}" id="finC2">${icon('arrowR')} Sıradaki Bölüme Geç</button>`;
+   <div class="doneRow ${all?'':'hidden'}"><button class="btn dk rpBtn">${icon('replay')} Tekrar Oyna</button><button class="btn gr" id="finC2">${icon('arrowR')} Sıradaki Bölüme Geç</button></div>`;
   $$('#tray .wi').forEach(sp=>{const cv=wireIcon(s.wires[+sp.dataset.w]);cv.style.width='44px';cv.style.height='44px';sp.replaceWith(cv);});
   $$('#c2tabs .btn').forEach(b=>b.addEventListener('click',()=>{if(st.phase===-1)return;sfx('click');st.si=+b.dataset.i;reset();}));
   $('#finC2').addEventListener('click',()=>{sfx('ok');completeStep(c,1);});
@@ -1882,8 +1896,8 @@ function expC3(c){const st={pos:.5,n:2,flow:new Flow(),br:0,broken:0,task:0,phas
   {t:'Tahmin: Sürgüyü <b>2 yönüne (sağa)</b> kaydırırsan ampul ne olur?',kind:'pred',dir:2,ans:'Artar'},
   {t:'Görev: Ampulü <b>en sönük</b> hâle getir.',kind:'min'},{t:'Görev: Ampulü <b>en parlak</b> hâle getir.',kind:'max'},
   {t:'Zor görev: Devreye <b>ekstra pil</b> taktık! Ampulü patlatmadan parlak tut: göstergeyi <b>yeşil bölgede</b> 2 saniye tut.',kind:'safe'}];
- $('#stageCol').innerHTML=stageHTML(`<div id="rheoGrab" title="Sürgüyü tutup kaydır" style="position:absolute;left:30%;top:44%;width:41%;height:50%;cursor:ew-resize;touch-action:none;border-radius:14px"></div>`)+`<div class="panel" style="width:100%;padding:10px 16px;display:flex;align-items:center;gap:14px">
-   <b style="white-space:nowrap">← 1 yönü</b><input type="range" id="rheo" min="0" max="1000" value="500" style="flex:1;height:60px;accent-color:#e0ad4a"><b style="white-space:nowrap">2 yönü →</b></div>
+ $('#stageCol').innerHTML=stageHTML(`<div id="rheoGrab" title="Sürgüyü tutup kaydır" style="position:absolute;left:30%;top:44%;width:41%;height:50%;cursor:ew-resize;touch-action:none;border-radius:14px"></div>`)+`<div class="panel" style="width:100%;padding:3px 14px;display:flex;align-items:center;gap:12px;font-size:.82em">
+   <b style="white-space:nowrap">← 1 yönü</b><input type="range" id="rheo" min="0" max="1000" value="500" style="flex:1;height:26px;accent-color:#e0ad4a"><b style="white-space:nowrap">2 yönü →</b></div>
    <div class="ctrlRow" style="width:100%"><button class="btn dk" id="rstBtn" style="flex:1">${icon('replay')} Devreyi Sıfırla</button><button class="btn" id="stuckBtn" style="flex:1"></button></div><div id="subtitle"><span class="tx"></span></div>`;
  const rg=$('#rheo');
  /* sahnedeki reostanın sürgüsünü fare/dokunmayla doğrudan kaydırma */
@@ -1908,9 +1922,9 @@ function expC3(c){const st={pos:.5,n:2,flow:new Flow(),br:0,broken:0,task:0,phas
  rg.addEventListener('change',()=>{st.dir=0;});
  const gauge=()=>`<svg viewBox="0 0 200 130" style="width:100%;max-width:300px;display:block;margin:auto"><defs><linearGradient id="gg"><stop offset="0" stop-color="#62e07a"/><stop offset=".5" stop-color="#ffd84a"/><stop offset="1" stop-color="#ff5a3c"/></linearGradient></defs>
    <path d="M20 115A80 80 0 0 1 180 115" fill="none" stroke="#000" stroke-width="22"/><path d="M20 115A80 80 0 0 1 180 115" fill="none" stroke="url(#gg)" stroke-width="15"/>
-   <text x="18" y="128" font-size="12" font-weight="900" fill="#fbefd6">az</text><text x="170" y="128" font-size="12" font-weight="900" fill="#fbefd6">çok</text>
+   <text x="18" y="128" font-size="12" font-weight="700" fill="#e6f9ff" font-family="Chakra Petch,Exo 2,sans-serif">az</text><text x="166" y="128" font-size="12" font-weight="700" fill="#e6f9ff" font-family="Chakra Petch,Exo 2,sans-serif">çok</text>
    <g id="needle" style="transform-origin:100px 115px;transition:transform .25s"><line x1="100" y1="115" x2="100" y2="45" stroke="#fff" stroke-width="6" stroke-linecap="round"/></g><circle cx="100" cy="115" r="10" fill="#c8743a" stroke="#000" stroke-width="3"/>
-   <text x="100" y="92" text-anchor="middle" font-size="16" font-weight="900" fill="#ffd27a" font-family="Georgia">Direnç (Ω)</text></svg>`;
+   <text x="100" y="92" text-anchor="middle" font-size="15" font-weight="700" fill="#b8fbff" font-family="Chakra Petch,Exo 2,sans-serif">Direnç (Ω)</text></svg>`;
  const updGauge=()=>{const n=$('#needle');if(n){const k=(rheoR(st.pos)-.2)/3;n.style.transform=`rotate(${-80+160*k}deg)`;}};
  const updMeter=()=>{const m=$('#bm');if(!m)return;const b=rheoB(st.pos,st.n);m.style.width=clamp(b/1.6*100,0,100)+'%';m.style.background=b>1.32?'#ff5a3c':b>=1?'#62e07a':'#ffd84a';const h=$('#holdT');if(h)h.textContent=st.hold>0?('Yeşil bölgede: '+st.hold.toFixed(1)+' sn'):'';};
  const render=()=>{const T=TASKS[st.task];subProg(st.task/TASKS.length);
@@ -1919,7 +1933,7 @@ function expC3(c){const st={pos:.5,n:2,flow:new Flow(),br:0,broken:0,task:0,phas
     <div style="position:absolute;left:${1/1.6*100}%;width:${.3/1.6*100}%;top:0;bottom:0;background:#62e07a55"></div><div style="position:absolute;left:${1.32/1.6*100}%;right:0;top:0;bottom:0;background:#ff5a3c55"></div>
     <div id="bm" style="position:absolute;left:0;top:6px;height:8px;border-radius:4px;transition:width .15s"></div></div><div id="holdT" style="font-weight:800;color:var(--green);min-height:1.2em"></div></div>
    <div class="panel" style="padding:12px">${stepsHTML(TASKS.map(x=>x.t.replace(/<[^>]+>/g,'')),st.task)}</div><div id="expQ"></div>
-   ${st.task>=TASKS.length?`<button class="btn gr nextBtn" id="finC3">${icon('arrowR')} Sıradaki Bölüme Geç</button>`:''}`;
+   ${st.task>=TASKS.length?`<div class="doneRow"><button class="btn dk rpBtn">${icon('replay')} Tekrar Oyna</button><button class="btn gr" id="finC3">${icon('arrowR')} Sıradaki Bölüme Geç</button></div>`:''}`;
   updGauge();updMeter();if(st.task>=TASKS.length){$('#finC3').addEventListener('click',()=>{sfx('ok');completeStep(c,1);});return;}
   const t=null,box=$('#expQ');
   if(T.kind==='pred'&&st.phase===0){const card=el('div','qcard');card.innerHTML=`<span class="tag">TAHMİN ET</span><h4>${T.t}</h4><div class="opts row">${['Artar','Azalır','Değişmez'].map(o=>`<button class="opt" data-p="${o}"><b>${o==='Artar'?'↑':o==='Azalır'?'↓':'='}</b>Parlaklık ${o.toLowerCase()}</button>`).join('')}</div>`;box.appendChild(card);
@@ -1975,7 +1989,7 @@ function matchC1(c){const items=shuffle([['Altın yüzük',1],['Nikel tel',1],['
  Place.setHandler((item,bin)=>{if(!bin.classList.contains('bin'))return;const it=items[+item.dataset.i],t=null;
   if(+bin.dataset.v===it[1]){item.classList.add('used');$('.got',bin).insertAdjacentHTML('beforeend',`<span>${it[0]}</span>`);ok++;subProg(ok/items.length);Prog.hit(!missed.has(item.dataset.i),bin);sfx('ok');r.charge(ok/items.length);FX.flow(bin,vizTarget(),CORE_META[c].color,18);
    if(ok===items.length){Tesla.line('maddeler_tamam',{mood:'jump'});setTimeout(()=>completeStep(c,2),900);}else Tesla.say(pick(QUIP_OK),{speak:false,ms:1800});}
-  else{missed.add(item.dataset.i);item.classList.remove('shake');void item.offsetWidth;item.classList.add('shake');FX.sparks(item);sfx('spark');Tesla.say(`${pick(QUIP_NO)} ${it[0]} ${it[1]?'elektriği iletir.':'elektriği iletmez.'}`,{speak:false,ms:3000});}
+  else{missed.add(item.dataset.i);item.classList.remove('shake');void item.offsetWidth;item.classList.add('shake');FX.sparks(item);sfx('spark');Tesla.say(`${pick(QUIP_NO)} ${it[0]} ${it[1]?'elektriği iletir.':'elektriği iletmez.'}`,{speak:false,ms:3000});coreNote(`<b>${it[0]}</b> elektriği ${it[1]?'iletir. <b>İLETKEN</b> kutusuna koy.':'iletmez. <b>YALITKAN</b> kutusuna koy.'}`,'no');}
   updateStarHud();});
  Tesla.line('maddeler_ayir');}
 const PAIRS={2:[['Uzun yol – kısa yol benzetmesi','İletkenin uzunluğu'],['Tek şeritli – çift şeritli yol','İletkenin dik kesit alanı'],['Asfalt yol – toprak yol','İletkenin cinsi'],['Yolda ilerleyen arabalar','Tel boyunca ilerleyen elektrik'],['Ampulün filamanı','İnce ve direnci yüksek tel']],
@@ -1987,7 +2001,7 @@ function matchPairs(c){const P=PAIRS[c];const L=shuffle(P.map((p,i)=>i)),R=shuff
  Place.setHandler((item,tg)=>{if(!tg.classList.contains('mR')||tg.classList.contains('ok'))return;const t=null;
   if(item.dataset.i===tg.dataset.i){item.classList.add('used','ok');tg.classList.add('ok');tg.insertAdjacentHTML('beforeend',`<span class="lab">✓</span>`);ok++;subProg(ok/P.length);Prog.hit(!missed.has(item.dataset.i),tg);sfx('ok');r.charge(ok/P.length);FX.flow(tg,vizTarget(),CORE_META[c].color,18);
    if(ok===P.length){Tesla.line('eslesme_tamam',{mood:'jump'});setTimeout(()=>completeStep(c,2),900);}}
-  else{missed.add(item.dataset.i);tg.classList.remove('shake');void tg.offsetWidth;tg.classList.add('shake');FX.sparks(tg);sfx('spark');Tesla.say(pick(QUIP_NO),{speak:false,ms:2200});}
+  else{missed.add(item.dataset.i);tg.classList.remove('shake');void tg.offsetWidth;tg.classList.add('shake');FX.sparks(tg);sfx('spark');Tesla.say(pick(QUIP_NO),{speak:false,ms:2200});coreNote(`<b>${P[+item.dataset.i][0]}</b> bu kavramla eşleşmiyor. Anlamını düşün, başka bir eş dene.`,'no');}
   updateStarHud();});
  Tesla.line('kartlar');}
 
@@ -2125,7 +2139,9 @@ const W3={ok:true,mode:'off',t:0,scene:'atolye',state:{power:0,glitch:0,broken:1
   // konuşma balonu Tesla'nın başına bağlanır
   const b=$('#bubble');if(this.mode!=='off'&&b.classList.contains('on')){b.classList.add('w3');const hs=this.headScreen();
    if(this.camera.aspect<1){b.style.left='12px';b.style.bottom='auto';b.style.top=(innerHeight*.2)+'px';}
-   else{b.style.left=clamp(hs.x+this._th*.18,10,innerWidth-Math.min(480,innerWidth*.9)-10)+'px';b.style.bottom='auto';b.style.top=clamp(hs.y+this._th*.16,74,innerHeight-b.offsetHeight-10)+'px';}}},
+   else if(this.mode==='map'&&$('#cc1')&&$('#cc2')){const L=$('#cc1').getBoundingClientRect().right+12,R=$('#cc2').getBoundingClientRect().left-12,E=$('#energy').getBoundingClientRect().top;
+    if(R-L>220){b.style.maxWidth=(R-L)+'px';b.style.left=L+'px';b.style.bottom='auto';b.style.top=Math.max(74,E-b.offsetHeight-12)+'px';}else{b.style.maxWidth='calc(100vw - 24px)';b.style.left='12px';b.style.bottom='auto';b.style.top='74px';}}
+   else{b.style.maxWidth='';b.style.left=clamp(hs.x+this._th*.18,10,innerWidth-Math.min(480,innerWidth*.9)-10)+'px';b.style.bottom='auto';b.style.top=clamp(hs.y+this._th*.16,74,innerHeight-b.offsetHeight-10)+'px';}}},
  moveTesla(dt){const e=this.tEl,L=this._tl;if(!L||!L[2])return;const vw=innerWidth,vh=innerHeight;const w=this._th*720/962;
   let x=L[0]*vw+(this.walk?this.walk.x:0),y=vh-(L[1]*vh)-this._th+(this.walk?this.walk.y:0);x+=(this.ppx||0)*-22;
   const sc=this.walk?this.walk.s:1;e.style.transform=`translate(${x.toFixed(1)}px,${y.toFixed(1)}px) scale(${sc.toFixed(3)})`;},
@@ -2591,7 +2607,7 @@ function expC1(c){
    S.nb.mat=S.nb.mat.filter(r=>r.id!==m.id);S.nb.mat.push({id:m.id,name:m.name,pred:hadPred?st.pred:null,res:m.cond});save();st.tested.add(m.id);
    if(hadPred){Prog.hit(ok);if(!ok)Stuck.miss();}
    if(ok){FX.burstAt(wrap,'#7be36b',24);sfx('ok');Tesla.react(true);}
-   else if(!hadPred)Tesla.say(`${m.name} ${m.cond?'iletkenmiş: ampul yandı!':'yalıtkanmış: ampul yanmadı.'} Bir dahaki maddede önce tahmin etmeyi dene!`);
+   else if(!hadPred){Tesla.say(`${m.name} ${m.cond?'iletkenmiş: ampul yandı!':'yalıtkanmış: ampul yanmadı.'} Bir dahaki maddede önce tahmin etmeyi dene!`);coreNote(`<b>${m.name}</b> ${m.cond?'iletkenmiş: ampul yandı.':'yalıtkanmış: ampul yanmadı.'} Sonraki maddede önce tahmin et!`,'info');}
    else{FX.sparks(wrap);sfx('spark');Tesla.react(false);}
    st.lastOk=ok;st.hadPred=hadPred;st.phase=3;renderSide();},900);};
  const placeMat=id=>{if(st.clT){clearTimeout(swTimer);st.clT=0;applyFlow();st.x=0;swLabel();}st.mat=id;st.phase=1;$('#probeZone').classList.add('full');recompute();sfx('click');FX.burstAt($('#probeZone'),'#45e6ff',16);Stuck.phase();renderSide();
@@ -2618,7 +2634,7 @@ function expC1(c){
    <div class="panel" style="padding:12px;${st.phase>0?'display:none':''}"><h3 style="margin:0 0 8px">${icon('flask')} Malzeme Rafı</h3><div class="tray" id="tray">${MATS.map(m=>`<div class="pick ${st.tested.has(m.id)?'used':''} ${st.phase>0?'locked':''}" data-id="${m.id}"><span class="mi" data-ic="${m.id}"></span>${m.name}</div>`).join('')}</div>
    <p style="margin:.6em 0 0;color:var(--muted);font-size:.85em">En az 6 madde test et (en az 1 sıvı). Test edilen: ${st.tested.size}</p></div>
    <div class="panel" style="padding:12px">${stepsHTML(['Bir maddeyi test uçlarına yerleştir','Tahmin et: Ampul yanacak mı?','Anahtarı kapat ve gözlemle','Sonuç not defterine yazılır'],Math.max(0,st.phase))}</div>
-   <button class="btn gr nextBtn ${can?'':'hidden'}" id="finC1">${icon('arrowR')} Sıradaki Bölüme Geç</button>
+   <div class="doneRow ${can?'':'hidden'}"><button class="btn dk rpBtn">${icon('replay')} Tekrar Oyna</button><button class="btn gr" id="finC1">${icon('arrowR')} Sıradaki Bölüme Geç</button></div>
    <button class="btn dk" id="rebuildBtn" style="width:100%">${icon('replay')} Kabloları Sök ve Baştan Kur</button>`;
   $$('#tray .mi').forEach(s=>{const cv=matIcon(s.dataset.ic,88);cv.style.width='44px';cv.style.height='44px';s.replaceWith(cv);});
   $('#finC1').addEventListener('click',()=>{sfx('ok');completeStep(c,1);});
@@ -3312,7 +3328,7 @@ function init(){W3.init();Voice.init();Tesla.init();FX.init();BG.init();Place.in
  show('title');requestAnimationFrame(loop);}
 init();
 /* Bölüm bitince yalnızca bitiş düğmeleri parlak kalır */
-new MutationObserver(()=>{$('#coreBody').classList.toggle('doneMode',!!$('#sideCol .nextBtn:not(.hidden)'));}).observe($('#sideCol'),{childList:true,subtree:true,attributes:true,attributeFilter:['class']});
+new MutationObserver(()=>{$('#coreBody').classList.toggle('doneMode',!!$('#sideCol .nextBtn:not(.hidden),#sideCol .doneRow:not(.hidden)'));}).observe($('#sideCol'),{childList:true,subtree:true,attributes:true,attributeFilter:['class']});
 /* Çekirdek ekranında Tesla'nın sözleri ekrana yazılmaz (deneyin üzerine binmez).
    Tesla'ya dokunulunca son cümlesini tekrar söyler. */
 (function(){const _say=Tesla.say,_line=Tesla.line;let last=null,replay=false;
