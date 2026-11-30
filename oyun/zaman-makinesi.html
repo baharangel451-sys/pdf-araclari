@@ -846,19 +846,28 @@ body.w3on #mapSide{background:var(--glass)}
 #coreBody.stack #stageCol{justify-content:center}
 /* eşleştirme (1. çekirdek): raf + iki kutu ekranı doldurur */
 #coreBody.stack #stageCol>.panel:first-child{flex:none}
-#coreBody.stack .bins{flex:1 1 auto;min-height:0}
-#coreBody.stack .bin{justify-content:center;min-height:200px}
-#coreBody.stack .bin .binIcon{width:clamp(70px,9vh,120px);height:clamp(70px,9vh,120px)}
-#coreBody.stack .bin h3{font-size:1.5em}
-#coreBody.stack .tray .pick{min-height:58px;font-size:1.05em;padding:6px 16px}
+#coreBody.stack .bins{flex:none}
+#coreBody.stack .bin{justify-content:center;min-height:clamp(170px,24vh,260px)}
 /* eşleştirme (2-3. çekirdek): satırlar yüksekliği paylaşır */
-#coreBody.stack #stageCol>.panel:only-child{flex:1 1 auto;display:flex;flex-direction:column;min-height:0}
-#coreBody.stack .mcols{flex:1 1 auto}#coreBody.stack .mcol>*{flex:1 1 0;font-size:1.1em}
+#coreBody.stack #stageCol>.panel:only-child{flex:none}
 /* test: soru kartı ortada ve büyük */
 #coreBody.stack #qHost .qcard{font-size:clamp(1.12em,2.4vh,1.7em)!important}#coreBody.stack #qHost .opt{min-height:clamp(54px,7.5vh,84px)}
 #coreBody.stack #stageCol>div[style*="max-width:900px"]{max-width:min(1200px,100%)!important}
 /* bölümler ekranı */
 .introP{font-size:clamp(1em,2.1vh,1.6em);width:min(1000px,100%)!important;flex:none!important;margin:auto!important}.introL li{padding:clamp(10px,1.6vh,18px) 16px}
+.underQ{width:100%}.underQ .qcard{padding:10px 14px}.underQ .qcard h4{margin:0 0 6px}.underQ .opts.row .opt{min-height:44px}
+#stepStrip{width:100%;flex:none}
+#stepStrip .panel{display:flex;gap:6px;padding:5px 8px!important;overflow-x:auto;box-shadow:inset 0 0 0 1.5px rgba(95,243,255,.7),inset 0 0 26px -10px var(--cyan)}
+#stepStrip .panel::after{display:none}
+#stepStrip .step{flex:1 1 0;min-width:0;margin:0;padding:4px 8px;gap:6px;font-size:.72em;align-items:center}
+#stepStrip .step>span:last-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#stepStrip .step .n{width:22px;height:22px;font-size:.85em}
+.accentP{box-shadow:inset 0 0 0 2px var(--copper2),inset 0 0 44px -14px rgba(255,179,92,.75)!important}
+.accentP h3{color:var(--copper2)!important;text-shadow:0 0 10px rgba(255,150,60,.55),0 2px 0 #000!important}
+#sideCol .tray .pick{min-height:40px;padding:3px 9px 3px 3px;font-size:.82em}#sideCol .tray .pick canvas{width:32px!important;height:32px!important}
+@media (min-width:761px) and (orientation:landscape) and (min-height:600px){
+ #stageCol>.stageWrap{flex:none;width:min(100%,calc((100vh - 370px)*1.786))}
+ #coreBody[data-cs="3-1"] #stageCol>.stageWrap{width:min(100%,calc((100vh - 470px)*1.786))}}
 .doneRow{order:-1;display:flex;gap:6px;justify-content:center;flex:none;flex-wrap:nowrap}
 .doneRow .btn{min-height:34px!important;padding:3px 10px!important;font-size:.68em!important;letter-spacing:.02em!important;white-space:nowrap}.doneRow .btn svg{width:16px;height:16px}
 #coreBody.stack{flex-direction:column}#coreBody.stack #stageCol{flex:1 1 auto;width:100%}#coreBody.stack #sideCol{flex:none;max-width:none;min-width:0;width:100%;overflow:visible}
@@ -1708,8 +1717,8 @@ function wireLabel(w){return `${WTYPE[w.type].n} · ${w.len==='uzun'?'uzun':'kı
 function c2Path(ox,w){const L=w?(w.len==='uzun'?230:110):230,y0=280-L/2,y1=280+L/2;return{path:mkPath([[ox+190,430],[ox+440,430],[ox+440,y1],[ox+440,y0],[ox+440,130],[ox+60,130],[ox+60,430],[ox+90,430]]),y0,y1};}
 function c2Draw(c,ox,w,fl,bright,label,o={}){const {path,y0,y1}=c2Path(ox,w);const g=fl?clamp(fl.sp/60,0,1):0;
  cable(c,[[ox+190,430],[ox+440,430],[ox+440,w?y1:150]],{glow:g});cable(c,[[ox+440,w?y0:410],[ox+440,130],[ox+290,130]],{glow:g});cable(c,[[ox+210,130],[ox+60,130],[ox+60,430],[ox+90,430]],{glow:g});
- if(w){const th=w.th==='kalin'?22:9;c.fillStyle='#45e6ff10';c.strokeStyle='#45e6ff55';c.setLineDash([6,6]);c.lineWidth=2;c.beginPath();c.rect(ox+440-th*1.3,y0,th*2.6,y1-y0);c.fill();c.stroke();c.setLineDash([]);
-  c.lineCap='butt';c.strokeStyle='#000';c.lineWidth=th+6;c.beginPath();c.moveTo(ox+440,y0);c.lineTo(ox+440,y1);c.stroke();c.strokeStyle=WTYPE[w.type].col;c.lineWidth=th;c.stroke();c.strokeStyle='#ffffff55';c.lineWidth=th*.25;c.beginPath();c.moveTo(ox+440-th*.2,y0);c.lineTo(ox+440-th*.2,y1);c.stroke();
+ if(w){const th=w.th==='kalin'?26:12;c.fillStyle='#45e6ff10';c.strokeStyle='#45e6ff55';c.setLineDash([6,6]);c.lineWidth=2;c.beginPath();c.rect(ox+440-th*1.3,y0,th*2.6,y1-y0);c.fill();c.stroke();c.setLineDash([]);
+  c.lineCap='butt';c.strokeStyle='rgba(255,224,102,.55)';c.lineWidth=th+16;c.beginPath();c.moveTo(ox+440,y0);c.lineTo(ox+440,y1);c.stroke();c.strokeStyle='#000';c.lineWidth=th+6;c.stroke();c.strokeStyle=WTYPE[w.type].col;c.lineWidth=th;c.stroke();c.strokeStyle='#ffffff55';c.lineWidth=th*.25;c.beginPath();c.moveTo(ox+440-th*.2,y0);c.lineTo(ox+440-th*.2,y1);c.stroke();
   drawClip(c,ox+440,y0-4,1);drawClip(c,ox+440,y1+4,1);
   if(fl){const jit={...segRange(path,ox+440,y0,ox+440,y1),ax:w.th==='kalin'?2:6,ay:0};drawFlow(c,path,fl,{n:44,jit,size:w.th==='kalin'?5:4});}}
  else if(fl)drawFlow(c,path,fl,{n:44});
@@ -1790,7 +1799,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('.rpBtn');if(!b||
  if(i===1){if(c===1)S.nb.mat=[];if(c===2)S.nb.wire=[];if(c===3){S.nb.rheo=[];S.nb.rheoSafe=0;}save();}goStep(i);});
 function pbarPct(){if(CUR.intro)return Math.round(S.cores[CUR.core].filter(Boolean).length/4*100);return Math.round((CUR.step+clamp(CUR.sub||0,0,1))/4*100);}
 function subProg(f){CUR.sub=f;const e=$('#pbarFill');if(e)e.style.width=pbarPct()+'%';}
-function goStep(i){CUR.sub=0;CUR.intro=false;$('#coreBody').classList.toggle('stack',i>=2);coreNote('');Voice.cancel();VoiceQ.stop();Stage.stop();Place.setHandler(null);$('#coreBody').classList.remove('briefMode');if(W3.mode==='brief')W3.setMode('off');CUR.step=i;Prog.begin(CUR.core,i);renderCoreHead();const c=CUR.core;
+function goStep(i){CUR.sub=0;CUR.intro=false;$('#coreBody').dataset.cs=CUR.core+'-'+i;$('#coreBody').classList.toggle('stack',i>=2);coreNote('');Voice.cancel();VoiceQ.stop();Stage.stop();Place.setHandler(null);$('#coreBody').classList.remove('briefMode');if(W3.mode==='brief')W3.setMode('off');CUR.step=i;Prog.begin(CUR.core,i);renderCoreHead();const c=CUR.core;
  const fns=[stepBrief,[null,expC1,expC2,expC3][c],[null,matchC1,matchPairs,matchPairs][c],stepTest];fns[i](c);}
 function completeStep(c,i){const first=!S.cores[c][i];if(first){S.cores[c][i]=1;save();}const stars=Prog.finish(c,i);renderCoreHead();sfx('unlock');
  if(i===1){goStep(2);return;}
@@ -1855,7 +1864,7 @@ function wireIcon(w){const cv=document.createElement('canvas');cv.width=88;cv.he
 function expC2(c){const done=new Set(S.nb.wire.map(r=>r.key));let si=C2ST.findIndex(s=>!done.has(s.key));if(si<0)si=0;
  const st={si,A:null,B:null,phase:0,pred:null,flA:new Flow(),flB:new Flow(),bA:0,bB:0,tA:0,tB:0,run:false};
  $('#stageCol').innerHTML=stageHTML(`<div class="probeZone drop" id="zA" data-s="A" style="left:37%;top:20%;width:14%;height:60%">A<br>teli</div><div class="probeZone drop" id="zB" data-s="B" style="left:87%;top:20%;width:12.5%;height:60%">B<br>teli</div>`)+
-  `<div class="ctrlRow" style="width:100%"><button class="btn dk" id="rstBtn" style="flex:1">${icon('replay')} Devreyi Sıfırla</button><button class="btn" id="stuckBtn" style="flex:1"></button></div><div id="subtitle"><span class="tx"></span></div>`;
+  `<div class="ctrlRow" style="width:100%"><button class="btn dk" id="rstBtn" style="flex:1">${icon('replay')} Devreyi Sıfırla</button><button class="btn" id="stuckBtn" style="flex:1"></button></div>`;
  Stage.mount($('.stageWrap'));
  Stage.start((cx,t,dt)=>{stageBG(cx,'#20160f');st.flA.update(dt);st.flB.update(dt);st.bA+=(st.tA-st.bA)*Math.min(1,dt*3);st.bB+=(st.tB-st.bB)*Math.min(1,dt*3);
   c2Draw(cx,0,st.A,st.run?st.flA:null,st.bA,st.A?'A: '+wireLabel(st.A):'A Devresi',{lc:'#ffd27a'});c2Draw(cx,500,st.B,st.run?st.flB:null,st.bB,st.B?'B: '+wireLabel(st.B):'B Devresi',{lc:'#ffd27a'});
@@ -1917,7 +1926,7 @@ function expC3(c){const st={pos:.5,n:2,flow:new Flow(),br:0,broken:0,task:0,phas
   {t:'Zor görev: Devreye <b>ekstra pil</b> taktık! Ampulü patlatmadan parlak tut: göstergeyi <b>yeşil bölgede</b> 2 saniye tut.',kind:'safe'}];
  $('#stageCol').innerHTML=stageHTML(`<div id="rheoGrab" title="Sürgüyü tutup kaydır" style="position:absolute;left:30%;top:44%;width:41%;height:50%;cursor:ew-resize;touch-action:none;border-radius:14px"></div>`)+`<div class="panel" style="width:100%;padding:3px 14px;display:flex;align-items:center;gap:12px;font-size:.82em">
    <b style="white-space:nowrap">← 1 yönü</b><input type="range" id="rheo" min="0" max="1000" value="500" style="flex:1;height:26px;accent-color:#e0ad4a"><b style="white-space:nowrap">2 yönü →</b></div>
-   <div class="ctrlRow" style="width:100%"><button class="btn dk" id="rstBtn" style="flex:1">${icon('replay')} Devreyi Sıfırla</button><button class="btn" id="stuckBtn" style="flex:1"></button></div><div id="subtitle"><span class="tx"></span></div>`;
+   <div class="ctrlRow" style="width:100%"><button class="btn dk" id="rstBtn" style="flex:1">${icon('replay')} Devreyi Sıfırla</button><button class="btn" id="stuckBtn" style="flex:1"></button></div><div id="expQ" class="underQ"></div>`;
  const rg=$('#rheo');
  /* sahnedeki reostanın sürgüsünü fare/dokunmayla doğrudan kaydırma */
  const grab=$('#rheoGrab');let grabbing=false;
@@ -1936,25 +1945,25 @@ function expC3(c){const st={pos:.5,n:2,flow:new Flow(),br:0,broken:0,task:0,phas
   else if(T.kind==='min'&&st.pos<=.03)finishTask(10,'En sönük konum! Elektriğin geçtiği direnç teli en uzun, direnç en büyük.');
   else if(T.kind==='max'&&st.pos>=.97)finishTask(10,'En parlak konum! Elektriğin geçtiği direnç teli en kısa, direnç en küçük.');
   else if(T.kind==='safe'){const bb=rheoB(st.pos,st.n);if(bb>1.32){st.over+=dt;if(st.over>.35)pop();}else st.over=0;if(bb>=1&&bb<=1.3){st.hold+=dt;if(st.hold>=2)finishTask(15,'Muhteşem! Reosta ampulü korudu: direnci ayarlayarak güvenli parlaklıkta tuttunuz.');}else st.hold=Math.max(0,st.hold-dt*2);updMeter();}});
- const sub=tx=>{$('#subtitle').innerHTML=`<span class="tx">${tx}</span>`;};
+ const sub=tx=>{Tesla.say(tx,{speak:false});};
  rg.addEventListener('input',()=>{const np=rg.value/1000;st.dir=np<st.pos-.002?1:np>st.pos+.002?2:st.dir;st.pos=np;updGauge();if(TASKS[st.task]&&TASKS[st.task].kind!=='safe')updMeter();});
  rg.addEventListener('change',()=>{st.dir=0;});
- const gauge=()=>`<svg viewBox="0 0 200 130" style="width:100%;max-width:300px;display:block;margin:auto"><defs><linearGradient id="gg"><stop offset="0" stop-color="#62e07a"/><stop offset=".5" stop-color="#ffd84a"/><stop offset="1" stop-color="#ff5a3c"/></linearGradient></defs>
+ const gauge=()=>`<svg viewBox="0 30 200 106" style="width:100%;max-width:300px;display:block;margin:auto"><defs><linearGradient id="gg"><stop offset="0" stop-color="#62e07a"/><stop offset=".5" stop-color="#ffd84a"/><stop offset="1" stop-color="#ff5a3c"/></linearGradient></defs>
    <path d="M20 115A80 80 0 0 1 180 115" fill="none" stroke="#000" stroke-width="22"/><path d="M20 115A80 80 0 0 1 180 115" fill="none" stroke="url(#gg)" stroke-width="15"/>
    <text x="18" y="128" font-size="12" font-weight="700" fill="#e6f9ff" font-family="Chakra Petch,Exo 2,sans-serif">az</text><text x="166" y="128" font-size="12" font-weight="700" fill="#e6f9ff" font-family="Chakra Petch,Exo 2,sans-serif">çok</text>
    <g id="needle" style="transform-origin:100px 115px;transition:transform .25s"><line x1="100" y1="115" x2="100" y2="45" stroke="#fff" stroke-width="6" stroke-linecap="round"/></g><circle cx="100" cy="115" r="10" fill="#c8743a" stroke="#000" stroke-width="3"/>
-   <text x="100" y="92" text-anchor="middle" font-size="15" font-weight="700" fill="#b8fbff" font-family="Chakra Petch,Exo 2,sans-serif">Direnç (Ω)</text></svg>`;
+   <text x="100" y="131" text-anchor="middle" font-size="11" font-weight="700" fill="#b8fbff" font-family="Chakra Petch,Exo 2,sans-serif">Direnç (Ω)</text></svg>`;
  const updGauge=()=>{const n=$('#needle');if(n){const k=(rheoR(st.pos)-.2)/3;n.style.transform=`rotate(${-80+160*k}deg)`;}};
  const updMeter=()=>{const m=$('#bm');if(!m)return;const b=rheoB(st.pos,st.n);m.style.width=clamp(b/1.6*100,0,100)+'%';m.style.background=b>1.32?'#ff5a3c':b>=1?'#62e07a':'#ffd84a';const h=$('#holdT');if(h)h.textContent=st.hold>0?('Yeşil bölgede: '+st.hold.toFixed(1)+' sn'):'';};
  const render=()=>{const T=TASKS[st.task];subProg(st.task/TASKS.length);
   $('#sideCol').innerHTML=`${teamBanner()}<div class="panel" style="padding:12px"><h3 style="margin:0 0 6px">${icon('clock')} Direnç Kadranı</h3>${gauge()}
-   <div style="margin-top:8px;font-weight:800;font-size:.85em">Ampul zorlanma göstergesi</div><div style="position:relative;height:26px;border:3px solid #000;border-radius:12px;background:#0008;overflow:hidden">
+   <div style="margin-top:8px;font-weight:800;font-size:.85em">Ampul zorlanma göstergesi</div><div style="position:relative;height:16px;border:2px solid #000;border-radius:8px;background:#0008;overflow:hidden">
     <div style="position:absolute;left:${1/1.6*100}%;width:${.3/1.6*100}%;top:0;bottom:0;background:#62e07a55"></div><div style="position:absolute;left:${1.32/1.6*100}%;right:0;top:0;bottom:0;background:#ff5a3c55"></div>
     <div id="bm" style="position:absolute;left:0;top:6px;height:8px;border-radius:4px;transition:width .15s"></div></div><div id="holdT" style="font-weight:800;color:var(--green);min-height:1.2em"></div></div>
-   <div class="panel" style="padding:12px">${stepsHTML(TASKS.map(x=>x.t.replace(/<[^>]+>/g,'')),st.task)}</div><div id="expQ"></div>
+   <div class="panel" style="padding:12px">${stepsHTML(TASKS.map(x=>x.t.replace(/<[^>]+>/g,'')),st.task)}</div>
    ${st.task>=TASKS.length?`<div class="doneRow"><button class="btn dk rpBtn">${icon('replay')} Tekrar Oyna</button><button class="btn gr" id="finC3">${icon('arrowR')} Sıradaki Bölüme Geç</button></div>`:''}`;
   updGauge();updMeter();if(st.task>=TASKS.length){$('#finC3').addEventListener('click',()=>{sfx('ok');completeStep(c,1);});return;}
-  const t=null,box=$('#expQ');
+  const t=null,box=$('#expQ');box.innerHTML='';
   if(T.kind==='pred'&&st.phase===0){const card=el('div','qcard');card.innerHTML=`<span class="tag">TAHMİN ET</span><h4>${T.t}</h4><div class="opts row">${['Artar','Azalır','Değişmez'].map(o=>`<button class="opt" data-p="${o}"><b>${o==='Artar'?'↑':o==='Azalır'?'↓':'='}</b>Parlaklık ${o.toLowerCase()}</button>`).join('')}</div>`;box.appendChild(card);
    $$('.opt',card).forEach(b=>b.addEventListener('click',()=>{sfx('click');st.pred=b.dataset.p;st.phase=1;st.ref=st.pos;render();sub(`Tahmin alındı! Şimdi sürgüyü ${T.dir===1?'SOLA (1 yönü)':'SAĞA (2 yönü)'} kaydırın ve ampulü gözlemleyin.`);}));
    sub('Önce tahmin edin: sürgü hareket edince ampul ne olacak?');}
@@ -2159,8 +2168,8 @@ const W3={ok:true,mode:'off',t:0,scene:'atolye',state:{power:0,glitch:0,broken:1
   const b=$('#bubble');if(this.mode!=='off'&&b.classList.contains('on')){b.classList.add('w3');const hs=this.headScreen();
    if(this.camera.aspect<1){b.style.left='12px';b.style.bottom='auto';b.style.top=(innerHeight*.2)+'px';}
    else if(this.mode==='map'&&$('#cc1')&&$('#cc2')){const L=$('#cc1').getBoundingClientRect().right+12,R=$('#cc2').getBoundingClientRect().left-12,E=$('#energy').getBoundingClientRect().top;
-    if(R-L>220){b.style.maxWidth=(R-L)+'px';b.style.left=L+'px';b.style.bottom='auto';b.style.top=Math.max(74,E-b.offsetHeight-12)+'px';}else{b.style.maxWidth='calc(100vw - 24px)';b.style.left='12px';b.style.bottom='auto';b.style.top='74px';}}
-   else{b.style.maxWidth='';b.style.left=clamp(hs.x+this._th*.18,10,innerWidth-Math.min(480,innerWidth*.9)-10)+'px';b.style.bottom='auto';b.style.top=clamp(hs.y+this._th*.16,74,innerHeight-b.offsetHeight-10)+'px';}}},
+    if(R-L>220){const bw=Math.min(R-L,460);b.style.maxWidth=bw+'px';b.style.left=clamp(hs.x-b.offsetWidth/2,L,R-b.offsetWidth)+'px';b.style.bottom='auto';b.style.top=Math.max(74,hs.y-this._th*.06-b.offsetHeight-10)+'px';}else{b.style.maxWidth='calc(100vw - 24px)';b.style.left='12px';b.style.bottom='auto';b.style.top='74px';}}
+   else{b.style.maxWidth='';b.style.left=clamp(hs.x+this._th*.42,10,innerWidth-Math.min(480,innerWidth*.9)-10)+'px';b.style.bottom='auto';b.style.top=clamp(hs.y-this._th*.02,74,innerHeight-b.offsetHeight-10)+'px';}}},
  moveTesla(dt){const e=this.tEl,L=this._tl;if(!L||!L[2])return;const vw=innerWidth,vh=innerHeight;const w=this._th*720/962;
   let x=L[0]*vw+(this.walk?this.walk.x:0),y=vh-(L[1]*vh)-this._th+(this.walk?this.walk.y:0);x+=(this.ppx||0)*-22;
   const sc=this.walk?this.walk.s:1;e.style.transform=`translate(${x.toFixed(1)}px,${y.toFixed(1)}px) scale(${sc.toFixed(3)})`;},
@@ -2474,9 +2483,9 @@ function stepBrief(c){const B=BRIEF[c];let spoken=false;
  const body=$('#coreBody');body.classList.add('briefMode');
  $('#stageCol').innerHTML=`<div style="flex:1"></div><div id="briefSub" class="briefSub"><span class="spk">${icon('voice')}</span><span class="tx"></span></div>
   <div class="ctrlRow" style="width:100%;justify-content:center"><button class="btn dk" id="brAgain">${icon('replay')} Tekrar Dinle</button><button class="btn dk" id="brSkip">${icon('next')} Atla</button></div>`;
- $('#sideCol').innerHTML=`<div class="panel briefCard"><h3 style="margin-top:0">${icon('flask')} Görevin</h3><ol class="goals">${B.goals.map((g,i)=>`<li style="animation-delay:${.4+i*.5}s">${g}</li>`).join('')}</ol></div><div id="briefQ"></div>`;
+ $('#sideCol').innerHTML=`<div class="panel briefCard hidden" id="brGoals"><h3 style="margin-top:0">${icon('flask')} Görevin</h3><ol class="goals">${B.goals.map((g,i)=>`<li style="animation-delay:${.4+i*.5}s">${g}</li>`).join('')}</ol></div><div id="briefQ"></div>`;
  if(W3.ok){W3.setMode('brief');if(W3.camera.aspect<1)W3.shot([-3.0,2.6,5.2],[-3.5,2.1,1.6]);else W3.shot([-1.3,2.55,6.4],[-2.4,2.05,.9]);W3.tesla.setAction('idle');W3.tesla.look=.25;W3.slots[c].flash=1;}
- const showQ=()=>{if(spoken||curScreen!=='core'||CUR.step!==0)return;spoken=true;VoiceQ.stop();if(W3.ok)W3.tesla.setAction('point');
+ const showQ=()=>{if(spoken||curScreen!=='core'||CUR.step!==0)return;spoken=true;$('#brGoals')&&$('#brGoals').classList.remove('hidden');VoiceQ.stop();if(W3.ok)W3.tesla.setAction('point');
   $('#briefSub .tx').innerHTML='Başlamadan önce küçük bir ısınma sorusu!';
   const host=$('#briefQ');host.innerHTML='';const card=el('div','qcard');const q=B.q;
   card.innerHTML=`<span class="tag">ISINMA SORUSU · Yıldızı etkilemez</span><h4>${q.q}</h4><div class="opts">${q.o.map((o,i)=>`<button class="opt" data-i="${i}"><b>${'ABC'[i]}</b><span>${o}</span></button>`).join('')}</div><div class="fbx"></div>`;host.appendChild(card);
@@ -2485,7 +2494,7 @@ function stepBrief(c){const B=BRIEF[c];let spoken=false;
    $('.fbx',card).innerHTML=`<div class="fb ${ok?'ok':'info'}">${ok?icon('check')+' Harika, doğru! ':icon('bulb')+' Hatırlatma: '}${q.e}</div><button class="btn big gr pulse" id="brGo" style="width:100%;margin-top:10px">${icon('play')} Göreve Başla</button>`;
    if(W3.ok)W3.tesla.setAction(ok?'cheer':'idle');
    $('#brGo').addEventListener('click',()=>{sfx('ok');if(!S.cores[c][0]){S.cores[c][0]=1;save();}goStep(1);});}));};
- const play=()=>{spoken=false;$('#briefQ').innerHTML='';$('#briefSub .tx').innerHTML=B.text;$('#briefSub .tx').style.animation='none';void $('#briefSub .tx').offsetWidth;$('#briefSub .tx').style.animation='';
+ const play=()=>{spoken=false;$('#briefQ').innerHTML='';$('#brGoals')&&$('#brGoals').classList.add('hidden');$('#briefSub .tx').innerHTML=B.text;$('#briefSub .tx').style.animation='none';void $('#briefSub .tx').offsetWidth;$('#briefSub .tx').style.animation='';
   VoiceQ.play(B.id,B.text,()=>setTimeout(showQ,300));};
  $('#brAgain').addEventListener('click',()=>{sfx('click');play();});
  $('#brSkip').addEventListener('click',()=>{sfx('click');showQ();});
@@ -2547,9 +2556,9 @@ function expC1(c){
  const termBtns=Object.keys(C1T).map(k=>`<button class="term" data-t="${k}" style="left:${px(C1T[k][0])};top:${py(C1T[k][1])}" aria-label="${C1NAME[k]}"></button>`).join('');
  $('#stageCol').innerHTML=stageHTML(`${termBtns}<div class="probeZone drop" id="probeZone" style="left:${px(440)};top:${py(370)};width:${pw(130)};height:${ph(134)}">Madde<br>buraya</div>
    <button id="swZone" aria-label="Anahtarı aç veya kapat" style="position:absolute;left:${px(700)};top:${py(347)};width:${pw(120)};height:${ph(123)};border-radius:16px;cursor:pointer;background:transparent;border:0;touch-action:manipulation"></button>`)+
-  `<div class="ctrlRow" style="width:100%"><button class="btn big cy" id="swBtn" style="flex:2"></button><button class="btn dk" id="rstBtn">${icon('replay')} Devreyi Sıfırla</button><button class="btn" id="stuckBtn"></button></div><div id="subtitle"><span class="tx"></span></div>`;
+  `<div class="ctrlRow" style="width:100%"><button class="btn big cy" id="swBtn" style="flex:2"></button><button class="btn dk" id="rstBtn">${icon('replay')} Devreyi Sıfırla</button><button class="btn" id="stuckBtn"></button></div>`;
  const wrap=$('.stageWrap');Stage.mount(wrap);if(zoom){Stage.setView(V);wrap.classList.add('zoomed');}
- const sub=tx=>{$('#subtitle').innerHTML=`<span class="tx">${tx}</span>`;};
+ const sub=tx=>{if(curScreen==='core')Tesla.say(tx,{speak:false});};
  const recompute=()=>{const an=c1Analyze(st.cables);st.an=an;st.path=an.ok?c1LoopPath(an,!!(st.mat&&MAT[st.mat].liq)):null;};
  const circuitOn=()=>st.an&&st.an.ok&&st.clT&&(st.joined||(st.mat&&MAT[st.mat].cond));
  const applyFlow=()=>{if(circuitOn()){st.flow.tg=65;st.brT=st.joined?1:MAT[st.mat].b;}else{st.flow.tg=0;st.brT=0;}};
@@ -3346,6 +3355,9 @@ function init(){W3.init();Voice.init();Tesla.init();FX.init();BG.init();Place.in
  document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal();toggleNotebook(false);}});
  show('title');requestAnimationFrame(loop);}
 init();
+/* Deney adımları düzeneğin altında yatay şerit olur; raf ve kadran kutuları vurgulanır */
+new MutationObserver(()=>{$$('#sideCol .panel').forEach(p=>{if($('h3',p)&&!p.classList.contains('accentP')&&!p.classList.contains('briefCard'))p.classList.add('accentP');});
+ const st=$('#sideCol .step');if(!st)return;const p=st.closest('.panel');const sc=$('#stageCol');if(!p||!sc)return;let h=$('#stepStrip');if(!h){h=el('div','');h.id='stepStrip';sc.appendChild(h);}h.innerHTML='';h.appendChild(p);}).observe($('#sideCol'),{childList:true,subtree:true});
 /* Bölüm bitince yalnızca bitiş düğmeleri parlak kalır */
 new MutationObserver(()=>{$('#coreBody').classList.toggle('doneMode',!!$('#sideCol .nextBtn:not(.hidden),#sideCol .doneRow:not(.hidden)'));}).observe($('#sideCol'),{childList:true,subtree:true,attributes:true,attributeFilter:['class']});
 /* Çekirdek ekranında Tesla'nın sözleri ekrana yazılmaz (deneyin üzerine binmez).
