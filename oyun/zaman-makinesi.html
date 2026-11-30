@@ -866,11 +866,10 @@ body.w3on #mapSide{background:var(--glass)}
 .underQ{width:100%}
 /* 1. çekirdek: tahmin kartı aşağıya uzar, seçenekler alt alta (öğrenci tahtada rahat yetişir); "Kabloları Sök" üstte */
 #coreBody[data-cs="1-1"] #rebuildBtn{order:-2;min-height:40px!important;font-size:.8em!important;padding:4px 12px!important}
-#coreBody[data-cs="1-1"] #expQ:not(:empty){flex:1 1 auto;display:flex;flex-direction:column;min-height:0}
-#coreBody[data-cs="1-1"] #expQ>.qcard{flex:1 1 auto;display:flex;flex-direction:column}
-#coreBody[data-cs="1-1"] #expQ .opts{margin-top:auto;flex-direction:column!important;gap:10px}
-#coreBody[data-cs="1-1"] #expQ .opts .opt{min-height:clamp(56px,8vh,84px);font-size:1.1em;justify-content:flex-start}
-#coreBody[data-cs="1-1"] #expQ .qcard>.btn{margin-top:auto!important;min-height:clamp(56px,8vh,84px)}
+#coreBody[data-cs="1-1"] #expQ:not(:empty){margin-top:auto}
+#coreBody[data-cs="1-1"] #expQ .opts{flex-direction:column!important;gap:10px}
+#coreBody[data-cs="1-1"] #expQ .opts .opt{min-height:clamp(52px,7vh,76px);font-size:1.1em;justify-content:flex-start}
+#coreBody[data-cs="1-1"] #expQ .qcard>.btn{min-height:clamp(52px,7vh,76px)}
 #coreBody.briefMode #sideCol{justify-content:center}
 #coreBody.briefMode #brGoals{font-size:1.3em;padding:22px 26px!important;margin:auto 0;width:min(560px,100%)}
 #coreBody.briefMode #brGoals h3{font-size:1.25em}
