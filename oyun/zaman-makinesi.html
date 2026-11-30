@@ -864,6 +864,8 @@ body.w3on #mapSide{background:var(--glass)}
 /* bölümler ekranı */
 .introP{font-size:clamp(1em,2.1vh,1.6em);width:min(1000px,100%)!important;flex:none!important;margin:auto!important}.introL li{padding:clamp(10px,1.6vh,18px) 16px}
 .underQ{width:100%}
+#coreBody.stack #stageCol{justify-content:safe center!important}
+@media (orientation:landscape) and (max-height:520px){#coreBody.stack{overflow-y:auto!important;align-items:stretch}#coreBody.stack #stageCol{flex:none}}
 /* görsel sorunun üstünde, boşluksuz */
 .qcard.hasImg>.qimgW{position:relative;overflow:hidden;margin:0 0 10px;clip-path:var(--cutS);box-shadow:inset 0 0 0 2px var(--line)}
 
@@ -1221,6 +1223,8 @@ let S;
 function load(){try{const s=JSON.parse(localStorage.getItem(SAVE_KEY));if(s&&s.cores&&s.set){const d=DEF();return Object.assign(d,s,{set:Object.assign(d.set,s.set),nb:Object.assign(d.nb,s.nb)});}}catch(e){}return DEF();}
 function save(){try{localStorage.setItem(SAVE_KEY,JSON.stringify(S));}catch(e){}}
 S=load();
+/* Yeni girişte önceki takım yarışmasının sonuçları gösterilmez */
+if(S.nb)S.nb.race=null;(S.teams||[]).forEach(t=>{t.score=0;if(t.race)t.race.p=0;});
 
 function coreDone(c){return S.cores[c].every(Boolean);}
 function coreUnlocked(c){return c===1||coreDone(c-1);}
@@ -1462,7 +1466,7 @@ function show(id,arg){Voice.cancel();Narr.stop();Stage.stop();Race.stopTimer();P
 
 function renderScore(bump,team){const sb=$('#scorebar');
  // Takım puanları yalnızca takım yarışması bölümünde görünür.
- if(!S.teams.length||!['race','raceSetup','teams','report','raceSim','golden','winner'].includes(curScreen)){sb.innerHTML='';return;}
+ if(!S.teams.length||!['winner'].includes(curScreen)){sb.innerHTML='';return;}
  sb.innerHTML=S.teams.map((t,i)=>`<div class="chip ${i===S.turn%S.teams.length&&curScreen!=='title'?'turn':''}" style="--c:${t.color}" data-i="${i}" title="${esc(t.name)}"><span class="ic">${icon(t.icon)}</span><span class="pts">${t.score}</span></div>`).join('');
  if(bump&&team){const i=S.teams.indexOf(team);const c=sb.children[i];if(c){c.animate([{transform:'scale(1)'},{transform:'scale(1.25)'},{transform:'scale(1)'}],{duration:500});}}}
 
@@ -1889,7 +1893,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('.rpBtn');if(!b||
  if(i===1){if(c===1)S.nb.mat=[];if(c===2)S.nb.wire=[];if(c===3){S.nb.rheo=[];S.nb.rheoSafe=0;}save();}goStep(i);});
 function pbarPct(){if(CUR.intro)return Math.round(S.cores[CUR.core].filter(Boolean).length/4*100);return Math.round((CUR.step+clamp(CUR.sub||0,0,1))/4*100);}
 function subProg(f){CUR.sub=f;const e=$('#pbarFill');if(e)e.style.width=pbarPct()+'%';}
-function goStep(i){$('#coreBody').classList.remove('qOnly');document.body.classList.toggle('testOn',i===3);CUR.sub=0;CUR.intro=false;$('#coreBody').dataset.cs=CUR.core+'-'+i;$('#coreBody').classList.toggle('stack',i>=2);coreNote('');Voice.cancel();VoiceQ.stop();Stage.stop();Place.setHandler(null);$('#coreBody').classList.remove('briefMode');if(W3.mode==='brief')W3.setMode('off');CUR.step=i;Prog.begin(CUR.core,i);renderCoreHead();const c=CUR.core;
+function goStep(i){VoiceQ.stop();Tesla.quiet();$('#coreBody').classList.remove('qOnly');document.body.classList.toggle('testOn',i===3);CUR.sub=0;CUR.intro=false;$('#coreBody').dataset.cs=CUR.core+'-'+i;$('#coreBody').classList.toggle('stack',i>=2);coreNote('');Voice.cancel();VoiceQ.stop();Stage.stop();Place.setHandler(null);$('#coreBody').classList.remove('briefMode');if(W3.mode==='brief')W3.setMode('off');CUR.step=i;Prog.begin(CUR.core,i);renderCoreHead();const c=CUR.core;
  const fns=[stepBrief,[null,expC1,expC2,expC3][c],[null,matchC1,matchPairs,matchPairs][c],stepTest];fns[i](c);}
 function completeStep(c,i){const first=!S.cores[c][i];if(first){S.cores[c][i]=1;save();}const stars=Prog.finish(c,i);renderCoreHead();sfx('unlock');
  if(i===1){goStep(2);return;}
@@ -2147,10 +2151,10 @@ const CTEST={
 (function(){const Y={"1": [{"q": "Görseldeki devrelerden birinin beherglasında tuzlu su, diğerinde şekerli su vardır. Ampulü yanan devredeki sıvı hangisidir?", "o": ["Kolonya", "Alkollü su", "Şekerli su", "Tuzlu su"], "a": 3, "e": "Tuzlu su sıvı iletkendir, ampulü yakar. Şekerli su yalıtkandır.", "h": "Deneyde ampulü yakan sıvıyı hatırla.", "img": "qi_q1", "k": "FB.6.6.1"}, {"q": "Görseldeki elektrik kablosunun hangi kısmı elektriği iletir?", "o": ["Dıştaki plastik kılıf", "Plastik ve bakır birlikte", "Kılıfın üstündeki boya", "İçteki bakır teller"], "a": 3, "e": "Bakır iletkendir, elektriği taşır. Dıştaki plastik yalıtkandır ve bizi korur.", "h": "Metaller elektriği iletir.", "img": "qi_q2", "k": "FB.6.6.1"}, {"q": "Görseldeki teknisyenin giydiği eldiven hangi maddeden yapılmalıdır?", "o": ["Kauçuk", "Alüminyum", "Bakır", "Demir"], "a": 0, "e": "Kauçuk yalıtkandır. Elektriğin vücuda geçmesini önler.", "h": "Elektriği iletmeyen bir madde seç.", "img": "qi_q3", "k": "FB.6.6.1"}, {"q": "Görseldeki maddeler test uçlarına sırayla konuluyor. Hangisinde ampul yanar?", "o": ["Mutfak süngeri", "Yün yumağı", "Alüminyum folyo", "Beyaz mum"], "a": 2, "e": "Alüminyum iletkendir. Yün, mum ve sünger yalıtkandır.", "h": "Metal olan maddeyi bul.", "img": "qi_q4", "k": "FB.6.6.1"}, {"q": "Görseldeki bardaklarda limon suyu, sirke, tuzlu su ve şekerli su vardır. Bunlardan hangisi yalıtkandır?", "o": ["Tuzlu su", "Sirke", "Limon suyu", "Şekerli su"], "a": 3, "e": "Limon suyu, sirke ve tuzlu su sıvı iletkendir. Şekerli su yalıtkandır.", "h": "İçinde tuz ya da ekşi bir madde olmayan sıvıyı düşün.", "img": "qi_q5", "k": "FB.6.6.1"}], "2": [{"q": "Görseldeki teller aynı cins ve kalınlıktadır. Soldaki tel kısa, sağdaki tel uzundur. Anahtarlar kapatılırsa hangi ampul daha parlak yanar?", "o": ["İkisi eşit yanar", "Sağdaki (uzun telli)", "İkisi de yanmaz", "Soldaki (kısa telli)"], "a": 3, "e": "Tel uzadıkça direnç artar. Kısa telli devrede ampul daha parlak yanar.", "h": "Uzun yolda arabalar daha çok zorlanır.", "img": "qi_q6", "k": "FB.6.6.2"}, {"q": "Görseldeki teller aynı cins ve uzunluktadır. Üstteki tel ince, alttaki tel kalındır. Hangisinin elektriksel direnci daha büyüktür?", "o": ["Direnç telin rengine bağlıdır", "İkisinin direnci eşittir", "Alttaki kalın telin", "Üstteki ince telin"], "a": 3, "e": "Dik kesit alanı küçük (ince) telin direnci daha büyüktür.", "h": "Geniş yolda arabalar daha rahat ilerler.", "img": "qi_q7", "k": "FB.6.6.2"}, {"q": "Görseldeki dar ve geniş yollar, iletken telin hangi özelliğine benzetilir?", "o": ["Rengine", "Cinsine", "Uzunluğuna", "Dik kesit alanına"], "a": 3, "e": "Yolun genişliği, telin dik kesit alanına (kalınlığına) benzer.", "h": "Şerit sayısı yolun genişliğini değiştirir.", "img": "qi_q8", "k": "FB.6.6.2"}, {"q": "Gümüşün elektriksel direnci bakırdan azdır. Buna rağmen görseldeki gibi kablolarda neden bakır kullanılır?", "o": ["Bakırın direnci gümüşten azdır", "Gümüş bakırdan daha pahalıdır", "Gümüş elektriği iletmez", "Bakır yalıtkandır"], "a": 1, "e": "Gümüş elektriği daha iyi iletir ama pahalıdır. Bu yüzden kablolarda bakır kullanılır.", "h": "Gümüşün takılarda ve paralarda kullanıldığını düşün.", "img": "qi_q9", "k": "FB.6.6.2"}, {"q": "Görseldeki öğrenci aynı uzunluk ve kalınlıkta bakır ve demir telleri kullanıyor. Hangi değişkenin etkisini inceliyor?", "o": ["İletkenin cinsinin", "Pil sayısının", "Dik kesit alanının", "İletkenin uzunluğunun"], "a": 0, "e": "Uzunluk ve kalınlık aynı, yalnızca telin cinsi farklı.", "h": "Teller arasında değişen tek özellik hangisi?", "img": "qi_q10", "k": "FB.6.6.2"}], "3": [{"q": "Görseldeki reostada sürgü, elektriğin geçtiği teli uzatacak yönde kaydırılıyor. Ampulün parlaklığı ne olur?", "o": ["Artar", "Değişmez", "Ampul hemen patlar", "Azalır"], "a": 3, "e": "Tel uzayınca direnç artar, ampulün parlaklığı azalır.", "h": "Tel uzadıkça direnç artar.", "img": "qi_q11", "k": "FB.6.6.3"}, {"q": "Görseldeki eski radyonun ses düğmesinde ne kullanılır?", "o": ["Yalıtkan bant parçası", "Değişken direnç", "Elektrik test ucu", "Büyük bir mıknatıs"], "a": 1, "e": "Eski radyolarda ses seviyesi değişken dirençle ayarlanır.", "h": "Ses seviyesi düğmeyle azar azar değişir.", "img": "qi_q12", "k": "FB.6.6.3"}, {"q": "Görseldeki ütünün sıcaklık ayar düğmesi çevrildiğinde ne değişir?", "o": ["Prizdeki fişin yeri", "Ütünün taban ağırlığı", "Ütünün dış rengi", "Devredeki elektriksel direnç"], "a": 3, "e": "Ütü, fırın ve saç kurutma makinelerinde sıcaklık değişken dirençle ayarlanır.", "h": "Reostanın nerelerde kullanıldığını hatırla.", "img": "qi_q13", "k": "FB.6.6.3"}, {"q": "Görseldeki ampul çok parlak yanıp ısınıyor. Ampulü korumak için reosta sürgüsü nasıl kaydırılmalıdır?", "o": ["Elektriğin geçtiği teli uzatacak şekilde", "Sürgü hızla ileri geri oynatılmalı", "Sürgü hiç oynatılmamalı", "Elektriğin geçtiği teli kısaltacak şekilde"], "a": 0, "e": "Tel uzayınca direnç artar, ampul sönükleşir ve korunur.", "h": "Ampulün sönükleşmesi için direnç artmalı.", "img": "qi_q14", "k": "FB.6.6.3"}, {"q": "Görseldeki lambanın ayar düğmesi çevrildikçe ışık azalıyor. Devredeki direnç nasıl değişiyor?", "o": ["Önce azalıp sonra artıyor", "Artıyor", "Azalıyor", "Değişmiyor"], "a": 1, "e": "Direnç arttıkça lambanın ışığı azalır.", "h": "Işık azalıyorsa elektrik daha çok zorlanıyor.", "img": "qi_q15", "k": "FB.6.6.3"}]},H={"1": ["Ampulün yanması için elektriğin maddenin içinden geçmesi gerekir.", "Deneyde ampulü yakan sıvıları hatırla.", "Elektriği iletmeyen maddeler bizi elektrikten korur.", "Fırtınalı havada gökyüzünde neler olur, düşün.", "Metaller elektriği iletir. Silgi bir metal mi?"], "2": ["Direnç, elektriğin ilerlerken ne kadar zorlandığını anlatır.", "Adil deneyde yalnızca incelenen özellik değişir.", "Deneyde bakır ve demir telleri karşılaştırdın. Hangisi ampulü daha parlak yaktı?", "Geniş yolda arabalar daha rahat ilerler.", "Filaman ısınarak ışık verir. Bunun için direnci nasıl olmalı?"], "3": ["Reosta, direnci ayarlamaya yarar.", "Direnç arttıkça elektrik daha çok zorlanır.", "Düğmesi çevrilince sıcaklığı değişen aleti düşün.", "Kısa tel mi, uzun tel mi daha az direnç gösterir?", "Direncin birimi bir bilim insanının adını taşır."]},K={"1": "FB.6.6.1", "2": "FB.6.6.2", "3": "FB.6.6.3"};
  for(const c of [1,2,3]){const o=CTEST[c].slice(0,5);o.forEach((q,i)=>{q.h=H[c][i];q.k=K[c];});const out=[];for(let i=0;i<5;i++){out.push(o[i],Y[c][i]);}CTEST[c].length=0;CTEST[c].push(...out);}})();
 function stepTest(c){const Q=CTEST[c];let qi=0;const r=sideReactor(c,'');
- const showQ=()=>{const t=null;subProg(qi/Q.length);$('#stageCol').innerHTML=`<div style="width:100%;max-width:900px"><div id="qHost"></div></div>`;
+ const showQ=()=>{VoiceQ.stop();Tesla.quiet();const t=null;subProg(qi/Q.length);$('#stageCol').innerHTML=`<div style="width:100%;max-width:900px"><div id="qHost"></div></div>`;
   const card=qCard($('#qHost'),Q[qi],{tagText:`Soru ${qi+1}/${Q.length}`,onRight:(tries,cd)=>{Prog.hit(tries===1,cd);r.charge((qi+1)/Q.length);FX.flow(cd,vizTarget(),CORE_META[c].color,22);
     const b=el('button','btn big cy',qi<Q.length-1?icon('arrowR')+' Sonraki Soru':icon('check')+' Testi Bitir');b.style.marginTop='12px';b.style.width='100%';cd.appendChild(b);
-    b.addEventListener('click',()=>{sfx('click');updateStarHud();qi++;if(qi<Q.length)showQ();else completeStep(c,3);});}});
+    b.addEventListener('click',()=>{VoiceQ.stop();Tesla.quiet();coreNote('');sfx('click');updateStarHud();qi++;if(qi<Q.length)showQ();else completeStep(c,3);});}});
   card.style.fontSize='1.12em';};
  showQ();Tesla.line('test_basla');}
 </script>
@@ -3180,7 +3184,7 @@ const Race={R:null,tm:null,
    for(let k=0;k<4;k++){const ty=types[(tp+k)%4],cand=pool.filter(q=>q.t===ty);if(cand.length>=T){ch=cand.slice(0,T);tp=(tp+k+1)%4;break;}}
    if(!ch)ch=pool.slice(0,T);if(ch.length<T)break;ch.forEach(q=>pool.splice(pool.indexOf(q),1));rounds.push({d,qs:shuffle(ch)});}
   return rounds;},
- start(qpt,mode){const T=S.teams.length;S.teams.forEach(t=>{t.jok={hint:1,swap:1};t.race={c:[0,0,0,0],t:[0,0,0,0],p:0};});save();
+ start(qpt,mode){const T=S.teams.length;S.teams.forEach(t=>{t.jok={hint:1,swap:0};t.score=0;t.race={c:[0,0,0,0],t:[0,0,0,0],p:0};});S.nb.race=null;save();
   if(!S.set.timer)S.set.timer=45;
   this.R={rounds:this.build(T,qpt),ri:0,ti:0,qpt,mode:mode||'seq',sim:S.teams.map(()=>({ri:0,done:false}))};show(mode==='sim'?'raceSim':'race');},
  cur(){const R=this.R;return{round:R.rounds[R.ri],q:R.rounds[R.ri].qs[R.ti],team:S.teams[R.ti]};},
@@ -3201,10 +3205,10 @@ Screens.raceSetup=()=>{if(!S.teams.length){setTimeout(()=>show('teams','race'),0
     <b>Sırayla Yarışma</b><span>Takımlar soruları sırayla cevaplar; her takımın cevaplama süresi vardır.</span></button>
   </div>
   <div class="panel" style="max-width:900px;width:100%">
-   <p style="margin-top:0">Her turda bütün takımlara <b>aynı zorlukta</b> soru gelir. Kolay: 10, orta: 20, zor: 30 puan. Eşitlikte <b>altın soru</b> sorulur.</p>
+   <p style="margin-top:0">Her turda bütün takımlara <b>aynı zorlukta</b> soru gelir. Her doğru cevap <b>1 doğru</b> sayılır; <b>en çok doğru cevap veren takım kazanır</b>. Eşitlikte <b>beraberlik</b> ilan edilir. Puanlar yarışma bitince açıklanır.</p>
    <div class="setRow"><span>Her takıma soru sayısı</span><div class="seg" id="qptSeg">${opts.map(n=>`<button class="btn ${n===S.set.qpt?'sel':''}" data-v="${n}">${n}</button>`).join('')}</div></div>
    <div class="setRow"><span>Cevaplama süresi</span><div class="seg" id="tmSeg">${[[30,'30 sn'],[45,'45 sn'],[60,'60 sn']].map(([v,l])=>`<button class="btn ${v===S.set.timer?'sel':''}" data-v="${v}">${l}</button>`).join('')}</div></div>
-   <div class="setRow"><span>Jokerler (her takıma 1'er)</span><div><b>${icon('bulb')} Laboratuvar Şefi İpucu</b>: ipucu verir, iki yanlış seçeneği eler.<br><b>${icon('swap')} Tahmin Değiştirme</b>: yanlış cevaptan sonra bir hak daha (yarım puan).</div></div>
+   <div class="setRow"><span>Joker (her takıma 1)</span><div><b>${icon('bulb')} Laboratuvar Şefi İpucu</b>: cevaplamadan önce ipucu verir, iki yanlış seçeneği eler. Verilen cevap değiştirilemez.</div></div>
    <p id="totQ" style="font-weight:900;color:var(--brass2)"></p>
   </div>
   <div class="menu"><button class="btn big gr pulse" id="raceGo">${icon('play')} Yarışmayı Başlat</button><button class="btn dk" id="raceTeams">${icon('users')} Takımları Düzenle</button></div>`;
@@ -3219,27 +3223,27 @@ Screens.raceSetup=()=>{if(!S.teams.length){setTimeout(()=>show('teams','race'),0
 
 Screens.race=()=>{if(!Race.R){show('raceSetup');return;}renderRaceSide();renderRaceQ();};
 function renderRaceSide(){const R=Race.R,max=Math.max(10,...S.teams.map(t=>t.race.p));
- $('#raceSide').innerHTML=`<h3 style="margin-top:0">${icon('trophy')} Yarış Puanları</h3><div class="lb">${S.teams.map((t,i)=>`<div class="lbRow" style="--c:${t.color};${i===R.ti?'box-shadow:0 0 0 3px var(--c) inset,0 0 18px var(--c)':''}"><span class="ic">${icon(t.icon)}</span><div style="flex:1"><div style="font-weight:800;font-size:.85em">${esc(t.name)}</div><div class="bar"><i style="width:${t.race.p/max*100}%"></i></div>
-  <div style="font-size:.75em;color:var(--muted)">${t.jok.hint?'İpucu ✓':'İpucu ✗'} · ${t.jok.swap?'Değiştir ✓':'Değiştir ✗'}</div></div><b>${t.race.p}</b></div>`).join('')}</div>
+ $('#raceSide').innerHTML=`<h3 style="margin-top:0">${icon('users')} Takımlar</h3><p style="margin:0 0 8px;color:var(--muted);font-size:.85em">Puanlar yarışma bitince açıklanır.</p><div class="lb">${S.teams.map((t,i)=>`<div class="lbRow" style="--c:${t.color};${i===R.ti?'box-shadow:0 0 0 3px var(--c) inset,0 0 18px var(--c)':''}"><span class="ic">${icon(t.icon)}</span><div style="flex:1"><div style="font-weight:800;font-size:.85em">${esc(t.name)}</div>
+  <div style="font-size:.75em;color:var(--muted)">${t.jok.hint?'İpucu jokeri var':'İpucu kullanıldı'}</div></div>${i===R.ti?'<b>Sıra</b>':''}</div>`).join('')}</div>
   <p style="color:var(--muted);font-weight:800">Tur ${R.ri+1} / ${R.rounds.length}</p><button class="btn dk" id="raceQuit">${icon('x')} Yarışı Bitir</button>`;
  $('#raceQuit').addEventListener('click',()=>{if(confirm('Yarış şimdi bitirilsin mi? Sonuçlar karneye yazılır.'))endRace();});}
 function renderRaceQ(){Race.stopTimer();const {round,q,team}=Race.cur();S.turn=Race.R.ti;save();renderScore();
  const st={usedSwap:false,answered:false,hinted:false};const host=$('#raceMain');
  host.innerHTML=`<div id="raceBanner" style="--c:${team.color}"><span class="ic">${icon(team.icon)}</span><div><div class="nm">${esc(team.name)}</div><div style="font-weight:800">Cevaplama sırası sizde!</div></div>
-   <div class="meta"><span class="diff d${q.d}">${DNAME[q.d]} · ${q.d*10} puan</span><br>${{mc:'Çoktan seçmeli',tf:'Doğru / Yanlış',fill:'Boşluk doldurma',m:'Eşleştirme'}[q.t]}</div>${S.set.timer?`<svg id="timerRing" viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="#0008" stroke="#000" stroke-width="8"/><circle id="tArc" cx="50" cy="50" r="42" fill="none" stroke="${team.color}" stroke-width="8" stroke-dasharray="264" stroke-dashoffset="0" transform="rotate(-90 50 50)" stroke-linecap="round"/><text id="tTxt" x="50" y="60" text-anchor="middle" font-size="30" font-weight="900" fill="#fbefd6">${S.set.timer}</text></svg>`:''}</div>
+   <div class="meta"><span class="diff d${q.d}">${DNAME[q.d]}</span><br>${{mc:'Çoktan seçmeli',tf:'Doğru / Yanlış',fill:'Boşluk doldurma',m:'Eşleştirme'}[q.t]}</div>${S.set.timer?`<svg id="timerRing" viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="#0008" stroke="#000" stroke-width="8"/><circle id="tArc" cx="50" cy="50" r="42" fill="none" stroke="${team.color}" stroke-width="8" stroke-dasharray="264" stroke-dashoffset="0" transform="rotate(-90 50 50)" stroke-linecap="round"/><text id="tTxt" x="50" y="60" text-anchor="middle" font-size="30" font-weight="900" fill="#fbefd6">${S.set.timer}</text></svg>`:''}</div>
   <div class="qcard" id="raceQ"><h4 style="font-size:1.25em">${q.t==='fill'?'Boşluğu doğru kelimeyle doldurun:':hlTerms(esc(q.q))}</h4><div id="qBody"></div><div class="fbx"></div>
    <div class="jokers" style="margin-top:12px">${team.jok.hint?`<button class="btn cy" id="jHint">${icon('bulb')} Laboratuvar Şefi İpucu</button>`:''}</div></div>`;
  const card=$('#raceQ'),body=$('#qBody'),fbx=$('.fbx',card);
  const lockAll=()=>{st.answered=true;$$('.opt,.chipw,.pick,.mR',card).forEach(b=>b.style.pointerEvents='none');const j=$('#jHint');if(j)j.remove();};
  const reveal=(ok,timeout)=>{lockAll();Race.stopTimer();team.race.t[q.d]++;
-  if(ok){const p=st.usedSwap?q.d*5:q.d*10;team.race.c[q.d]++;team.race.p+=p;addPoints(team,p,card);sfx('ok');card.classList.add('okFlash');Tesla.react(true);
-   fbx.innerHTML=`<div class="fb ok">${icon('check')} Doğru! +${p} puan. ${q.e}</div>`;}
-  else{sfx('spark');FX.sparks(card);if(timeout)Tesla.say('Tik tak! Süre doldu. Sorun değil, bir sonrakinde!',{speak:false,ms:2600});else Tesla.react(false);fbx.innerHTML=`<div class="fb no">${icon('x')} ${timeout?'Süre doldu.':'Yanlış.'} Doğru cevap: <b>${answerText(q)}</b>. ${q.e}</div>`;markCorrect();}
+  if(ok){team.race.c[q.d]++;team.race.p+=1;team.score+=1;save();FX.burstAt(card,team.color,26);sfx('ok');card.classList.add('okFlash');Tesla.react(true);
+   fbx.innerHTML=`<div class="fb ok">${icon('check')} Doğru! ${q.e}</div>`;}
+  else{sfx('spark');FX.sparks(card);if(timeout)Tesla.say('Tik tak! Süre doldu. Sorun değil, bir sonrakinde!',{speak:false,ms:2600});else Tesla.react(false);fbx.innerHTML=`<div class="fb no">${icon('x')} ${timeout?'Süre doldu.':'Yanlış.'} Bu cevap yanlış olarak kaydedildi.<br>Doğru cevap: <b>${answerText(q)}</b>.<br>${icon('bulb')} Neden? ${q.e}</div>`;markCorrect();}
   save();renderRaceSide();const last=Race.R.ri===Race.R.rounds.length-1&&Race.R.ti===S.teams.length-1;
   const nb=el('button','btn big cy pulse',last?icon('trophy')+' Sonuçları Gör':icon('arrowR')+' Sıradaki Takım');nb.style.marginTop='12px';nb.style.width='100%';fbx.appendChild(nb);
-  nb.addEventListener('click',()=>{sfx('click');const R=Race.R;R.ti++;if(R.ti>=S.teams.length){R.ti=0;R.ri++;}if(R.ri>=R.rounds.length)endRace();else{renderRaceSide();renderRaceQ();}});};
+  nb.addEventListener('click',()=>{VoiceQ.stop();Tesla.quiet();sfx('click');const R=Race.R;R.ti++;if(R.ti>=S.teams.length){R.ti=0;R.ri++;}if(R.ri>=R.rounds.length)endRace();else{renderRaceSide();renderRaceQ();}});};
  const wrong=(timeout)=>{card.classList.remove('shake');void card.offsetWidth;card.classList.add('shake');
-  if(!timeout&&team.jok.swap&&!st.usedSwap){Race.stopTimer();sfx('bad');FX.sparks(card);Tesla.say('Eyvah, kıvılcım! İsterseniz Tahmin Değiştirme jokerini kullanabilirsiniz.',{speak:false,ms:3000});
+  if(false){Race.stopTimer();sfx('bad');FX.sparks(card);Tesla.say('Eyvah, kıvılcım! İsterseniz Tahmin Değiştirme jokerini kullanabilirsiniz.',{speak:false,ms:3000});
    fbx.innerHTML=`<div class="fb no">${icon('x')} Yanlış cevap!</div><div class="menu" style="margin-top:10px;justify-content:flex-start"><button class="btn cu" id="jSwap">${icon('swap')} Tahmin Değiştir (yarım puan)</button><button class="btn dk" id="jReveal">${icon('eye')} Cevabı Göster</button></div>`;
    $('#jSwap').addEventListener('click',()=>{sfx('click');team.jok.swap=0;st.usedSwap=true;save();renderRaceSide();fbx.innerHTML='<div class="fb info">Tahmin Değiştirme jokeri kullanıldı. Bir hakkınız daha var!</div>';unlockAfterWrong();startTimer();});
    $('#jReveal').addEventListener('click',()=>{sfx('click');reveal(false);});}
@@ -3282,7 +3286,7 @@ function answerText(q){if(q.t==='tf')return q.a?'Doğru':'Yanlış';if(q.t==='m'
 /* Yarışma sonu: eşitlik varsa altın soru, sonra kazanan ekranı */
 function endRace(){Race.stopTimer();const R=Race.R;if(!R)return show('report');
  const top=Math.max(...S.teams.map(t=>t.race.p)),tied=S.teams.map((t,i)=>i).filter(i=>S.teams[i].race.p===top);
- if(tied.length>1&&!R.golden){R.golden={teams:tied,winner:null};show('golden');return;}
+ 
  finishRace();}
 function finishRace(){const R=Race.R;if(!R)return show('report');
  const top=Math.max(...S.teams.map(t=>t.race.p));let winners=S.teams.map((t,i)=>i).filter(i=>S.teams[i].race.p===top);
@@ -3297,7 +3301,7 @@ function finishRace(){const R=Race.R;if(!R)return show('report');
    ========================================================= */
 Screens.raceSim=()=>{const R=Race.R;if(!R){show('raceSetup');return;}const host=$('#simGrid');host.className='simGrid n'+S.teams.length;
  host.innerHTML=S.teams.map((t,i)=>`<div class="simP" id="sp${i}" style="--c:${t.color}"><div class="simH"><span class="ic">${icon(t.icon)}</span><b class="nm">${esc(t.name)}</b>
-   <span class="pg"></span><span class="sc">${t.race.p} puan</span><svg class="sring" viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="#0008" stroke="#000" stroke-width="8"/><circle class="arc" cx="50" cy="50" r="42" fill="none" stroke="${t.color}" stroke-width="9" stroke-dasharray="264" transform="rotate(-90 50 50)" stroke-linecap="round"/><text class="tt" x="50" y="62" text-anchor="middle" font-size="34" font-weight="900" fill="#fbefd6"></text></svg></div>
+   <span class="pg"></span><svg class="sring" viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="#0008" stroke="#000" stroke-width="8"/><circle class="arc" cx="50" cy="50" r="42" fill="none" stroke="${t.color}" stroke-width="9" stroke-dasharray="264" transform="rotate(-90 50 50)" stroke-linecap="round"/><text class="tt" x="50" y="62" text-anchor="middle" font-size="34" font-weight="900" fill="#fbefd6"></text></svg></div>
    <div class="simB"></div></div>`).join('');
  $('#simQuit').onclick=()=>{if(confirm('Yarışma şimdi bitirilsin mi? Mevcut puanlarla sonuç açıklanır.'))endRace();};
  S.teams.forEach((_,i)=>simQ(i));};
@@ -3310,18 +3314,18 @@ function simQ(ti){const R=Race.R,sp=R.sim[ti],team=S.teams[ti],P=$('#sp'+ti);if(
  if(q.t==='mc'||q.t==='tf'){const opts=q.t==='tf'?[['Doğru',true],['Yanlış',false]]:shuffle(q.o.map((o,i)=>[o,i]));body=`<div class="opts ${q.t==='tf'?'row':''}">${opts.map((o,k)=>`<button class="opt" data-v="${o[1]}"><b>${q.t==='tf'?(o[1]?icon('check'):icon('x')):L[k]}</b><span>${esc(o[0])}</span></button>`).join('')}</div>`;}
  else if(q.t==='fill'){const parts=q.q.split('____');body=`<p class="fillLine">${esc(parts[0])}<span class="blank">&nbsp;?&nbsp;</span>${esc(parts[1]||'')}</p><div class="tray">${shuffle(q.o.map((o,i)=>[o,i])).map(c=>`<button class="opt chipw" data-v="${c[1]}" style="flex:none"><span>${esc(c[0])}</span></button>`).join('')}</div>`;}
  else{const Ls=shuffle(q.p.map((_,i)=>i)),Rs=shuffle(q.p.map((_,i)=>i));body=`<p class="simHint">Soldakine, sonra sağdaki eşine dokun.</p><div class="mcols"><div class="mcol">${Ls.map(i=>`<button class="mL sL" data-i="${i}">${esc(q.p[i][0])}</button>`).join('')}</div><div class="mcol">${Rs.map(i=>`<button class="mR sR" data-i="${i}">${esc(q.p[i][1])}<span class="lab"></span></button>`).join('')}</div></div><button class="btn gr mChk" disabled>${icon('check')} Kontrol Et</button>`;}
- B.innerHTML=`<div class="simQ"><span class="diff d${q.d}">${DNAME[q.d]} · ${q.d*10}</span><h4>${q.t==='fill'?'Boşluğu doldur:':hlTerms(esc(q.q))}</h4>${body}<div class="sfb"></div>
+ B.innerHTML=`<div class="simQ"><span class="diff d${q.d}">${DNAME[q.d]}</span><h4>${q.t==='fill'?'Boşluğu doldur:':hlTerms(esc(q.q))}</h4>${body}<div class="sfb"></div>
   <div class="jokers">${team.jok.hint?`<button class="btn cy jH">${icon('bulb')} İpucu</button>`:''}</div></div>`;
  const fb=$('.sfb',B);const lock=()=>{st.answered=true;$$('.opt,.sL,.sR,.mChk,.jH',B).forEach(x=>x.disabled=true);clearInterval(Race.timers[ti]);};
  const markRight=()=>{if(q.t==='mc'||q.t==='tf')$$('.opt',B).forEach(b=>{if(String(q.a)===b.dataset.v)b.classList.add('ok');});
   if(q.t==='fill'){const bl=$('.blank',B);bl.textContent=q.o[q.a];bl.className='blank ok';}if(q.t==='m')$$('.sR',B).forEach(r=>{$('.lab',r).textContent='← '+q.p[+r.dataset.i][0];r.classList.add('ok');});};
- const next=()=>{const nb=el('button','btn big cy',sp.ri+1<R.rounds.length?icon('arrowR')+' Sonraki Soru':icon('check')+' Bitir');nb.style.width='100%';nb.style.marginTop='8px';fb.appendChild(nb);nb.onclick=()=>{sfx('click');sp.ri++;simQ(ti);};};
+ const next=()=>{const nb=el('button','btn big cy',sp.ri+1<R.rounds.length?icon('arrowR')+' Sonraki Soru':icon('check')+' Bitir');nb.style.width='100%';nb.style.marginTop='8px';fb.appendChild(nb);nb.onclick=()=>{VoiceQ.stop();Tesla.quiet();sfx('click');sp.ri++;simQ(ti);};};
  const reveal=(ok,timeout)=>{lock();team.race.t[q.d]++;
-  if(ok){const p=st.usedSwap?q.d*5:q.d*10;team.race.c[q.d]++;team.race.p+=p;team.score+=p;save();sfx('ok');FX.burstAt(P,team.color,24);P.classList.remove('okFlash');void P.offsetWidth;P.classList.add('okFlash');fb.innerHTML=`<div class="fb ok">${icon('check')} Doğru! +${p}</div>`;}
-  else{sfx('spark');FX.sparks($('.simQ',B));fb.innerHTML=`<div class="fb no">${icon('x')} ${timeout?'Süre doldu.':'Yanlış.'} Doğru cevap: <b>${esc(answerText(q))}</b></div>`;markRight();}
-  $('.sc',P).textContent=team.race.p+' puan';renderScore();next();};
+  if(ok){team.race.c[q.d]++;team.race.p+=1;team.score+=1;save();sfx('ok');FX.burstAt(P,team.color,24);P.classList.remove('okFlash');void P.offsetWidth;P.classList.add('okFlash');fb.innerHTML=`<div class="fb ok">${icon('check')} Doğru! ${esc(q.e)}</div>`;}
+  else{sfx('spark');FX.sparks($('.simQ',B));fb.innerHTML=`<div class="fb no">${icon('x')} ${timeout?'Süre doldu.':'Yanlış.'} Yanlış olarak kaydedildi.<br>Doğru cevap: <b>${esc(answerText(q))}</b>.<br>${icon('bulb')} Neden? ${esc(q.e)}</div>`;markRight();}
+  next();};
  const wrong=(timeout)=>{const card=$('.simQ',B);card.classList.remove('shake');void card.offsetWidth;card.classList.add('shake');
-  if(!timeout&&team.jok.swap&&!st.usedSwap){clearInterval(Race.timers[ti]);sfx('bad');fb.innerHTML=`<div class="fb no">${icon('x')} Yanlış!</div><div class="jokers"><button class="btn cu jS">${icon('swap')} Tahmin Değiştir</button><button class="btn dk jR">${icon('eye')} Cevabı Göster</button></div>`;
+  if(false){clearInterval(Race.timers[ti]);sfx('bad');fb.innerHTML=`<div class="fb no">${icon('x')} Yanlış!</div><div class="jokers"><button class="btn cu jS">${icon('swap')} Tahmin Değiştir</button><button class="btn dk jR">${icon('eye')} Cevabı Göster</button></div>`;
    $('.jS',fb).onclick=()=>{sfx('click');team.jok.swap=0;st.usedSwap=true;save();fb.innerHTML='<div class="fb info">Bir hakkın daha var (yarım puan).</div>';
     if(q.t==='m'){$$('.sR',B).forEach(r=>{r.style.boxShadow='';$('.lab',r).textContent='';delete r.dataset.got;});$$('.sL',B).forEach(l=>l.classList.remove('used','sel'));}if(q.t==='fill'){const bl=$('.blank',B);bl.innerHTML='&nbsp;?&nbsp;';bl.className='blank';}timer();};
    $('.jR',fb).onclick=()=>{sfx('click');reveal(false);};}
@@ -3372,8 +3376,8 @@ Screens.winner=()=>{const RC=S.nb.race;if(!RC){show('raceSetup');return;}const w
  const wt=ws.map(i=>S.teams[i]);const tie=ws.length>1;const col=wt[0]?wt[0].color:'#ffd84a';
  $('#winBox').innerHTML=`<svg viewBox="0 0 24 24" class="winTrophy" style="color:${col}">${IC.trophy}</svg>
   <h1 class="winTitle">${tie?'Beraberlik!':'Kazanan Takım'}</h1><div class="winName" style="--c:${col}">${wt.map(t=>`<span style="color:${t.color}">${icon(t.icon)} ${esc(t.name)}</span>`).join(' <small>ve</small> ')}</div>
-  ${RC.golden&&!tie?'<p class="winNote">Altın soruyu bilerek kazandı!</p>':''}
-  <div class="winList">${sorted.map(({t},k)=>`<div class="lbRow" style="--c:${t.color}"><b style="min-width:2em;text-align:left">${k+1}.</b><span class="ic">${icon(t.icon)}</span><div style="flex:1;text-align:left;font-weight:800">${esc(t.name)}</div><b>${t.race.p} puan</b></div>`).join('')}</div>
+  ${tie?'<p class="winNote">Takımlar aynı sayıda doğru cevap verdi.</p>':'<p class="winNote">En çok doğru cevabı verdi!</p>'}
+  <div class="winList">${sorted.map(({t},k)=>`<div class="lbRow" style="--c:${t.color}"><b style="min-width:2em;text-align:left">${k+1}.</b><span class="ic">${icon(t.icon)}</span><div style="flex:1;text-align:left;font-weight:800">${esc(t.name)}</div><b>${t.race.p} doğru</b></div>`).join('')}</div>
   <div class="menu"><button class="btn big cy" id="wRep">${icon('book')} Gözlem Karnesi</button><button class="btn big" id="wNew">${icon('replay')} Yeni Yarışma</button><button class="btn dk" id="wHome">${icon('home')} Atölyeye Dön</button></div>`;
  $('#wRep').onclick=()=>{sfx('click');show('report');};$('#wNew').onclick=()=>{sfx('click');show('raceSetup');};$('#wHome').onclick=()=>{sfx('click');show(S.storySeen?'map':'title');};
  sfx('win');FX.confetti(160);setTimeout(()=>Tesla.line('yaris_son',{mood:'jump',interrupt:true}),500);};
@@ -3402,14 +3406,14 @@ Screens.report=()=>{const host=$('#scr-report');const sorted=S.teams.slice().sor
  host.innerHTML=`<div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><h1 style="margin:0;flex:1">${icon('book')} Bilimsel Gözlem Karnesi</h1>
    <button class="btn" id="rpPrint">${icon('print')} Yazdır</button><button class="btn cy" id="rpRace">${icon('trophy')} Yeni Yarış</button><button class="btn dk" id="rpMap">${icon('home')} Atölyeye Dön</button></div>
   <div id="reportBody">
-   <div class="panel"><h2 style="margin-top:0">${icon('trophy')} Takım Sıralaması</h2>${S.teams.length?`<div class="podium">${sorted.map((t,i)=>`<div class="pod"><b style="color:${t.color}">${i+1}.</b><div class="col" style="--c:${t.color};height:${30+t.score/max*150}px;animation-delay:${i*.15}s">${t.score}</div><div style="font-weight:800;text-align:center;font-size:.85em">${esc(t.name)}</div></div>`).join('')}</div>`:'<p>Takım yok.</p>'}
-    ${RC?`<h3>Son Yarış (${RC.date}, takım başına ${RC.qpt} soru)</h3><table class="nb"><tr><th>Takım</th><th>Kolay</th><th>Orta</th><th>Zor</th><th>Yarış puanı</th></tr>${RC.teams.map(t=>`<tr><td style="font-weight:900;color:#7a3a12">${esc(t.name)}</td><td>${t.c[1]}/${t.t[1]}</td><td>${t.c[2]}/${t.t[2]}</td><td>${t.c[3]}/${t.t[3]}</td><td><b>${t.p}</b></td></tr>`).join('')}</table>`:'<p style="color:var(--muted)">Henüz takım yarışı oynanmadı.</p>'}
+   <div class="panel"><h2 style="margin-top:0">${icon('trophy')} Takım Sıralaması</h2>${S.teams.length&&RC?`<div class="podium">${sorted.map((t,i)=>`<div class="pod"><b style="color:${t.color}">${i+1}.</b><div class="col" style="--c:${t.color};height:${30+t.score/max*150}px;animation-delay:${i*.15}s">${t.score}</div><div style="font-weight:800;text-align:center;font-size:.85em">${esc(t.name)}</div></div>`).join('')}</div>`:'<p style="color:var(--muted)">Sıralama, bir takım yarışması bitince burada görünür.</p>'}
+    ${RC?`<h3>Son Yarış (${RC.date}, takım başına ${RC.qpt} soru)</h3><table class="nb"><tr><th>Takım</th><th>Kolay</th><th>Orta</th><th>Zor</th><th>Toplam doğru</th></tr>${RC.teams.map(t=>`<tr><td style="font-weight:900;color:#7a3a12">${esc(t.name)}</td><td>${t.c[1]}/${t.t[1]}</td><td>${t.c[2]}/${t.t[2]}</td><td>${t.c[3]}/${t.t[3]}</td><td><b>${t.p}</b></td></tr>`).join('')}</table>`:'<p style="color:var(--muted)">Henüz takım yarışı oynanmadı.</p>'}
     <h3>Çekirdek İlerlemesi</h3><p>${[1,2,3].map(c=>`${c}. ${CORE_META[c].name}: <b>${S.cores[c].filter(Boolean).length}/4</b>`).join('<br>')}</p></div>
    <div class="panel" id="rpNb" style="color:#2a1405;background:#fbefd6"></div></div>`;
  renderNotebook($('#rpNb'));$('#rpNb').insertAdjacentHTML('afterbegin',`<h2 style="margin-top:0;color:#7a3a12;text-shadow:none">Deney Verileri</h2>`);
  $('#rpPrint').addEventListener('click',()=>{sfx('click');const pa=$('#printArea');pa.innerHTML=`<h1>Zaman Makinesi: Nikola'nın Atölyesi — Bilimsel Gözlem Karnesi</h1><p>Tarih: ${new Date().toLocaleDateString('tr-TR')}</p>
    <h2>Takım Puanları</h2><table><tr><th>Sıra</th><th>Takım</th><th>Toplam puan</th></tr>${sorted.map((t,i)=>`<tr><td>${i+1}</td><td>${esc(t.name)}</td><td>${t.score}</td></tr>`).join('')}</table>
-   ${RC?`<h2>Takım Yarışı</h2><table><tr><th>Takım</th><th>Kolay</th><th>Orta</th><th>Zor</th><th>Puan</th></tr>${RC.teams.map(t=>`<tr><td>${esc(t.name)}</td><td>${t.c[1]}/${t.t[1]}</td><td>${t.c[2]}/${t.t[2]}</td><td>${t.c[3]}/${t.t[3]}</td><td>${t.p}</td></tr>`).join('')}</table>`:''}
+   ${RC?`<h2>Takım Yarışı</h2><table><tr><th>Takım</th><th>Kolay</th><th>Orta</th><th>Zor</th><th>Toplam doğru</th></tr>${RC.teams.map(t=>`<tr><td>${esc(t.name)}</td><td>${t.c[1]}/${t.t[1]}</td><td>${t.c[2]}/${t.t[2]}</td><td>${t.c[3]}/${t.t[3]}</td><td>${t.p}</td></tr>`).join('')}</table>`:''}
    ${nbTables().replace(/class="nbH"/g,'style="font-weight:bold;margin-top:12px"')}<h2>Ulaştığımız Sonuçlar</h2><ul>${conclusions().map(x=>`<li>${x}</li>`).join('')}</ul>`;window.print();});
  $('#rpRace').addEventListener('click',()=>{sfx('click');if(!S.teams.length)show('teams','race');else show('raceSetup');});
  $('#rpMap').addEventListener('click',()=>{sfx('click');show(S.teams.length?'map':'title');});
