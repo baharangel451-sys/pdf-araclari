@@ -864,6 +864,7 @@ body.w3on #mapSide{background:var(--glass)}
 /* bölümler ekranı */
 .introP{font-size:clamp(1em,2.1vh,1.6em);width:min(1000px,100%)!important;flex:none!important;margin:auto!important}.introL li{padding:clamp(10px,1.6vh,18px) 16px}
 .underQ{width:100%}
+#storySkip{min-height:36px!important;padding:3px 12px!important;font-size:.75em!important}
 @media (min-width:1001px) and (orientation:landscape){
  #mapWrap{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr)!important;grid-template-rows:1fr 1fr!important;gap:clamp(12px,2.2vh,26px)!important;align-items:stretch!important}
  #cc1,#cc2,#cc3,#mapSide{align-self:stretch!important;height:auto!important;min-height:0!important;margin:0!important;box-sizing:border-box}
@@ -1004,6 +1005,7 @@ body.inCore #brand{display:none}
 .introL li.dn b{background:var(--green);color:#032a1a}
 .introL li.on{background:rgba(95,243,255,.12);box-shadow:inset 0 0 0 1.5px var(--cyan)}
 .introL li.on b{background:var(--cyan);color:#032029}
+.introL li.open{cursor:pointer}.introL li.open:hover{background:rgba(95,243,255,.18)}.introL li.lk{opacity:.55}
 #introGo{display:flex;margin:0 auto}
 #tbBack svg{transform:scaleX(-1)}
 .key,#expQ .qcard h4 b,#expQ .qcard h4 u{display:inline-block;padding:0 7px;margin:1px 0;color:#2a1000;text-decoration:none;text-shadow:none;font-weight:800;
@@ -1507,8 +1509,8 @@ function initTopbar(){
  $('#tbInput').innerHTML=icon('hand');$('#tbFull').innerHTML=icon('full');$('#tbSet').innerHTML=icon('gear');$('#nbClose').innerHTML=icon('x');$('#nbIcon').innerHTML=`<svg viewBox="0 0 24 24" width="34" height="34" style="color:#7a3a12">${IC.book}</svg>`;
  const sync=()=>{$('#tbMusic').classList.toggle('off',!S.set.music);$('#tbVoice').classList.toggle('off',!S.set.voice);};sync();
  $('#tbHome').addEventListener('click',()=>{sfx('click');show(S.storySeen?'map':'title');});
- $('#tbBack').innerHTML=icon('arrowR');$('#tbBack').addEventListener('click',()=>{sfx('click');if(curScreen!=='core')return;if(CUR.intro)show('map');else if(CUR.step>0)goStep(CUR.step-1);else coreIntro(CUR.core);});
- $('#tbFwd').innerHTML=icon('arrowR');$('#tbFwd').addEventListener('click',()=>{sfx('click');if(curScreen!=='core'||CUR.intro)return;if(CUR.step<3&&stepUnlocked(CUR.core,CUR.step+1))goStep(CUR.step+1);});
+ $('#tbBack').innerHTML=icon('arrowR');$('#tbBack').addEventListener('click',()=>{sfx('click');if(curScreen!=='core')return;VoiceQ.stop();Tesla.quiet();if(CUR.intro)show('map');else if(CUR.nav&&CUR.nav.back&&CUR.nav.back())return;else if(CUR.step>0)goStep(CUR.step-1,{end:true});else coreIntro(CUR.core);});
+ $('#tbFwd').innerHTML=icon('arrowR');$('#tbFwd').addEventListener('click',()=>{sfx('click');if(curScreen!=='core'||CUR.intro)return;VoiceQ.stop();Tesla.quiet();if(CUR.nav&&CUR.nav.canFwd&&CUR.nav.canFwd()){CUR.nav.fwd();return;}if(CUR.step<3&&S.cores[CUR.core][CUR.step]&&stepUnlocked(CUR.core,CUR.step+1))goStep(CUR.step+1);});
  $('#tbMusic').addEventListener('click',()=>{S.set.music=S.set.music?0:1;save();sync();Audio_.resume();toast(S.set.music?'Müzik açık':'Müzik kapalı');});
  $('#tbVoice').addEventListener('click',()=>{S.set.voice=S.set.voice?0:1;save();sync();if(!S.set.voice)VoiceQ.stop();Audio_.applyMusic();toast(S.set.voice?'Tesla\'nın sesi açık':'Tesla\'nın sesi kapalı (altyazı devam eder)');});
  $('#tbInput').addEventListener('click',()=>{const m=['both','tap','drag'];S.set.input=m[(m.indexOf(S.set.input)+1)%3];save();Place.clear();
@@ -1546,6 +1548,7 @@ function openSettings(){sfx('click');
   <div class="menu" style="justify-content:flex-start">
    <button class="btn dk" id="stReport">${icon('book')} Gözlem Karnesi</button>
    <button class="btn dk" id="stNote">${icon('book')} Not Defteri</button>
+   <button class="btn cu" id="stFinish">${icon('check')} Bu Bölümü Bitir</button>
    <button class="btn dk" id="stTeams">${icon('users')} Takımları Düzenle</button>
    <button class="btn cu" id="stUnlock">${icon('lock')} Tüm Kilitleri Aç</button>
    <button class="btn dk" id="stReset">${icon('replay')} İlerlemeyi Sıfırla</button>
@@ -1553,6 +1556,9 @@ function openSettings(){sfx('click');
   $$('.seg',box).forEach(sg=>sg.addEventListener('click',e=>{const b=e.target.closest('.btn');if(!b)return;const k=sg.dataset.k;let v=b.dataset.v;if(k!=='input')v=+v;S.set[k]=v;save();
     $$('.btn',sg).forEach(x=>x.classList.toggle('sel',x===b));window._syncTop();if(k==='music')Audio_.resume();if(k==='voice'&&!v)Voice.cancel();sfx('click');}));
   $('#stClose',box).addEventListener('click',closeModal);
+  $('#stFinish',box).addEventListener('click',()=>{if(curScreen!=='core'){toast('Bu seçenek bir çekirdeğin içindeyken çalışır.');return;}closeModal();const c=CUR.core;
+   if(CUR.intro){const f=S.cores[c].findIndex(v=>!v);if(f<0){toast('Bu çekirdeğin bütün bölümleri zaten bitti.');return;}CUR.step=f;}const i=CUR.step;
+   VoiceQ.stop();Tesla.quiet();if(i<3){S.cores[c][i]=1;save();toast(STEP_NAMES[i]+' bölümü bitmiş sayıldı.');goStep(i+1);}else{completeStep(c,3);}});
   if($('#stStory',box))$('#stStory',box).addEventListener('click',()=>{closeModal();$('#btnStory').click();});
   $('#stRace',box).addEventListener('click',()=>{closeModal();$('#btnRaceMenu').click();});
   $('#stReport',box).addEventListener('click',()=>{closeModal();$('#btnReportMenu').click();});
@@ -1604,7 +1610,7 @@ function machineSVG(){const filled=c=>S.installed[c];
 
 Screens.title=()=>{
  if(!W3.ok)$('#titleMachine').innerHTML=machineSVG();
- $('#btnStart').innerHTML=icon('play')+(S.storySeen?' Maceraya Devam Et':' Maceraya Başla');
+ $('#btnStart').innerHTML=icon('play')+' Maceraya Başla';
  $('#btnStory').innerHTML=icon('replay')+' Hikâyeyi İzle';
  if(W3.ok){W3.tesla.setAction('idle');W3.tesla.look=.4;}
  $('#btnRaceMenu').innerHTML=icon('trophy')+' Takım Yarışı';
@@ -1615,7 +1621,7 @@ Screens.title=()=>{
 };
 function initTitle(){
  // Önce hikâye, sonra atölye. Takım seçimi yalnızca takım yarışmasında.
- $('#btnStart').addEventListener('click',()=>{Audio_.resume();sfx('click');show(S.storySeen?'map':'story');});
+ $('#btnStart').addEventListener('click',()=>{Audio_.resume();sfx('click');show('story');});
  $('#btnStory').addEventListener('click',()=>{Audio_.resume();sfx('click');show('story');});
  $('#btnRaceMenu').addEventListener('click',()=>{Audio_.resume();sfx('click');if(!S.teams.length){toast('Önce takımları oluşturalım.');show('teams','race');}else show('raceSetup');});
  $('#btnReportMenu').addEventListener('click',()=>{Audio_.resume();sfx('click');show('report');});
@@ -1909,33 +1915,39 @@ const STEP_DESC={1:['Tesla görevi anlatır.','Devreni kur, maddeleri test uçla
  3:['Tesla görevi anlatır.','Reostayla ampulün parlaklığını ayarla.','Reosta ve direnç kavramlarını eşleştir.','Soruları cevapla.']};
 function coreIntro(c){Voice.cancel();VoiceQ.stop();Stage.stop();Place.setHandler(null);$('#coreBody').classList.remove('briefMode');if(W3.mode==='brief')W3.setMode('off');
  CUR.intro=true;CUR.step=0;CUR.sub=0;renderCoreHead();const first=S.cores[c].findIndex(v=>!v),cur=first<0?0:first;
- $('#coreBody').classList.add('stack');coreNote('');$('#stageCol').innerHTML=`<div class="panel introP"><h3>${icon('flask')} Bu çekirdek 4 bölümden oluşuyor</h3><ol class="introL">${STEP_NAMES.map((n,i)=>`<li class="${S.cores[c][i]?'dn':''} ${i===cur?'on':''}"><b>${S.cores[c][i]?'✓':i+1}</b><div><strong>${n}</strong><span>${STEP_DESC[c][i]}</span></div></li>`).join('')}</ol>
+ $('#coreBody').classList.add('stack');coreNote('');$('#stageCol').innerHTML=`<div class="panel introP"><h3>${icon('flask')} Bu çekirdek 4 bölümden oluşuyor</h3><ol class="introL">${STEP_NAMES.map((n,i)=>`<li class="${S.cores[c][i]?'dn':''} ${i===cur?'on':''} ${S.cores[c][i]||i===cur?'open':'lk'}" data-i="${i}"><b>${S.cores[c][i]?'✓':i+1}</b><div><strong>${n}</strong><span>${STEP_DESC[c][i]}</span></div></li>`).join('')}</ol>
   <button class="btn gr" id="introGo">${icon('play')} ${first>0?'Kaldığın Yerden Devam Et':'Göreve Başla'}</button></div>`;
- $('#sideCol').innerHTML='';$('#introGo').addEventListener('click',()=>{sfx('click');goStep(cur);});}
+ $('#sideCol').innerHTML='';$('#introGo').addEventListener('click',()=>{sfx('click');goStep(cur);});
+ $$('.introL li.open').forEach(li=>li.addEventListener('click',()=>{sfx('click');goStep(+li.dataset.i,{end:!!S.cores[c][+li.dataset.i]&&+li.dataset.i!==cur});}));
+ $$('.introL li.lk').forEach(li=>li.addEventListener('click',()=>{sfx('bad');toast('Bu bölüm, önceki bölümler bitince açılır.');}));}
 function renderCoreHead(){const c=CUR.core,m=CORE_META[c];
  $('#coreHead').innerHTML=`${CoreViz.ok?'':EMB[c]}<div class="chT"><h2>${c}. Çekirdek: ${m.name}</h2>
   <div class="pbar"><div class="pbar-l"><span>${CUR.intro?'Bölümler':STEP_NAMES[CUR.step]}</span><span>${CUR.intro?S.cores[c].filter(Boolean).length+'/4 tamamlandı':'Bölüm '+(CUR.step+1)+'/4'}</span></div><div class="pbar-tr"><i id="pbarFill" style="width:${pbarPct()}%"></i></div></div></div>`;
  CoreViz.setFill(S.cores[c].filter(Boolean).length/4);
- $('#tbFwd').classList.toggle('hidden',!!CUR.intro||CUR.step>=3||!S.cores[c][CUR.step]);
+ updFwd();
  $$('#tabs .tab').forEach(b=>b.addEventListener('click',()=>{const i=+b.dataset.i;if(!stepUnlocked(c,i)){sfx('bad');b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake');Tesla.say('Bu bölüm kilitli. Önce önceki bölümü tamamlayın!');return;}sfx('click');goStep(i);}));}
+function updFwd(){const f=$('#tbFwd');if(!f)return;const c=CUR.core;const can=curScreen==='core'&&!CUR.intro&&((CUR.nav&&CUR.nav.canFwd&&CUR.nav.canFwd())||(CUR.step<3&&S.cores[c][CUR.step]&&stepUnlocked(c,CUR.step+1)));if(f.classList.contains('hidden')===can)f.classList.toggle('hidden',!can);}
+setInterval(updFwd,400);
 function coreNote(html,kind){const n=$('#coreNote');if(!n)return;clearTimeout(coreNote.t);if(!html){n.classList.add('hidden');return;}
  n.className=kind==='info'?'info':'';n.innerHTML=html;void n.offsetWidth;coreNote.t=setTimeout(()=>n.classList.add('hidden'),7000);}
 document.addEventListener('click',e=>{const b=e.target.closest('.rpBtn');if(!b||curScreen!=='core')return;sfx('click');const c=CUR.core,i=CUR.step;
  if(i===1){if(c===1)S.nb.mat=[];if(c===2)S.nb.wire=[];if(c===3){S.nb.rheo=[];S.nb.rheoSafe=0;}save();}goStep(i);});
 function pbarPct(){if(CUR.intro)return Math.round(S.cores[CUR.core].filter(Boolean).length/4*100);return Math.round((CUR.step+clamp(CUR.sub||0,0,1))/4*100);}
 function subProg(f){CUR.sub=f;const e=$('#pbarFill');if(e)e.style.width=pbarPct()+'%';}
-function goStep(i){VoiceQ.stop();Tesla.quiet();$('#coreBody').classList.remove('qOnly');document.body.classList.toggle('testOn',i===3);CUR.sub=0;CUR.intro=false;$('#coreBody').dataset.cs=CUR.core+'-'+i;$('#coreBody').classList.toggle('stack',i>=2);coreNote('');Voice.cancel();VoiceQ.stop();Stage.stop();Place.setHandler(null);$('#coreBody').classList.remove('briefMode');if(W3.mode==='brief')W3.setMode('off');CUR.step=i;Prog.begin(CUR.core,i);renderCoreHead();const c=CUR.core;
- const fns=[stepBrief,[null,expC1,expC2,expC3][c],[null,matchC1,matchPairs,matchPairs][c],stepTest];fns[i](c);}
+function goStep(i,opts){CUR.nav=null;CUR.opts=opts||{};VoiceQ.stop();Tesla.quiet();$('#coreBody').classList.remove('qOnly');document.body.classList.toggle('testOn',i===3);CUR.sub=0;CUR.intro=false;$('#coreBody').dataset.cs=CUR.core+'-'+i;$('#coreBody').classList.toggle('stack',i>=2);coreNote('');Voice.cancel();VoiceQ.stop();Stage.stop();Place.setHandler(null);$('#coreBody').classList.remove('briefMode');if(W3.mode==='brief')W3.setMode('off');CUR.step=i;Prog.begin(CUR.core,i);renderCoreHead();const c=CUR.core;
+ const fns=[stepBrief,[null,expC1,expC2,expC3][c],[null,matchC1,matchPairs,matchPairs][c],stepTest];fns[i](c);
+ if(CUR.opts.end&&i>=2&&S.cores[c][i]&&!$('#sideCol .doneRow:not(.hidden)'))addDoneRow(c,i);}
 function completeStep(c,i){const first=!S.cores[c][i];if(first){S.cores[c][i]=1;save();}const stars=Prog.finish(c,i);renderCoreHead();sfx('unlock');
  if(i===1){goStep(2);return;}
  const coreFirst=i===3&&!S.rewards[c];
  if(i<3||!coreFirst){const next=i<3?i+1:null;
    Tesla.line('bolum_tamam',{mood:'jump',interrupt:true});
-   const side=$('#sideCol');$$('.doneRow',side).forEach(x=>x.remove());const row=el('div','doneRow');
-   row.innerHTML=`<button class="btn dk rpBtn">${icon('replay')} Tekrar Oyna</button><button class="btn gr">${next!=null?icon('arrowR')+' Sıradaki Bölüme Geç':icon('home')+' Atölyeye Dön'}</button>`;
-   row.lastChild.addEventListener('click',()=>{sfx('click');next!=null?goStep(next):show('map');});side.prepend(row);
+   addDoneRow(c,i);
   }
  else setTimeout(()=>coreComplete(c),stars?1700:300);}
+function addDoneRow(c,i){const next=i<3?i+1:null;const side=$('#sideCol');$$('.doneRow',side).forEach(x=>x.remove());const row=el('div','doneRow');
+ row.innerHTML=`<button class="btn dk rpBtn">${icon('replay')} Tekrar Oyna</button><button class="btn gr">${next!=null?icon('arrowR')+' Sıradaki Bölüme Geç':icon('home')+' Atölyeye Dön'}</button>`;
+ row.lastChild.addEventListener('click',()=>{sfx('click');next!=null?goStep(next):show('map');});side.prepend(row);}
 /* Bölüm sonunda kazanılan yıldızları büyük gösterir */
 function showStars(n,i){const o=el('div','starPop',`<div class="sp-t">${STEP_NAMES[i]} tamamlandı!</div><div class="sp-s">${[0,1,2].map(k=>`<span class="${k<n?'on':''}" style="animation-delay:${.15+k*.25}s">★</span>`).join('')}</div>`);
  document.body.appendChild(o);[0,1,2].forEach(k=>{if(k<n)setTimeout(()=>sfx('tick'),150+k*250);});setTimeout(()=>o.classList.add('out'),1500);setTimeout(()=>o.remove(),2000);}
@@ -2007,7 +2019,7 @@ function expC2(c){const done=new Set(S.nb.wire.map(r=>r.key));let si=C2ST.findIn
   $$('#c2tabs .btn').forEach(b=>b.addEventListener('click',()=>{if(st.phase===-1)return;sfx('click');st.si=+b.dataset.i;reset();}));
   $('#finC2').addEventListener('click',()=>{sfx('ok');completeStep(c,1);});
   if(st.phase===1)pred();if(st.phase===2)$('#expQ').innerHTML=`<div class="qcard"><span class="tag">DENE</span><h4>Tahmininiz: <b>${st.pred==='E'?'Eşit':st.pred+' daha parlak'}</b></h4><button class="btn big cy pulse" id="runC2" style="width:100%">${icon('bolt')} Anahtarları Kapat</button></div>`,$('#runC2').addEventListener('click',run);
-  if(st.phase===3)result();};
+  if(st.phase===3)result();updFwd();};
  const reset=()=>{st.A=st.B=null;st.phase=0;st.run=false;st.solved=false;st.tA=st.tB=0;st.flA.tg=st.flB.tg=0;$('#zA').classList.remove('full');$('#zB').classList.remove('full');Stuck.phase();render();
   sub(`${st.si+1}. aşama (${S2().title}): Yalnızca <b class="key">${S2().vn}</b> farklı olan iki teli A ve B devrelerine yerleştir.`);};
  const check=()=>{if(!st.A||!st.B)return;const d=diffKeys(st.A,st.B),k=S2().key;
@@ -2042,7 +2054,13 @@ function expC2(c){const done=new Set(S.nb.wire.map(r=>r.key));let si=C2ST.findIn
   cur:()=>st.phase===0?(st.A||st.B?2:1):st.phase===1?3:4,
   highlight:()=>{if(st.phase===0){const[i,j]=goodPair();flashEl([$(`.pick[data-w="${i}"]`),$(`.pick[data-w="${j}"]`)]);}else flashEl($('#expQ .qcard'));},
   solve:()=>solveStage(false),skip:()=>solveStage(true)});
- reset();Tesla.line('adil_deney',{noText:true});}
+ const showStage=(i)=>{const r=S.nb.wire.find(x=>x.key===C2ST[i].key);if(!r)return false;st.si=i;const ws=C2ST[i].wires;st.A=ws.find(w=>wireLabel(w)===r.A)||null;st.B=ws.find(w=>wireLabel(w)===r.B)||null;
+  if(!st.A||!st.B){reset();return true;}$('#zA').classList.add('full');$('#zB').classList.add('full');st.pred=r.pred;st.sent=r.sent;st.lastOk=r.pred===r.br;st.solved=false;st.run=true;
+  const bA=wireBright(st.A),bB=wireBright(st.B),vA=bA>=bB?1.15:.1,vB=bB>bA?1.15:.1;st.tA=vA;st.tB=vB;st.flA.tg=vA>1?95:12;st.flB.tg=vB>1?95:12;st.phase=3;render();return true;};
+ CUR.nav={back:()=>{if(st.phase===-1)return false;if(st.phase===2){st.phase=1;render();return true;}if(st.phase===1){reset();return true;}if(st.phase===3){reset();return true;}
+   if(st.phase===0&&st.si>0)return showStage(st.si-1);return false;},
+  canFwd:()=>st.phase!==-1&&st.si<C2ST.length-1&&S.nb.wire.some(r=>r.key===C2ST[st.si].key),fwd:()=>{if(!showStage(st.si+1)){st.si++;reset();}}};
+ if(CUR.opts.end&&C2ST.every(x=>S.nb.wire.some(r=>r.key===x.key)))showStage(C2ST.length-1);else reset();Tesla.line('adil_deney',{noText:true});}
 
 /* ---- Çekirdek 3: Direnç Ayar Kadranı deneyi ---- */
 function expC3(c){const st={pos:.5,n:2,flow:new Flow(),br:0,broken:0,task:0,phase:0,pred:null,ref:.5,hold:0,over:0,dir:0,lastPos:.5};
@@ -2101,10 +2119,10 @@ function expC3(c){const st={pos:.5,n:2,flow:new Flow(),br:0,broken:0,task:0,phas
   if(!st.solved){Prog.hit(ok);if(ok){FX.burstAt($('.stageWrap'),'#7be36b',24);sfx('ok');}else{Stuck.miss();sfx('spark');FX.sparks($('.stageWrap'));}}
   if(!st.solved)Tesla.react(ok);
   toast(T.dir===1?'Sürgü 1 yönüne gidince elektriğin geçtiği tel uzadı, direnç arttı, ampul sönükleşti.':'Sürgü 2 yönüne gidince elektriğin geçtiği tel kısaldı, direnç azaldı, ampul parlaklaştı.');
-  setTimeout(()=>{st.task++;st.phase=0;st.solved=false;Stuck.phase();render();},2400);};
+  setTimeout(()=>{st.task++;st.phase=0;st.solved=false;st.pos=.5;rg.value=500;st.dir=0;st.maxT=Math.max(st.maxT||0,st.task);Stuck.phase();render();},2400);};
  const finishTask=(p,msg)=>{st.phase=2;if(!st.solved)Prog.hit(TASKS[st.task].kind!=='safe'||!st.pops);FX.burstAt($('.stageWrap'),'#7be36b',24);sfx('ok');Tesla.say(msg,{mood:'jump'});
   if(TASKS[st.task].kind==='safe'&&!st.solved){S.nb.rheoSafe=1;save();}
-  setTimeout(()=>{st.task++;st.phase=0;st.hold=0;st.solved=false;Stuck.phase();if(st.task>=TASKS.length){st.n=2;}render();},2200);};
+  setTimeout(()=>{st.task++;st.phase=0;st.hold=0;st.solved=false;st.pos=.5;rg.value=500;st.dir=0;st.maxT=Math.max(st.maxT||0,st.task);Stuck.phase();if(st.task>=TASKS.length){st.n=2;}render();},2200);};
  const pop=()=>{st.pops=(st.pops||0)+1;Stuck.miss();st.over=0;st.broken=2.2;st.hold=0;sfx('pop');FX.sparks($('.stageWrap'));FX.sparks($('.stageWrap'));
   Tesla.line('ampul_patladi',{interrupt:true});toast('Yeni ampul takılıyor… Sürgüyü biraz 1 yönüne (sola) çek.');
   setTimeout(()=>{st.pos=.45;rg.value=450;updGauge();updMeter();sfx('click');},1200);};
@@ -2125,6 +2143,10 @@ function expC3(c){const st={pos:.5,n:2,flow:new Flow(),br:0,broken:0,task:0,phas
   highlight:()=>flashEl([$('#rheo'),$('#rheoGrab')]),
   solve:solveTask,
   skip:()=>{const T=TASKS[st.task];if(!T)return completeStep(c,1);st.solved=true;if(T.kind==='pred'){if(st.phase===0){st.pred=T.ans;st.phase=1;}finishPred();}else finishTask(0,'Bu görevi geçtik. Bir sonrakine bakalım!');}});
+ const goTask=k=>{st.task=k;st.phase=0;st.pred=null;st.hold=0;st.over=0;st.broken=0;st.solved=false;st.n=2;st.pos=.5;rg.value=500;st.dir=0;Stuck.phase();render();};
+ CUR.nav={back:()=>{if(st.anim)return false;if(st.phase===1&&TASKS[st.task]&&TASKS[st.task].kind==='pred'){goTask(st.task);return true;}if(st.task>0){goTask(st.task-1);return true;}return false;},
+  canFwd:()=>!st.anim&&st.task<(st.maxT||0),fwd:()=>goTask(st.task+1)};
+ if(CUR.opts.end&&S.cores[c][1]){st.maxT=TASKS.length;st.task=TASKS.length;}
  render();sub('Reosta sürgüsünü kaydırarak elektriğin geçtiği direnç telinin uzunluğunu değiştir. Sürgüyü sahnedeki reostadan da tutabilirsin.');Tesla.line('reosta');}
 
 /* =========================================================
@@ -2181,12 +2203,13 @@ const CTEST={
 /* Çekirdek testleri: 5 kitap sorusu + 5 görselli soru (ElevenLabs görselleri), dönüşümlü sıra; ipuçları ve kazanımlar */
 (function(){const Y={"1": [{"q": "Görseldeki devrelerden birinin beherglasında tuzlu su, diğerinde şekerli su vardır. Ampulü yanan devredeki sıvı hangisidir?", "o": ["Kolonya", "Alkollü su", "Şekerli su", "Tuzlu su"], "a": 3, "e": "Tuzlu su sıvı iletkendir, ampulü yakar. Şekerli su yalıtkandır.", "h": "Deneyde ampulü yakan sıvıyı hatırla.", "img": "qi_q1", "k": "FB.6.6.1"}, {"q": "Görseldeki elektrik kablosunun hangi kısmı elektriği iletir?", "o": ["Dıştaki plastik kılıf", "Plastik ve bakır birlikte", "Kılıfın üstündeki boya", "İçteki bakır teller"], "a": 3, "e": "Bakır iletkendir, elektriği taşır. Dıştaki plastik yalıtkandır ve bizi korur.", "h": "Metaller elektriği iletir.", "img": "qi_q2", "k": "FB.6.6.1"}, {"q": "Görseldeki teknisyenin giydiği eldiven hangi maddeden yapılmalıdır?", "o": ["Kauçuk", "Alüminyum", "Bakır", "Demir"], "a": 0, "e": "Kauçuk yalıtkandır. Elektriğin vücuda geçmesini önler.", "h": "Elektriği iletmeyen bir madde seç.", "img": "qi_q3", "k": "FB.6.6.1"}, {"q": "Görseldeki maddeler test uçlarına sırayla konuluyor. Hangisinde ampul yanar?", "o": ["Mutfak süngeri", "Yün yumağı", "Alüminyum folyo", "Beyaz mum"], "a": 2, "e": "Alüminyum iletkendir. Yün, mum ve sünger yalıtkandır.", "h": "Metal olan maddeyi bul.", "img": "qi_q4", "k": "FB.6.6.1"}, {"q": "Görseldeki bardaklarda limon suyu, sirke, tuzlu su ve şekerli su vardır. Bunlardan hangisi yalıtkandır?", "o": ["Tuzlu su", "Sirke", "Limon suyu", "Şekerli su"], "a": 3, "e": "Limon suyu, sirke ve tuzlu su sıvı iletkendir. Şekerli su yalıtkandır.", "h": "İçinde tuz ya da ekşi bir madde olmayan sıvıyı düşün.", "img": "qi_q5", "k": "FB.6.6.1"}], "2": [{"q": "Görseldeki teller aynı cins ve kalınlıktadır. Soldaki tel kısa, sağdaki tel uzundur. Anahtarlar kapatılırsa hangi ampul daha parlak yanar?", "o": ["İkisi eşit yanar", "Sağdaki (uzun telli)", "İkisi de yanmaz", "Soldaki (kısa telli)"], "a": 3, "e": "Tel uzadıkça direnç artar. Kısa telli devrede ampul daha parlak yanar.", "h": "Uzun yolda arabalar daha çok zorlanır.", "img": "qi_q6", "k": "FB.6.6.2"}, {"q": "Görseldeki teller aynı cins ve uzunluktadır. Üstteki tel ince, alttaki tel kalındır. Hangisinin elektriksel direnci daha büyüktür?", "o": ["Direnç telin rengine bağlıdır", "İkisinin direnci eşittir", "Alttaki kalın telin", "Üstteki ince telin"], "a": 3, "e": "Dik kesit alanı küçük (ince) telin direnci daha büyüktür.", "h": "Geniş yolda arabalar daha rahat ilerler.", "img": "qi_q7", "k": "FB.6.6.2"}, {"q": "Görseldeki dar ve geniş yollar, iletken telin hangi özelliğine benzetilir?", "o": ["Rengine", "Cinsine", "Uzunluğuna", "Dik kesit alanına"], "a": 3, "e": "Yolun genişliği, telin dik kesit alanına (kalınlığına) benzer.", "h": "Şerit sayısı yolun genişliğini değiştirir.", "img": "qi_q8", "k": "FB.6.6.2"}, {"q": "Gümüşün elektriksel direnci bakırdan azdır. Buna rağmen görseldeki gibi kablolarda neden bakır kullanılır?", "o": ["Bakırın direnci gümüşten azdır", "Gümüş bakırdan daha pahalıdır", "Gümüş elektriği iletmez", "Bakır yalıtkandır"], "a": 1, "e": "Gümüş elektriği daha iyi iletir ama pahalıdır. Bu yüzden kablolarda bakır kullanılır.", "h": "Gümüşün takılarda ve paralarda kullanıldığını düşün.", "img": "qi_q9", "k": "FB.6.6.2"}, {"q": "Görseldeki öğrenci aynı uzunluk ve kalınlıkta bakır ve demir telleri kullanıyor. Hangi değişkenin etkisini inceliyor?", "o": ["İletkenin cinsinin", "Pil sayısının", "Dik kesit alanının", "İletkenin uzunluğunun"], "a": 0, "e": "Uzunluk ve kalınlık aynı, yalnızca telin cinsi farklı.", "h": "Teller arasında değişen tek özellik hangisi?", "img": "qi_q10", "k": "FB.6.6.2"}], "3": [{"q": "Görseldeki reostada sürgü, elektriğin geçtiği teli uzatacak yönde kaydırılıyor. Ampulün parlaklığı ne olur?", "o": ["Artar", "Değişmez", "Ampul hemen patlar", "Azalır"], "a": 3, "e": "Tel uzayınca direnç artar, ampulün parlaklığı azalır.", "h": "Tel uzadıkça direnç artar.", "img": "qi_q11", "k": "FB.6.6.3"}, {"q": "Görseldeki eski radyonun ses düğmesinde ne kullanılır?", "o": ["Yalıtkan bant parçası", "Değişken direnç", "Elektrik test ucu", "Büyük bir mıknatıs"], "a": 1, "e": "Eski radyolarda ses seviyesi değişken dirençle ayarlanır.", "h": "Ses seviyesi düğmeyle azar azar değişir.", "img": "qi_q12", "k": "FB.6.6.3"}, {"q": "Görseldeki ütünün sıcaklık ayar düğmesi çevrildiğinde ne değişir?", "o": ["Prizdeki fişin yeri", "Ütünün taban ağırlığı", "Ütünün dış rengi", "Devredeki elektriksel direnç"], "a": 3, "e": "Ütü, fırın ve saç kurutma makinelerinde sıcaklık değişken dirençle ayarlanır.", "h": "Reostanın nerelerde kullanıldığını hatırla.", "img": "qi_q13", "k": "FB.6.6.3"}, {"q": "Görseldeki ampul çok parlak yanıp ısınıyor. Ampulü korumak için reosta sürgüsü nasıl kaydırılmalıdır?", "o": ["Elektriğin geçtiği teli uzatacak şekilde", "Sürgü hızla ileri geri oynatılmalı", "Sürgü hiç oynatılmamalı", "Elektriğin geçtiği teli kısaltacak şekilde"], "a": 0, "e": "Tel uzayınca direnç artar, ampul sönükleşir ve korunur.", "h": "Ampulün sönükleşmesi için direnç artmalı.", "img": "qi_q14", "k": "FB.6.6.3"}, {"q": "Görseldeki lambanın ayar düğmesi çevrildikçe ışık azalıyor. Devredeki direnç nasıl değişiyor?", "o": ["Önce azalıp sonra artıyor", "Artıyor", "Azalıyor", "Değişmiyor"], "a": 1, "e": "Direnç arttıkça lambanın ışığı azalır.", "h": "Işık azalıyorsa elektrik daha çok zorlanıyor.", "img": "qi_q15", "k": "FB.6.6.3"}]},H={"1": ["Ampulün yanması için elektriğin maddenin içinden geçmesi gerekir.", "Deneyde ampulü yakan sıvıları hatırla.", "Elektriği iletmeyen maddeler bizi elektrikten korur.", "Fırtınalı havada gökyüzünde neler olur, düşün.", "Metaller elektriği iletir. Silgi bir metal mi?"], "2": ["Direnç, elektriğin ilerlerken ne kadar zorlandığını anlatır.", "Adil deneyde yalnızca incelenen özellik değişir.", "Deneyde bakır ve demir telleri karşılaştırdın. Hangisi ampulü daha parlak yaktı?", "Geniş yolda arabalar daha rahat ilerler.", "Filaman ısınarak ışık verir. Bunun için direnci nasıl olmalı?"], "3": ["Reosta, direnci ayarlamaya yarar.", "Direnç arttıkça elektrik daha çok zorlanır.", "Düğmesi çevrilince sıcaklığı değişen aleti düşün.", "Kısa tel mi, uzun tel mi daha az direnç gösterir?", "Direncin birimi bir bilim insanının adını taşır."]},K={"1": "FB.6.6.1", "2": "FB.6.6.2", "3": "FB.6.6.3"};
  for(const c of [1,2,3]){const o=CTEST[c].slice(0,5);o.forEach((q,i)=>{q.h=H[c][i];q.k=K[c];});const out=[];for(let i=0;i<5;i++){out.push(o[i],Y[c][i]);}CTEST[c].length=0;CTEST[c].push(...out);}})();
-function stepTest(c){const Q=CTEST[c];let qi=0;const r=sideReactor(c,'');
+function stepTest(c){const Q=CTEST[c];let qi=0,maxQ=0;const seen=new Set();const r=sideReactor(c,'');
  const showQ=()=>{VoiceQ.stop();Tesla.quiet();const t=null;subProg(qi/Q.length);$('#stageCol').innerHTML=`<div style="width:100%;max-width:900px"><div id="qHost"></div></div>`;
-  const card=qCard($('#qHost'),Q[qi],{tagText:`Soru ${qi+1}/${Q.length}`,onRight:(tries,cd)=>{Prog.hit(tries===1,cd);r.charge((qi+1)/Q.length);FX.flow(cd,vizTarget(),CORE_META[c].color,22);
+  const card=qCard($('#qHost'),Q[qi],{tagText:`Soru ${qi+1}/${Q.length}`,onRight:(tries,cd)=>{if(!seen.has(qi)){seen.add(qi);Prog.hit(tries===1,cd);}r.charge((qi+1)/Q.length);FX.flow(cd,vizTarget(),CORE_META[c].color,22);
     const b=el('button','btn big cy',qi<Q.length-1?icon('arrowR')+' Sonraki Soru':icon('check')+' Testi Bitir');b.style.marginTop='12px';b.style.width='100%';cd.appendChild(b);
-    b.addEventListener('click',()=>{VoiceQ.stop();Tesla.quiet();coreNote('');sfx('click');updateStarHud();qi++;if(qi<Q.length)showQ();else completeStep(c,3);});}});
+    b.addEventListener('click',()=>{VoiceQ.stop();Tesla.quiet();coreNote('');sfx('click');updateStarHud();qi++;maxQ=Math.max(maxQ,qi);if(qi<Q.length)showQ();else completeStep(c,3);});}});
   card.style.fontSize='1.12em';};
+ CUR.nav={back:()=>{if(qi>0){qi--;showQ();return true;}return false;},canFwd:()=>qi<Math.min(maxQ,Q.length-1),fwd:()=>{qi++;showQ();}};
  showQ();Tesla.line('test_basla');}
 </script>
 <script>
@@ -2630,7 +2653,9 @@ function stepBrief(c){const B=BRIEF[c];let spoken=false;
   VoiceQ.play(B.id,B.text,()=>setTimeout(showQ,300));};
  $('#brAgain').addEventListener('click',()=>{sfx('click');play();});
  $('#brSkip').addEventListener('click',()=>{sfx('click');showQ();});
- play();}
+ CUR.nav={back:()=>{if($('#coreBody').classList.contains('qOnly')){$('#coreBody').classList.remove('qOnly');$('#briefQ2')&&$('#briefQ2').remove();$('#brGoals').classList.remove('hidden');return true;}
+   if(!$('#brGoals').classList.contains('hidden')){play();return true;}return false;}};
+ if(CUR.opts.end){spoken=false;showQ();}else play();}
 
 /* =========================================================
    AŞAMA 4 — TAKILDIM SİSTEMİ (ipucu → adım adım → çözüm → geç)
@@ -2806,6 +2831,7 @@ function expC1(c){
   if(st.phase===3){const m=MAT[st.mat];box.innerHTML=`<div class="qcard ${st.lastOk?'okFlash res-ok':st.hadPred?'res-no':''}"><span class="tag">GÖZLEMLE</span><h4>${m.name}: <span class="${m.cond?'yes':'noo'}">${m.cond?'İLETKEN (ampul yandı)':'YALITKAN (ampul yanmadı)'}</span></h4>
     <p style="margin:.5em 0 0;font-weight:700">Anahtarı açıp kapatarak tekrar gözlemleyebilirsin.</p><button class="btn" id="nextMat" style="width:100%;margin-top:10px">${icon('replay')} Yeni Madde Dene</button></div>`;
    $('#nextMat').addEventListener('click',()=>{sfx('click');clearMat();renderSide();sub('Yeni bir maddeyi test uçlarına yerleştir.');});}};
+ CUR.nav={back:()=>{if(st.stage!=='test'||st.solving)return false;if(st.phase===2){clearTimeout(swTimer);st.clT=0;swLabel();st.phase=1;st.pred=null;renderSide();return true;}if(st.phase===1){clearMat();renderSide();return true;}return false;}};
  const goTest=()=>{st.stage='test';st.joined=false;clearMat();recompute();renderTerms();renderSide();Stuck.phase();sub('Raftan bir maddeyi test uçlarına yerleştir. Önce tahmin et, sonra dene!');Tesla.line('madde_test');};
  /* ---------- sıfırla ---------- */
  $('#rstBtn').addEventListener('click',()=>{sfx('click');if(st.solving)return;
