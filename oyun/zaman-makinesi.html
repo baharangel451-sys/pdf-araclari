@@ -863,7 +863,11 @@ body.w3on #mapSide{background:var(--glass)}
 #coreBody.exp #stageCol>.stageWrap{max-height:none}
 #coreBody.exp #sideCol{flex:none;min-width:0;max-width:none;overflow:auto;gap:10px}
 #coreBody.exp #sideCol>.grow{flex:1 1 0;min-height:0;overflow:auto}
-#coreBody.exp #sideCol>*{flex-shrink:0}#coreBody.exp #sideCol{overflow:hidden}
+#coreBody.exp #sideCol>*{flex-shrink:0}
+#coreBody.exp #sideCol>.grow{display:flex;flex-direction:column}
+#coreBody.exp #sideCol>.grow .tray{flex:1 1 auto;align-content:space-evenly}
+#coreBody.exp #sideCol>.grow>.step{flex:1 1 auto;margin-bottom:6px}
+@media (min-height:901px){#coreBody[data-cs="3-1"] #sideCol .step>span:last-child{white-space:normal!important;overflow:visible!important}}#coreBody.exp #sideCol{overflow:hidden}
 #coreBody[data-cs="3-1"] #sideCol .step{padding:4px 8px;margin-bottom:3px;font-size:.76em;align-items:center}
 #coreBody[data-cs="3-1"] #sideCol .step>span:last-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #coreBody[data-cs="3-1"] #sideCol .panel{padding:8px 10px!important}#coreBody[data-cs="3-1"] #sideCol h3{margin:0 0 2px!important;font-size:1em}
@@ -3394,7 +3398,9 @@ function fitCore(){const b=$('#coreBody'),sc=$('#stageCol'),sd=$('#sideCol');if(
  const sum=()=>[...sc.children].reduce((a,ch)=>a+(getComputedStyle(ch).display==='none'?0:ch.offsetHeight+10),-10);
  let w=Math.min(W-sideW-gap,(H-(sum()-wrap.offsetHeight))*1000/560);sc.style.width=Math.floor(w)+'px';
  const over=sum()-H;if(over>0){w-=over*1000/560;sc.style.width=Math.floor(w)+'px';}
- sd.style.height=wrap.offsetHeight+'px';const ps=$$('#sideCol>.panel');if(ps.length)ps[ps.length-1].classList.add('grow');}
+ sd.style.height=wrap.offsetHeight+'px';const ps=$$('#sideCol>.panel');if(ps.length){const g=ps[ps.length-1];g.classList.add('grow');
+  /* büyük ekranda (akıllı tahta) kutunun içi boş kalmasın: yazılar kutuyu dolduracak kadar büyür */
+  g.style.fontSize='';if(innerHeight>900){let f=1;while(f<1.5){g.style.fontSize=(f+.05).toFixed(2)+'em';if(g.scrollHeight>g.clientHeight+1)break;f+=.05;}g.style.fontSize=f.toFixed(2)+'em';}}}
 let _fitT=0;const fitSoon=()=>{cancelAnimationFrame(_fitT);_fitT=requestAnimationFrame(()=>{fitCore();requestAnimationFrame(fitCore);});};
 addEventListener('resize',fitSoon);new MutationObserver(fitSoon).observe($('#coreBody'),{childList:true,subtree:true,attributes:true,attributeFilter:['class']});
 /* Yarım görünen aşama cümlesine dokununca tam hâli 2 sn görünür */
