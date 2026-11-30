@@ -864,6 +864,16 @@ body.w3on #mapSide{background:var(--glass)}
 /* bölümler ekranı */
 .introP{font-size:clamp(1em,2.1vh,1.6em);width:min(1000px,100%)!important;flex:none!important;margin:auto!important}.introL li{padding:clamp(10px,1.6vh,18px) 16px}
 .underQ{width:100%}
+#coreBody.briefMode #sideCol{justify-content:center}
+#coreBody.briefMode #brGoals{font-size:1.3em;padding:22px 26px!important;margin:auto 0;width:min(560px,100%)}
+#coreBody.briefMode #brGoals h3{font-size:1.25em}
+#coreBody.briefMode #sideCol{max-width:none!important;flex:0 0 auto!important;min-width:min(560px,40vw)!important;margin-right:clamp(0px,6vw,120px)}
+/* aşama şeridi: biten sönük, şimdiki tam okunur, diğerleri küçük */
+#stepStrip .step.dn{opacity:.42;filter:saturate(.4)}
+#stepStrip .step:not(.on){flex:0 1 auto;max-width:18%;font-size:.74em}
+#stepStrip .step.on{flex:1 1 auto;max-width:none}
+#stepStrip .step.on>span:last-child{white-space:normal;overflow:visible}
+#coreBody[data-cs="3-1"] #sideCol .step.dn{opacity:.42;filter:saturate(.4)}
 /* Şimdi yapılacak iş: diğerlerinden belirgin, yumuşak nabız */
 @keyframes doP{0%,100%{filter:brightness(1)}50%{filter:brightness(1.22)}}
 .btn.doNow{background:linear-gradient(90deg,#fff0b0,#ffcf4a 60%,#f0a52a)!important;color:#2a1405!important;text-shadow:none!important;box-shadow:inset 0 0 0 2px #fff6d0,0 0 0 0 transparent!important;animation:doP 1.6s ease-in-out infinite}
@@ -2224,9 +2234,11 @@ const W3={ok:true,mode:'off',t:0,scene:'atolye',state:{power:0,glitch:0,broken:1
   // konuşma balonu Tesla'nın başına bağlanır
   const b=$('#bubble');if(this.mode!=='off'&&b.classList.contains('on')){b.classList.add('w3');const hs=this.headScreen();
    if(this.camera.aspect<1){b.style.left='12px';b.style.bottom='auto';b.style.top=(innerHeight*.2)+'px';}
-   else if(this.mode==='map'&&$('#cc1')&&$('#cc2')){const L=$('#cc1').getBoundingClientRect().right+12,R=$('#cc2').getBoundingClientRect().left-12,E=$('#energy').getBoundingClientRect().top;
-    if(R-L>220){const bw=Math.min(R-L,460);b.style.maxWidth=bw+'px';b.style.left=clamp(hs.x-b.offsetWidth/2,L,R-b.offsetWidth)+'px';b.style.bottom='auto';b.style.top=Math.max(74,hs.y-this._th*.06-b.offsetHeight-10)+'px';}else{b.style.maxWidth='calc(100vw - 24px)';b.style.left='12px';b.style.bottom='auto';b.style.top='74px';}}
-   else{b.style.maxWidth='';b.style.left=clamp(hs.x+this._th*.42,10,innerWidth-Math.min(480,innerWidth*.9)-10)+'px';b.style.bottom='auto';b.style.top=clamp(hs.y-this._th*.02,74,innerHeight-b.offsetHeight-10)+'px';}}},
+   else{const T=this.tEl.getBoundingClientRect(),bw=Math.min(460,innerWidth*.34);b.style.maxWidth=bw+'px';b.style.bottom='auto';
+    const tr={l:T.left+T.width*.2,r:T.right-T.width*.15,t:T.top+T.height*.03};let L=tr.r+14,top=tr.t+T.height*.08;
+    if(this.mode==='map'&&$('#cc1')&&$('#cc2')){const A=$('#cc1').getBoundingClientRect(),B=$('#cc2').getBoundingClientRect(),C=$('#mapSide').getBoundingClientRect();
+     const lim=Math.min(B.left,C.left)-12;if(L+b.offsetWidth>lim){const room=tr.l-14-(A.right+12);if(room>=b.offsetWidth)L=tr.l-b.offsetWidth-14;else{L=clamp((tr.l+tr.r)/2-b.offsetWidth/2,A.right+12,lim-b.offsetWidth);top=tr.t-b.offsetHeight-10;}}}
+    if(L+b.offsetWidth>innerWidth-10)L=Math.max(10,tr.l-b.offsetWidth-14);b.style.left=L+'px';b.style.top=clamp(top,74,innerHeight-b.offsetHeight-10)+'px';}}},
  moveTesla(dt){const e=this.tEl,L=this._tl;if(!L||!L[2])return;const vw=innerWidth,vh=innerHeight;const w=this._th*720/962;
   let x=L[0]*vw+(this.walk?this.walk.x:0),y=vh-(L[1]*vh)-this._th+(this.walk?this.walk.y:0);x+=(this.ppx||0)*-22;
   const sc=this.walk?this.walk.s:1;e.style.transform=`translate(${x.toFixed(1)}px,${y.toFixed(1)}px) scale(${sc.toFixed(3)})`;},
