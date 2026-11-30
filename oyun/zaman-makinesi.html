@@ -868,7 +868,23 @@ body.w3on #mapSide{background:var(--glass)}
 #coreBody.exp.tall #sideCol{overflow:visible!important}
 #coreBody.exp.tall #sideCol>.panel{flex:none!important}
 .pick.sel{animation:none!important}
-@media (max-width:1000px),(orientation:portrait){#coreBody:not(.stack):not(.briefMode){flex-direction:column;overflow-y:auto!important;justify-content:flex-start}#coreBody:not(.stack):not(.briefMode) #stageCol{flex:none!important}#coreBody:not(.stack):not(.briefMode) #sideCol{flex:none!important;width:100%!important;max-width:none!important;min-width:0!important;height:auto!important;overflow:visible!important}}
+/* yatay telefon: düzenek solda ekran yüksekliğine sığar, panel sağda kayar; her ekran kaydırılabilir */
+@media (orientation:landscape) and (max-height:520px){
+ #coreBody:not(.stack):not(.briefMode){flex-direction:row!important;align-items:flex-start;overflow:hidden!important}
+ #coreBody:not(.stack):not(.briefMode) #stageCol{flex:none!important;width:min(62%,calc((100vh - 170px)*1.786))!important;max-height:100%;overflow-y:auto!important}
+ #coreBody:not(.stack):not(.briefMode) #sideCol{flex:1 1 0!important;min-width:0!important;max-height:100%;overflow-y:auto!important}
+ #coreBody.stack,#coreBody.briefMode{overflow-y:auto!important}
+ #coreBody.briefMode #stageCol{justify-content:flex-start!important}
+ #briefQ2{margin:0!important}
+ #raceMain,#raceSide{max-height:100%;overflow-y:auto}
+ #scr-race{overflow:hidden}
+ #simGrid{overflow-y:auto}
+}
+@media (max-width:900px),(max-height:520px){
+ #coreBody .ctrlRow .btn,#coreBody .doneRow .btn,#sideCol .doneRow .btn{font-size:12px!important;min-height:38px!important}
+ #coreBody[data-cs="3-1"] #sideCol .step,#stepStrip .step{font-size:12px!important}
+}
+@media (orientation:portrait),(max-width:1000px) and (min-height:521px){#coreBody:not(.stack):not(.briefMode){flex-direction:column;overflow-y:auto!important;justify-content:flex-start}#coreBody:not(.stack):not(.briefMode) #stageCol{flex:none!important}#coreBody:not(.stack):not(.briefMode) #sideCol{flex:none!important;width:100%!important;max-width:none!important;min-width:0!important;height:auto!important;overflow:visible!important}}
 #coreBody.stack #stageCol{justify-content:safe center!important}
 @media (orientation:landscape) and (max-height:520px){#coreBody.stack{overflow-y:auto!important;align-items:stretch}#coreBody.stack #stageCol{flex:none}}
 /* görsel sorunun üstünde, boşluksuz */
