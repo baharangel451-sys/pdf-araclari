@@ -864,6 +864,16 @@ body.w3on #mapSide{background:var(--glass)}
 /* bölümler ekranı */
 .introP{font-size:clamp(1em,2.1vh,1.6em);width:min(1000px,100%)!important;flex:none!important;margin:auto!important}.introL li{padding:clamp(10px,1.6vh,18px) 16px}
 .underQ{width:100%}
+@media (min-width:1001px) and (orientation:landscape){
+ #mapWrap{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr)!important;grid-template-rows:1fr 1fr!important;gap:clamp(12px,2.2vh,26px)!important;align-items:stretch!important}
+ #cc1,#cc2,#cc3,#mapSide{align-self:stretch!important;height:auto!important;min-height:0!important;margin:0!important;box-sizing:border-box}
+ #cc3{grid-column:1!important;grid-row:2!important}#mapSide{grid-column:3!important;grid-row:2!important}
+ .coreCard{display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden}
+ .coreCard .emb{width:clamp(70px,13vh,150px)!important;height:clamp(70px,13vh,150px)!important}
+ #mapSide{display:flex!important;flex-direction:column;justify-content:center;gap:clamp(6px,1.2vh,12px)!important;padding:clamp(10px,1.8vh,18px)!important;overflow:hidden}
+ #mapSide h3{margin:0!important}#mapSide .btn{min-height:clamp(40px,6vh,64px)!important;padding:4px 12px!important}
+ #mapSide .btn.big{font-size:1.05em!important}
+}
 #coreBody.exp.tall{overflow-y:auto!important;align-items:flex-start}
 #coreBody.exp.tall #sideCol{overflow:visible!important}
 #coreBody.exp.tall #sideCol>.panel{flex:none!important}
@@ -1530,11 +1540,12 @@ function openSettings(){sfx('click');
   <div class="menu" style="justify-content:flex-start">
    ${S.storySeen?`<button class="btn dk" id="stStory">${icon('replay')} Hikâyeyi İzle</button>`:''}
    <button class="btn cy" id="stRace">${icon('trophy')} Takım Yarışı</button>
-   <button class="btn dk" id="stReport">${icon('book')} Gözlem Karnesi</button>
-   <button class="btn dk" id="stNote">${icon('book')} Not Defteri</button></div>
+</div>
   <p style="color:var(--muted);font-size:.85em">Konuşmalar oyuna gömülü kayıtlı seslerdir; internet gerekmez. Kayıtlı olmayan mesajlar yalnızca altyazı olarak gösterilir.</p>
   <h3>Öğretmen Seçenekleri</h3>
   <div class="menu" style="justify-content:flex-start">
+   <button class="btn dk" id="stReport">${icon('book')} Gözlem Karnesi</button>
+   <button class="btn dk" id="stNote">${icon('book')} Not Defteri</button>
    <button class="btn dk" id="stTeams">${icon('users')} Takımları Düzenle</button>
    <button class="btn cu" id="stUnlock">${icon('lock')} Tüm Kilitleri Aç</button>
    <button class="btn dk" id="stReset">${icon('replay')} İlerlemeyi Sıfırla</button>
@@ -1655,12 +1666,11 @@ Screens.map=()=>{
   <div style="display:flex;gap:10px;justify-content:center">${[1,2,3].map(c=>`<div style="width:70px;text-align:center;opacity:${S.rewards[c]?1:.25}">${REWARD[c].svg.replace('class="rw"','width="64" height="64"')}<div style="font-size:.7em;font-weight:800">${REWARD[c].name}</div></div>`).join('')}</div>
   ${all?`<button class="btn big cy ${S.finale?'':'pulse'}" id="btnFinale">${icon('bolt')} ${S.finale?'Finali Tekrar İzle':'Makineyi Çalıştır!'}</button>`:''}
   ${S.finale?`<button class="btn gr" id="btnEnding">${icon('trophy')} Oyun Sonu ve Belge</button>`:''}
-  <button class="btn" id="btnMapRace">${icon('trophy')} Takım Yarışı</button>
-  <button class="btn dk" id="btnMapReport">${icon('book')} Gözlem Karnesi</button>`;
+  <button class="btn" id="btnMapRace">${icon('trophy')} Takım Yarışı</button>`;
  {const fb=$('#btnFinale'),rw=$('#mapSide h3+div');(fb||rw).after($('#energy'));}
  const ep=Math.round(totalProgress()*100);setTimeout(()=>{$('#energy .fill').style.width=ep+'%';},50);$('#energy span').textContent='Zaman Makinesi Enerjisi: %'+ep;
  $('#btnMapRace').addEventListener('click',()=>{sfx('click');show('raceSetup');});
- $('#btnMapReport').addEventListener('click',()=>{sfx('click');show('report');});
+ 
  if(all)$('#btnFinale').addEventListener('click',()=>{sfx('click');Final.start();});
  if(S.finale&&$('#btnEnding'))$('#btnEnding').addEventListener('click',()=>{sfx('click');show('ending');});
  // çekirdek yerleşme + kilit açılma animasyonu
