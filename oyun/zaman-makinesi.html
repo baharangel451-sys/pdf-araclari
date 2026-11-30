@@ -864,6 +864,15 @@ body.w3on #mapSide{background:var(--glass)}
 /* bölümler ekranı */
 .introP{font-size:clamp(1em,2.1vh,1.6em);width:min(1000px,100%)!important;flex:none!important;margin:auto!important}.introL li{padding:clamp(10px,1.6vh,18px) 16px}
 .underQ{width:100%}
+/* Şimdi yapılacak iş: diğerlerinden belirgin, yumuşak nabız */
+@keyframes doP{0%,100%{filter:brightness(1)}50%{filter:brightness(1.22)}}
+.btn.doNow{background:linear-gradient(90deg,#fff0b0,#ffcf4a 60%,#f0a52a)!important;color:#2a1405!important;text-shadow:none!important;box-shadow:inset 0 0 0 2px #fff6d0,0 0 0 0 transparent!important;animation:doP 1.6s ease-in-out infinite}
+.btn.doNow svg{filter:none!important;color:#2a1405}
+.panel.doNow,.qcard.doNow,.probeZone.doNow{box-shadow:inset 0 0 0 3px #ffe066,inset 0 0 50px -10px rgba(255,214,90,.7)!important;animation:doP 1.6s ease-in-out infinite}
+.probeZone.doNow{border-color:#ffe066!important;color:#ffe066!important}
+#stageCol>.panel.doNow{background:linear-gradient(90deg,rgba(255,214,90,.32),rgba(255,214,90,.14))!important;box-shadow:inset 0 0 0 3px #ffe066,0 0 18px rgba(255,214,90,.6)!important}
+#stageCol>.panel.doNow b{color:#ffe066}
+#coreBody.hasDo .ctrlRow .btn:not(.doNow){opacity:.55}
 #briefQ2{width:820px;max-width:100%;align-self:flex-end;margin:auto 0;font-size:1.1em}@media (max-width:1000px){#briefQ2{align-self:center}}
 #coreBody.qOnly #sideCol,#coreBody.qOnly #stageCol>div:first-child{display:none}#coreBody.qOnly #stageCol{justify-content:center}
 #coreBody.briefMode #brGoals{font-size:1.1em}
@@ -3426,6 +3435,17 @@ addEventListener('resize',fitSoon);new MutationObserver(fitSoon).observe($('#cor
 document.addEventListener('click',e=>{const st=e.target.closest('#stepStrip .step,#sideCol .step');if(!st)return;const sp=st.querySelector('span:last-child');if(!sp)return;
  $$('.peekTip').forEach(x=>x.remove());const r=st.getBoundingClientRect(),t=el('div','peekTip',sp.innerHTML);document.body.appendChild(t);
  t.style.left=clamp(r.left,8,innerWidth-t.offsetWidth-8)+'px';t.style.top=(r.top-t.offsetHeight-6<70?r.bottom+6:r.top-t.offsetHeight-6)+'px';setTimeout(()=>t.remove(),2000);});
+/* Deneyde öğrencinin şimdi yapması gereken tek işi parlatır */
+function markDo(){const b=$('#coreBody');if(!b)return;const prev=$$('.doNow');let t=null;
+ if(curScreen==='core'&&!CUR.intro&&CUR.step>=1){const vis=e=>e&&e.offsetParent!==null&&!e.disabled;const q=s=>{const e=$(s);return vis(e)?e:null;};
+  t=q('#coreBody .doneRow:not(.hidden) .btn.gr')||q('#nextSt')||q('#nextMat')||q('#toTest')||q('#runC2')||q('#closeSw');
+  if(!t){const c=$('#expQ .qcard')||$('.underQ .qcard');if(c&&$('.opt',c)&&!$('.opt.ok,.opt.no',c))t=c;}
+  if(!t&&CUR.step===1){const tag=$('#sideCol .qcard .tag');
+   if(tag&&/KONTROL/.test(tag.textContent))t=q('#swBtn');
+   else if(CUR.core===3)t=$('#stageCol .panel')&&$('#stageCol .panel').closest('.panel');
+   else{const tr=$('#tray');if(vis(tr)&&!$('.pick.locked',tr))t=$('.pick.sel')?(q('#probeZone')||$('.probeZone:not(.full)')):tr.closest('.panel');}}}
+ prev.forEach(e=>{if(e!==t)e.classList.remove('doNow');});if(t)t.classList.add('doNow');b.classList.toggle('hasDo',!!t);}
+setInterval(markDo,400);
 /* Bölüm bitince yalnızca bitiş düğmeleri parlak kalır */
 new MutationObserver(()=>{$('#coreBody').classList.toggle('doneMode',!!$('#sideCol .nextBtn:not(.hidden),#sideCol .doneRow:not(.hidden)'));}).observe($('#sideCol'),{childList:true,subtree:true,attributes:true,attributeFilter:['class']});
 /* Çekirdek ekranında Tesla'nın sözleri ekrana yazılmaz (deneyin üzerine binmez).
