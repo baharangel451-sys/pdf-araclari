@@ -864,7 +864,19 @@ body.w3on #mapSide{background:var(--glass)}
 #coreBody.exp #sideCol{flex:none;min-width:0;max-width:none;overflow:auto;gap:10px}
 #coreBody.exp #sideCol>.grow{flex:1 1 0;min-height:0;overflow:auto}
 #coreBody.exp #sideCol>*{flex-shrink:0}#coreBody.exp #sideCol{overflow:hidden}
-#coreBody[data-cs="3-1"] #sideCol .step{padding:6px 10px;margin-bottom:4px;font-size:.82em}
+#coreBody[data-cs="3-1"] #sideCol .step{padding:4px 8px;margin-bottom:3px;font-size:.76em;align-items:center}
+#coreBody[data-cs="3-1"] #sideCol .step>span:last-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#coreBody[data-cs="3-1"] #sideCol .panel{padding:8px 10px!important}#coreBody[data-cs="3-1"] #sideCol h3{margin:0 0 2px!important;font-size:1em}
+@media (max-height:900px){
+ #coreBody.exp #sideCol .tray{gap:4px}
+ #coreBody.exp #sideCol .tray .pick{min-height:30px;padding:2px 7px 2px 2px;font-size:.7em}
+ #coreBody.exp #sideCol .tray .pick canvas{width:24px!important;height:24px!important}
+ #coreBody.exp #sideCol .panel h3{font-size:.95em;margin:0 0 4px!important}
+ #coreBody.exp #sideCol .panel p{font-size:.72em!important;margin:.3em 0 0!important}
+ #coreBody[data-cs="3-1"] #sideCol svg{max-width:118px!important}#coreBody[data-cs="3-1"] #sideCol .panel>div{margin-top:2px!important}
+ #coreBody[data-cs="3-1"] #sideCol .step{padding:2px 6px;margin-bottom:2px;font-size:.68em}
+ #coreBody[data-cs="3-1"] #sideCol .step .n{width:20px;height:20px}}
+.peekTip{position:fixed;z-index:90;max-width:min(420px,90vw);padding:8px 12px;clip-path:var(--cutS);background:#0b2b3a;color:var(--cream);box-shadow:inset 0 0 0 1.5px var(--cyan);font-weight:600;font-size:.9em;pointer-events:none;animation:subIn .25s both}
 #coreBody[data-cs="3-1"] #sideCol .step .n{width:26px;height:26px}
 .underQ .qcard{padding:8px 12px!important}.underQ .qcard .tag{margin-bottom:2px}.underQ .qcard h4{font-size:1em;margin:0 0 6px}.underQ .opts.row .opt{min-height:38px;padding:4px 10px}
 #coreBody.stack{align-items:center;justify-content:center}
@@ -1962,7 +1974,7 @@ function expC3(c){const st={pos:.5,n:2,flow:new Flow(),br:0,broken:0,task:0,phas
  const sub=tx=>{Tesla.say(tx,{speak:false});};
  rg.addEventListener('input',()=>{const np=rg.value/1000;st.dir=np<st.pos-.002?1:np>st.pos+.002?2:st.dir;st.pos=np;updGauge();if(TASKS[st.task]&&TASKS[st.task].kind!=='safe')updMeter();});
  rg.addEventListener('change',()=>{st.dir=0;});
- const gauge=()=>`<svg viewBox="0 30 200 106" style="width:100%;max-width:300px;display:block;margin:auto"><defs><linearGradient id="gg"><stop offset="0" stop-color="#62e07a"/><stop offset=".5" stop-color="#ffd84a"/><stop offset="1" stop-color="#ff5a3c"/></linearGradient></defs>
+ const gauge=()=>`<svg viewBox="0 30 200 106" style="width:100%;max-width:210px;display:block;margin:auto"><defs><linearGradient id="gg"><stop offset="0" stop-color="#62e07a"/><stop offset=".5" stop-color="#ffd84a"/><stop offset="1" stop-color="#ff5a3c"/></linearGradient></defs>
    <path d="M20 115A80 80 0 0 1 180 115" fill="none" stroke="#000" stroke-width="22"/><path d="M20 115A80 80 0 0 1 180 115" fill="none" stroke="url(#gg)" stroke-width="15"/>
    <text x="18" y="128" font-size="12" font-weight="700" fill="#e6f9ff" font-family="Chakra Petch,Exo 2,sans-serif">az</text><text x="166" y="128" font-size="12" font-weight="700" fill="#e6f9ff" font-family="Chakra Petch,Exo 2,sans-serif">çok</text>
    <g id="needle" style="transform-origin:100px 115px;transition:transform .25s"><line x1="100" y1="115" x2="100" y2="45" stroke="#fff" stroke-width="6" stroke-linecap="round"/></g><circle cx="100" cy="115" r="10" fill="#c8743a" stroke="#000" stroke-width="3"/>
@@ -3382,9 +3394,13 @@ function fitCore(){const b=$('#coreBody'),sc=$('#stageCol'),sd=$('#sideCol');if(
  const sum=()=>[...sc.children].reduce((a,ch)=>a+(getComputedStyle(ch).display==='none'?0:ch.offsetHeight+10),-10);
  let w=Math.min(W-sideW-gap,(H-(sum()-wrap.offsetHeight))*1000/560);sc.style.width=Math.floor(w)+'px';
  const over=sum()-H;if(over>0){w-=over*1000/560;sc.style.width=Math.floor(w)+'px';}
- sd.style.height=Math.min(H,sum())+'px';const ps=$$('#sideCol>.panel');if(ps.length)ps[ps.length-1].classList.add('grow');}
+ sd.style.height=wrap.offsetHeight+'px';const ps=$$('#sideCol>.panel');if(ps.length)ps[ps.length-1].classList.add('grow');}
 let _fitT=0;const fitSoon=()=>{cancelAnimationFrame(_fitT);_fitT=requestAnimationFrame(()=>{fitCore();requestAnimationFrame(fitCore);});};
 addEventListener('resize',fitSoon);new MutationObserver(fitSoon).observe($('#coreBody'),{childList:true,subtree:true,attributes:true,attributeFilter:['class']});
+/* Yarım görünen aşama cümlesine dokununca tam hâli 2 sn görünür */
+document.addEventListener('click',e=>{const st=e.target.closest('#stepStrip .step,#sideCol .step');if(!st)return;const sp=st.querySelector('span:last-child');if(!sp)return;
+ $$('.peekTip').forEach(x=>x.remove());const r=st.getBoundingClientRect(),t=el('div','peekTip',sp.innerHTML);document.body.appendChild(t);
+ t.style.left=clamp(r.left,8,innerWidth-t.offsetWidth-8)+'px';t.style.top=(r.top-t.offsetHeight-6<70?r.bottom+6:r.top-t.offsetHeight-6)+'px';setTimeout(()=>t.remove(),2000);});
 /* Bölüm bitince yalnızca bitiş düğmeleri parlak kalır */
 new MutationObserver(()=>{$('#coreBody').classList.toggle('doneMode',!!$('#sideCol .nextBtn:not(.hidden),#sideCol .doneRow:not(.hidden)'));}).observe($('#sideCol'),{childList:true,subtree:true,attributes:true,attributeFilter:['class']});
 /* Çekirdek ekranında Tesla'nın sözleri ekrana yazılmaz (deneyin üzerine binmez).
