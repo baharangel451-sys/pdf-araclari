@@ -845,7 +845,7 @@ body.w3on #mapSide{background:var(--glass)}
 .mL{background:#14394a}.mR{background:#33261a}.mR.ok,.mL.ok{background:#0f4a36}
 .pick{background:#11313e}
 :root{--glass:linear-gradient(160deg,rgba(10,36,50,.97),rgba(3,14,22,.98))}
-.resC,.resI{font-weight:900;white-space:nowrap}.resC{color:#ffd84a}.resI{color:#a9c4d6}
+.resC,.resI{font-weight:900;white-space:normal;overflow-wrap:break-word}.resC{color:#ffd84a}.resI{color:#a9c4d6}
 .resB{width:1.15em;height:1.15em;vertical-align:-.2em;margin-right:.25em}.resC .resB{color:#ffd84a;filter:drop-shadow(0 0 6px #ffd84a)}.resI .resB{color:#7d8a96;opacity:.8}
 .qcard.res-ok{box-shadow:inset 0 0 0 3px var(--green),inset 0 0 60px -12px rgba(77,255,176,.75)}
 .qcard.res-no{box-shadow:inset 0 0 0 3px var(--red),inset 0 0 60px -12px rgba(255,106,85,.75)}
@@ -1989,7 +1989,7 @@ function updateStarHud(){const h=$('#starHud');if(h)h.innerHTML=starHudInner();}
 /* ---------- soru kartı (anlatım + çekirdek testi ortak) ---------- */
 const QIMGBG={"qi_q1": ["#c3c4c8", "#b6b9be"], "qi_q2": ["#b8898b", "#c7c9cb"], "qi_q3": ["#c1c1c2", "#bda974"], "qi_q4": ["#cbcdd0", "#adb0b3"], "qi_q5": ["#b7b7b9", "#a7a7aa"], "qi_q6": ["#c3c5c6", "#babcbe"], "qi_q7": ["#c8c9cc", "#bbbcbf"], "qi_q8": ["#56692e", "#4e5c27"], "qi_q9": ["#d3d5d7", "#cfcfd0"], "qi_q10": ["#cccdcf", "#c6c9cb"], "qi_q11": ["#c7c8ca", "#c6c7c8"], "qi_q12": ["#bfc0c2", "#bab1ad"], "qi_q13": ["#c5c8cc", "#b1acaa"], "qi_q14": ["#c2c4c9", "#bcc0c5"], "qi_q15": ["#5c5b56", "#3a3832"]};
 function qCard(host,q,{tagText='',onRight,onWrong,row=false}){const card=el('div','qcard');const order=q.o.map((_,i)=>i);
- if(q.img)card.classList.add('hasImg');card.innerHTML=`${q.img?`<div class="qimgW" style="background:linear-gradient(90deg,${(QIMGBG[q.img]||['#0b2b3a','#0b2b3a'])[0]} 50%,${(QIMGBG[q.img]||['#0b2b3a','#0b2b3a'])[1]} 50%)"><img class="qimg" src="${IMG[q.img]}" alt="Soru görseli"></div>`:''}${tagText?`<span class="tag">${tagText}</span>`:''}<h4>${hlTerms(q.q)}</h4><div class="opts ${row?'row':''}">${order.map((i,k)=>`<button class="opt" data-i="${i}"><b>${'ABCD'[k]}</b><span>${q.o[i]}</span></button>`).join('')}</div><div class="fbx"></div>`;
+ if(q.img)card.classList.add('hasImg');card.innerHTML=`${q.img?`<div class="qimgW" style="background:linear-gradient(90deg,${(QIMGBG[q.img]||['#0b2b3a','#0b2b3a'])[0]} 50%,${(QIMGBG[q.img]||['#0b2b3a','#0b2b3a'])[1]} 50%)"><img class="qimg" src="${IMG[q.img]}" alt="Soru görseli"></div>`:''}${tagText?`<span class="tag">${tagText}</span>`:''}<h4>${q.nohl?q.q:hlTerms(q.q)}</h4><div class="opts ${row?'row':''}">${order.map((i,k)=>`<button class="opt" data-i="${i}"><b>${'ABCD'[k]}</b><span>${q.o[i]}</span></button>`).join('')}</div><div class="fbx"></div>`;
  host.appendChild(card);let tries=0,done=false;
  $$('.opt',card).forEach(b=>b.addEventListener('click',()=>{if(done)return;const i=+b.dataset.i;tries++;
   if(i===q.a){done=true;b.classList.add('ok');card.classList.add('okFlash');sfx('ok');FX.burstAt(b,'#7be36b',30);$('.fbx',card).innerHTML=`<div class="fb ok">${icon('check')} ${q.e||'Doğru!'}</div>`;Tesla.react(true);onRight&&onRight(tries,card);}
@@ -2210,7 +2210,7 @@ const CTEST={
 2:[{q:'Elektriksel direnç neye denir?',o:['Maddelerin elektrik enerjisinin iletimine karşı gösterdiği zorluğa','Pilin içindeki enerjiye','Ampulün ışık rengine','Kablonun ağırlığına'],a:0,e:'Elektriksel direnç, iletime karşı gösterilen zorluktur.'},
  {q:'Telin uzunluğunun etkisini incelemek isteyen öğrenci hangi telleri seçmelidir?',o:['Aynı cins ve kalınlıkta, farklı uzunlukta teller','Farklı cins ve farklı uzunlukta teller','Aynı uzunlukta, farklı kalınlıkta teller','Aynı uzunlukta, farklı cinste teller'],a:0,e:'Adil deneyde sadece incelenen değişken (uzunluk) farklı olmalıdır.'},
  {q:'Aynı uzunluk ve kalınlıktaki bakır ve demir teller ayrı devrelere bağlanıyor. Hangisi doğrudur?',o:['Bakır telli devredeki ampul daha parlak yanar','Demir telli devredeki ampul daha parlak yanar','İki ampul eşit parlaklıkta yanar','Bakır tel ampulü söndürür'],a:0,e:'Bakırın direnci demirden azdır, bu yüzden ampul daha parlak yanar.'},
- {q:'Cinsleri ve uzunlukları aynı olan kalın ve ince tellerden hangisi ampulü daha parlak yakar?',o:['İnce tel','Kalın tel','İkisi aynı','Hiçbiri yakmaz'],a:1,e:'Kesit alanı büyük (kalın) telin direnci azdır, ampul daha parlak yanar.'},
+ {q:'Cinsleri ve uzunlukları aynı olan kalın ve ince tellerden hangisi ampulü daha parlak yakar?',nohl:1,o:['İnce tel','Kalın tel','İkisi aynı','Hiçbiri yakmaz'],a:1,e:'Kesit alanı büyük (kalın) telin direnci azdır, ampul daha parlak yanar.'},
  {q:'Ampuldeki filaman için hangisi doğrudur?',o:['Kalın ve direnci çok düşük bir teldir','İnce ve direnci yüksek bir teldir','Plastikten yapılır','Elektriği hiç iletmez'],a:1,e:'Filaman ince ve direnci yüksek bir teldir; ısınarak ışık yayar.'}],
 3:[{q:'Reostanın diğer adı nedir?',o:['Test ucu','Ayarlanabilir (değişken) direnç','Duy','Pil yatağı'],a:1,e:'Reosta, devredeki direnci ayarlamaya yarayan değişken dirençtir.'},
  {q:'Reosta sürgüsü direnci artıracak yönde hareket ettirilirse ampulün parlaklığı ne olur?',o:['Artar','Azalır','Değişmez','Önce artar sonra azalır'],a:1,e:'Direnç arttıkça ampul sönükleşir.'},
@@ -3554,6 +3554,12 @@ function fitCore(){const b=$('#coreBody'),sc=$('#stageCol'),sd=$('#sideCol');if(
  sd.style.height=wh+'px';if(g){g.classList.add('grow');
   /* büyük ekranda kutunun içi boş kalmasın: yazılar taşmadan büyür */
   if(innerHeight>900){let f=1;while(f<1.5){g.style.fontSize=(f+.05).toFixed(2)+'em';if(g.scrollHeight>g.clientHeight+1)break;f+=.05;}g.style.fontSize=f.toFixed(2)+'em';}}}
+/* Test sorusu ekrana sığsın: önce görsel küçülür, yetmezse yazı biraz küçülür */
+function fitQ(){if(curScreen!=='core'||CUR.step!==3||CUR.intro)return;const card=$('#stageCol .qcard');if(!card)return;const img=$('.qimg',card);
+ card.style.zoom='';if(img)img.style.height='';const lim=innerHeight-10,ov=()=>card.getBoundingClientRect().bottom-lim;let over=ov();
+ if(over>0&&img){img.style.height=Math.max(110,img.offsetHeight-over)+'px';over=ov();}
+ let f=1;while(over>0&&f>.7){f-=.03;card.style.zoom=f.toFixed(2);over=ov();}}
+(()=>{const go=()=>requestAnimationFrame(fitQ);const sc=$('#stageCol');if(sc){new MutationObserver(go).observe(sc,{childList:true,subtree:true});sc.addEventListener('load',go,true);}addEventListener('resize',go);})();
 let _fitT=0;const fitSoon=()=>{cancelAnimationFrame(_fitT);_fitT=requestAnimationFrame(()=>{fitCore();requestAnimationFrame(fitCore);});};
 addEventListener('resize',fitSoon);document.addEventListener('fullscreenchange',()=>setTimeout(fitSoon,150));
 new MutationObserver(fitSoon).observe($('#coreBody'),{childList:true,subtree:true});new MutationObserver(fitSoon).observe($('#coreBody'),{attributes:true,attributeFilter:['class']});
