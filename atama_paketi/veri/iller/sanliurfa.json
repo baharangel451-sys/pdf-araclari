@@ -1,0 +1,546 @@
+{
+ "excel_il": "ŞANLIURFA",
+ "baslik": "Şanlıurfa",
+ "renk": "#b45309",
+ "alt_baslik": "tamamı 2. hizmet bölgesi (2/4–2/6)",
+ "il_merkezi": {
+  "ad": "Şanlıurfa merkez",
+  "lat": 37.16,
+  "lon": 38.79
+ },
+ "kunye": [
+  [
+   "Nüfus",
+   "2.265.800 (2025) · artıyor · nüfusun ~%40'ı çocuk"
+  ],
+  [
+   "Havalimanı",
+   "Şanlıurfa GAP Havalimanı · merkeze ~35 km · İstanbul ve Ankara'ya her gün uçuş"
+  ],
+  [
+   "Tren",
+   "Yolcu treni yok · Sivas yönüne en yakın tren Malatya'da"
+  ],
+  [
+   "Yakın büyük şehir",
+   "Gaziantep ~145 km · Diyarbakır ~180 km · Mardin ~185 km"
+  ],
+  [
+   "İklim",
+   "Türkiye'nin en sıcak illerinden · Temmuz ort. en yüksek 38,8 °C · kış ılık"
+  ],
+  [
+   "Ekonomi",
+   "Tarım (pamuk, GAP sulaması), hayvancılık, ticaret · Suriye sınırında ticaret"
+  ]
+ ],
+ "ilceler": [
+  {
+   "excel": "EYYÜBİYE",
+   "ad": "Eyyübiye",
+   "lat": 37.12,
+   "lon": 38.8,
+   "km": "~5",
+   "etiket": [
+    -70,
+    6
+   ],
+   "km_konum": -3,
+   "puanim": "4/5",
+   "nufus": "~400.100 (2024)",
+   "okullar": "60 okul: şehir içi ortaokul/lise + taşımalı köy okulları",
+   "saglik": "Şanlıurfa EAH + Balıklıgöl Devlet Hst. (ikisi de Eyyübiye'de)",
+   "kira": "8–19 bin TL (Kas 2026)",
+   "arti": "Şehirde yaşarsın; en çok kadro",
+   "eksi": "Kalabalık sınıflar; bazı mahallelerde telefon çekmiyor; puan en düşük",
+   "karne": [
+    5,
+    5,
+    4,
+    4,
+    2,
+    2
+   ]
+  },
+  {
+   "excel": "HARRAN",
+   "ad": "Harran",
+   "lat": 36.86,
+   "lon": 39.03,
+   "km": "~45",
+   "etiket": [
+    10,
+    -26
+   ],
+   "puanim": "2,5/5",
+   "nufus": "~99.000 (2024)",
+   "okullar": "35 köy ilkokul/ortaokulu (2/5, 2/6) · birleştirilmiş sınıflar",
+   "saglik": "Devlet Hastanesi",
+   "kira": "veri yok",
+   "arti": "Puan yüksek; öğretmen dayanışma projeleri var",
+   "eksi": "Köyler dağınık; okul binaları bakımsız olabiliyor; yazın aşırı sıcak",
+   "karne": [
+    3,
+    3,
+    1,
+    1,
+    2,
+    4
+   ],
+   "km_konum": 0.55
+  },
+  {
+   "excel": "AKÇAKALE",
+   "ad": "Akçakale",
+   "lat": 36.71,
+   "lon": 38.95,
+   "km": "~55",
+   "etiket": [
+    -30,
+    -30
+   ],
+   "puanim": "2,5/5",
+   "nufus": "~127.300 (2024)",
+   "okullar": "32 okul, çoğu köy ilkokulu (25'i 2/6)",
+   "saglik": "Devlet Hastanesi",
+   "kira": "~121 TL/m² (ilan ortalaması)",
+   "arti": "Hizmet puanı en yüksek ilçelerden",
+   "eksi": "Sınır ilçesi; köy okulları uzak",
+   "karne": [
+    3,
+    3,
+    2,
+    2,
+    2,
+    4
+   ],
+   "km_konum": 0.48,
+   "etiket_gercek": [
+    -62,
+    20
+   ]
+  },
+  {
+   "excel": "VİRANŞEHİR",
+   "ad": "Viranşehir",
+   "lat": 37.23,
+   "lon": 39.76,
+   "km": "~95",
+   "etiket": [
+    -70,
+    6
+   ],
+   "puanim": "3/5 merkez · 2/5 köy",
+   "nufus": "~211.100 (2024)",
+   "okullar": "28 okul, çoğu köy ortaokulu (21'i 2/6)",
+   "saglik": "Devlet Hastanesi",
+   "kira": "~16,9 bin TL (Ağu 2026, az ilan)",
+   "arti": "Büyük ilçe; çarşı ve hastane var",
+   "eksi": "Merkeze uzak; köylere servis şart",
+   "karne": [
+    3,
+    3,
+    3,
+    3,
+    2,
+    4
+   ],
+   "km_konum": 0.8
+  },
+  {
+   "excel": "CEYLANPINAR",
+   "ad": "Ceylanpınar",
+   "lat": 36.85,
+   "lon": 40.05,
+   "km": "~150",
+   "etiket": [
+    -70,
+    -4
+   ],
+   "km_konum": 0.45,
+   "puanim": "2,5/5",
+   "nufus": "~92.100 (2024)",
+   "okullar": "21 okul (merkez ve TOKİ okulları, köyler)",
+   "saglik": "Devlet Hastanesi",
+   "kira": "~145 TL/m² · 2+1 ilanı 12 bin TL",
+   "arti": "Düzenli küçük ilçe; TİGEM çiftliği",
+   "eksi": "Merkeze en uzak; Türkiye'nin en sıcak yerlerinden",
+   "karne": [
+    2,
+    3,
+    2,
+    3,
+    1,
+    3
+   ]
+  },
+  {
+   "excel": "SURUÇ",
+   "ad": "Suruç",
+   "lat": 36.98,
+   "lon": 38.42,
+   "km": "~45",
+   "etiket": [
+    -30,
+    -32
+   ],
+   "puanim": "3/5",
+   "nufus": "~103.600 (2024)",
+   "okullar": "12 okul: ilçe liseleri + köy okulları",
+   "saglik": "Devlet Hastanesi",
+   "kira": "~12,4 bin TL (Haz 2026)",
+   "arti": "Merkeze yakın; kira ilanı var",
+   "eksi": "Sosyal hayat sınırlı",
+   "karne": [
+    4,
+    3,
+    2,
+    3,
+    2,
+    4
+   ],
+   "km_konum": 0.63
+  },
+  {
+   "excel": "BOZOVA",
+   "ad": "Bozova",
+   "lat": 37.36,
+   "lon": 38.52,
+   "km": "~45",
+   "etiket": [
+    -70,
+    -4
+   ],
+   "puanim": "2,5/5",
+   "nufus": "~55.600 (2024)",
+   "okullar": "10 okul, çoğu köy ortaokulu (7'si 2/6)",
+   "saglik": "Mehmet Enver Yıldırım Devlet Hst.",
+   "kira": "veri yok",
+   "arti": "Atatürk Barajı kıyısı; Adıyaman yolu",
+   "eksi": "Küçük; köy okulları dağınık",
+   "karne": [
+    3,
+    3,
+    1,
+    2,
+    2,
+    4
+   ],
+   "km_konum": 0.7
+  },
+  {
+   "excel": "BİRECİK",
+   "ad": "Birecik",
+   "lat": 37.03,
+   "lon": 37.98,
+   "km": "~80",
+   "etiket": [
+    -20,
+    -34
+   ],
+   "puanim": "3/5",
+   "nufus": "~93.900 (2024)",
+   "okullar": "9 okul (TOKİ ortaokulu + köyler)",
+   "saglik": "Devlet Hastanesi",
+   "kira": "~148 TL/m² (ilan ortalaması)",
+   "arti": "Fırat kıyısı; Gaziantep'e ~65 km",
+   "eksi": "Şanlıurfa merkeze uzak",
+   "karne": [
+    4,
+    3,
+    2,
+    2,
+    2,
+    3
+   ],
+   "km_konum": 0.4
+  },
+  {
+   "excel": "HİLVAN",
+   "ad": "Hilvan",
+   "lat": 37.59,
+   "lon": 38.96,
+   "km": "~55",
+   "etiket": [
+    -80,
+    2
+   ],
+   "puanim": "2,5/5",
+   "nufus": "~43.400 (2024)",
+   "okullar": "6 okul (ilkokul, ortaokul)",
+   "saglik": "Devlet Hastanesi",
+   "kira": "veri yok",
+   "arti": "Merkeze yakın küçük ilçe",
+   "eksi": "Sosyal imkân çok az",
+   "karne": [
+    3,
+    2,
+    1,
+    1,
+    2,
+    4
+   ],
+   "km_konum": 0.55
+  },
+  {
+   "excel": "SİVEREK",
+   "ad": "Siverek",
+   "lat": 37.75,
+   "lon": 39.32,
+   "km": "~95",
+   "etiket": [
+    8,
+    4
+   ],
+   "puanim": "3/5",
+   "nufus": "~271.800 (2024)",
+   "okullar": "6 okul: lise ağırlıklı (5'i 2/4)",
+   "saglik": "Devlet Hastanesi",
+   "kira": "~190 TL/m² (ilan ortalaması)",
+   "arti": "İlin en büyük ilçesi; Diyarbakır yolu",
+   "eksi": "Nisan 2026 okul saldırısı; hizmet puanı düşük",
+   "karne": [
+    3,
+    3,
+    3,
+    3,
+    2,
+    2
+   ],
+   "km_konum": 0.62
+  }
+ ],
+ "harita_noktalari": [
+  {
+   "ad": "Gaziantep ~145 km ✈",
+   "lat": 37.07,
+   "lon": 37.38
+  },
+  {
+   "ad": "Diyarbakır ~180 km ✈",
+   "lat": 37.91,
+   "lon": 40.22,
+   "etiket": [
+    -80,
+    -14
+   ]
+  },
+  {
+   "ad": "Göbeklitepe",
+   "lat": 37.22,
+   "lon": 38.92,
+   "etiket": [
+    6,
+    8
+   ]
+  },
+  {
+   "ad": "Adıyaman ~110 km",
+   "lat": 37.76,
+   "lon": 38.28,
+   "etiket": [
+    5,
+    -12
+   ]
+  }
+ ],
+ "havalimani": {
+  "ad": "GAP Havalimanı",
+  "lat": 37.45,
+  "lon": 38.9,
+  "etiket": [
+   -110,
+   10
+  ],
+  "etiket_gercek": [
+   6,
+   -12
+  ]
+ },
+ "iklim": {
+  "istasyon": "Şanlıurfa merkez",
+  "yuksek": [
+   10.0,
+   12.0,
+   16.5,
+   22.4,
+   28.8,
+   34.8,
+   38.8,
+   38.4,
+   34.0,
+   27.1,
+   18.8,
+   12.1
+  ],
+  "dusuk": [
+   2.2,
+   3.0,
+   5.9,
+   10.4,
+   15.4,
+   20.7,
+   24.4,
+   24.1,
+   20.1,
+   14.7,
+   8.6,
+   4.1
+  ],
+  "rekor": "rekor: 46,8 °C"
+ },
+ "kira": [
+  {
+   "ad": "Eyyübiye (Kas 2026, ilan aralığı)",
+   "min": 8000,
+   "max": 19000
+  },
+  {
+   "ad": "Şehirde 2+1 (Kas 2026, ilan örnekleri)",
+   "min": 15000,
+   "max": 24000
+  },
+  {
+   "ad": "Viranşehir (Ağu 2026, ilan aralığı)",
+   "min": 12000,
+   "max": 24000
+  },
+  {
+   "ad": "Suruç (Haz 2026, ortalama)",
+   "min": 12385,
+   "max": 12385
+  },
+  {
+   "ad": "Ceylanpınar 2+1 (ilan örneği)",
+   "min": 12000,
+   "max": 12000
+  }
+ ],
+ "yasam": [
+  [
+   "Kira",
+   "Eyyübiye 8–19 bin TL · şehirde 2+1 15–24 bin · Viranşehir ~16,9 bin · Suruç ~12,4 bin",
+   "Öğretmenler genelde Karaköprü ve Haliliye'de oturuyor; ilçelerde ilan az"
+  ],
+  [
+   "Fatura",
+   "Kış ılık, ısınma gideri düşük · yazın klima şart, elektrik faturası yüksek",
+   "Klimalı, kuzey cepheli ev seç; yazın fatura bütçesi ayır"
+  ],
+  [
+   "Geçim",
+   "Halk en düşük kiranın ~15 bin TL'ye çıktığından şikâyetçi; fatura ile 20 bin TL'yi aşıyor",
+   "Ev arkadaşıyla ya da lojmanla kirayı böl"
+  ],
+  [
+   "Ulaşım",
+   "Şehir içi otobüs · metro/tramvay yok · GAP Havalimanı ~35 km, her gün İstanbul ve Ankara uçuşu",
+   "Köy okullarına taşımalı servis var mı, kesin sor"
+  ],
+  [
+   "Sağlık",
+   "Mehmet Akif İnan EAH (Haliliye), Şanlıurfa EAH ve Balıklıgöl Devlet Hst. (Eyyübiye), Harran Üni. Hst. · 10 ilçenin hepsinde devlet hastanesi",
+   "Sağlık açısından ilin her yeri iyi durumda"
+  ],
+  [
+   "Sosyal hayat",
+   "Urfa City AVM (Karaköprü, 3 salon sinema), Novada Park (Haliliye, sinema + bowling), Piazza AVM · kafeler, sıra geceleri, belediye kültür merkezleri",
+   "Büyük şehir imkânı var ama gece hayatı sınırlı, yaşam muhafazakâr"
+  ],
+  [
+   "Doğa / gezi",
+   "Göbeklitepe · Balıklıgöl · Harran kümbet evleri · Halfeti · Gaziantep'e ~2 saat",
+   "Tarih açısından Türkiye'nin en zengin illerinden"
+  ],
+  [
+   "Öğrenciler",
+   "Evde Türkçe, Kürtçe, Arapça (Harran, Akçakale, Ceylanpınar), Zazaca (Siverek) · çok sayıda Suriyeli öğrenci",
+   "Türkçe düzeyi karışık sınıflar; görsel ve basit dil kullan"
+  ],
+  [
+   "Öğretmen deneyimi",
+   "Harran'da köy okullarını öğretmenler boyayıp düzenliyor · Eyyübiye'de ~400 öğrencili taşımalı okul",
+   "İlk yıl okul binasının durumu sürpriz olabilir; önceden gidip gör"
+  ]
+ ],
+ "guvenlik_notu": "<b>Nisan 2026 · Siverek:</b> Bir meslek lisesinde okulun eski öğrencisi silahlı saldırı düzenledi; 4'ü öğretmen 16 kişi yaralandı, saldırgan intihar etti. Sendikalar ülke çapında iş bıraktı, Valilik okul çevresinde toplanmayı yasakladı. Okul 4 gün sonra polis önlemiyle açıldı. Ayrıca bir araştırmada katılımcıların %60'ı gece tek başına dışarı çıkmayı güvenli bulmadığını söylemiş.",
+ "riskler": [
+  [
+   "Ulaşım",
+   "Harran, Akçakale, Viranşehir köyleri",
+   "Servis var mı, okula kaç km, kesin öğren"
+  ],
+  [
+   "Aşırı sıcak",
+   "Ceylanpınar, Akçakale, Harran · Haziran–Eylül (45 °C üstü günler)",
+   "Klimalı ev; okulda serinletme imkânını sor"
+  ],
+  [
+   "Okul güvenliği",
+   "Büyük ilçe liseleri (Siverek olayı)",
+   "Okul güvenlik planını ve nöbet düzenini öğren"
+  ],
+  [
+   "Tek yaşamak (kadın)",
+   "Köyler, ilçe merkezleri, gece saatleri",
+   "Şehirde (Karaköprü/Haliliye) otur, işe servisle git"
+  ],
+  [
+   "İletişim",
+   "Bazı köy ve mahallelerde telefon çekmiyor",
+   "Okulun sabit hattını ve müdürün numarasını kaydet"
+  ]
+ ],
+ "ozet": [
+  [
+   "1",
+   "Eyyübiye (72)",
+   "Şehirde yaşam; puan en düşük (çoğu 2/4)"
+  ],
+  [
+   "2",
+   "Suruç (16) · Birecik (9) · Siverek (6)",
+   "Büyük ilçe merkezi, hastane, ana yol"
+  ],
+  [
+   "3",
+   "Viranşehir (31) · Ceylanpınar (30)",
+   "Kalabalık ilçeler; uzak ama yaşanabilir"
+  ],
+  [
+   "4",
+   "Harran (35) · Akçakale (32) · Bozova · Hilvan",
+   "Köy okulları: puan yüksek, ulaşım ve sıcak zor"
+  ]
+ ],
+ "kisaca": "Türkiye'nin en kalabalık sınıflarından biri, kış ılık, yaz çok sıcak. Kadroların çoğu şehirde (Eyyübiye) veya şehre 45–55 km uzaklıktaki köylerde. Şehirde oturup servisle köye gidilebilir. Asıl risk yaz sıcağı ve servissiz uzak okullar.",
+ "sivas": [
+  [
+   "Otobüs Şanlıurfa → Sivas",
+   "≈ 467 km · ≈ 7–9 saat · direkt sefer var"
+  ],
+  [
+   "Tren",
+   "Şanlıurfa'da yok · Malatya'dan (~290 km) Sivas'a tren var"
+  ]
+ ],
+ "fotograflar": [],
+ "kaynaklar": [
+  "Nüfus: TÜİK 2025 il toplamı (urfanatik.com) · ilçeler 2024 ADNKS (urfanatik.com) · çocuk oranı ensonhaber.com",
+  "İklim: MGM Resmi İklim İstatistikleri — Şanlıurfa (1929–2025) · Ceylanpınar 47,8 °C (MGM 2024 iklim raporu) · 45 °C haberleri urfanatik.com, haber7.com",
+  "Kira: emlakjet.com (Eyyübiye Kas 2026, Viranşehir Ağu 2026, Suruç Haz 2026, ilçe m² tabloları) · gazetevatan.com (kira şikâyetleri)",
+  "Ulaşım: obilet.com, e-sehir.com (Sivas mesafesi) · ilçe mesafeleri yaklaşık karayolu (~)",
+  "Sağlık: gazetevatan.com, doktorsitesi.com, TBMM soru önergesi yanıtı (ilçe devlet hastaneleri)",
+  "Sosyal hayat: urfanatik.com, habergazetesi.com.tr (AVM'ler), beyazperde.com (sinema salonları)",
+  "Güvenlik: ntv.com.tr, cumhuriyet.com.tr, euronews.com (Siverek, Nis 2026) · dergipark.org.tr (suç korkusu araştırması)",
+  "Öğretmen deneyimleri: memurlar.net, trthaber.com, timeturk.com, hurriyet.com.tr (Harran, Eyyübiye) · Akademik Araştırmalar dergisi (4.657 öğretmenle anket) · Harran Üni. SBD kırsal okul makalesi",
+  "Harita: geoBoundaries il ve ilçe sınırları (CC BY 4.0)"
+ ],
+ "ulke_etiketleri": [
+  {
+   "ad": "SURİYE",
+   "lat": 36.72,
+   "lon": 37.8
+  }
+ ]
+}

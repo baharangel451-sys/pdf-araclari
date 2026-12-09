@@ -1,0 +1,7 @@
+matplotlib
+reportlab
+openpyxl
+pypdf
+pillow
+numpy
+shapely

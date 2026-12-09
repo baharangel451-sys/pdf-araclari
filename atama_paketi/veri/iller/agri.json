@@ -1,0 +1,113 @@
+{
+  "excel_il": "AĞRI",
+  "baslik": "Ağrı",
+  "renk": "#0f766e",
+  "alt_baslik": "tamamı 3. hizmet bölgesi",
+  "kunye": [
+    ["Nüfus", "491.489 (2025) · azalıyor"],
+    ["Havalimanı", "Ağrı Ahmed-i Hani · merkeze 9 km · her gün İstanbul ve Ankara uçuşu"],
+    ["Tren", "Yok · en yakın Erzurum (185 km)"],
+    ["Yakın büyük şehir", "Erzurum 185 km · Van ~230 km · Iğdır ve Kars yakın"],
+    ["İklim", "Türkiye'nin en soğuk illerinden · Ocak ort. −10,4 °C · rekor −45,6 °C"],
+    ["Ekonomi", "Hayvancılık, tarım · Doğubayazıt'ta sınır ticareti ve turizm"]
+  ],
+  "ilceler": [
+    {"excel": "MERKEZ", "ad": "Ağrı Merkez", "lat": 39.72, "lon": 43.05, "km": "0", "etiket": [10, 4],
+     "puanim": "4/5", "nufus": "~153.700", "okullar": "7 ortaokul · 7 lise (Sosyal Bilimler, Öğretmenler AL, Spor L.)",
+     "saglik": "Eğitim ve Araştırma Hst. + Devlet Hst.", "kira": "10–22 bin TL",
+     "arti": "Konfor, ulaşım, sağlık en iyi", "eksi": "Hizmet puanı en düşük (hepsi 3/4)",
+     "karne": [5, 5, 4, 4, 2, 2]},
+    {"excel": "PATNOS", "ad": "Patnos", "lat": 39.23, "lon": 42.86, "km": "79", "etiket": [12, -6],
+     "puanim": "3,5/5 merkez · 2,5/5 köy", "nufus": "~112.500", "okullar": "30 ortaokul · 8 lise · 13 köy okulu (3/5)",
+     "saglik": "Devlet Hastanesi", "kira": "~16,4 bin TL",
+     "arti": "En çok kadro; ilçe merkezi canlı", "eksi": "Köy okullarına kışın ulaşım zor",
+     "karne": [3, 4, 3, 4, 2, 3]},
+    {"excel": "DOĞUBAYAZIT", "ad": "Doğubayazıt", "lat": 39.55, "lon": 44.08, "km": "94", "etiket": [9, -4],
+     "puanim": "3,5/5", "nufus": "~114.700", "okullar": "6 ortaokul · 4 lise",
+     "saglik": "Devlet Hastanesi", "kira": "~14 bin TL",
+     "arti": "Tarih, doğa, sınır ticareti; Iğdır havalimanı yakın", "eksi": "Merkeze uzak; sınırda güvenlik kontrolü yoğun",
+     "karne": [3, 4, 3, 4, 2, 2]},
+    {"excel": "ELEŞKİRT", "ad": "Eleşkirt", "lat": 39.80, "lon": 42.67, "km": "37", "etiket": [-10, 10],
+     "puanim": "3/5", "nufus": "~30.100", "okullar": "4 ortaokul · 1 lise",
+     "saglik": "Devlet Hastanesi", "kira": "ilan yok",
+     "arti": "Erzurum yolu üstünde; merkeze yakın", "eksi": "Küçük, sosyal imkân az",
+     "karne": [4, 3, 2, 2, 2, 3]},
+    {"excel": "DİYADİN", "ad": "Diyadin", "lat": 39.54, "lon": 43.67, "km": "60", "etiket": [6, -14],
+     "puanim": "3/5", "nufus": "~37.700", "okullar": "3 lise",
+     "saglik": "Devlet Hastanesi", "kira": "ilan yok",
+     "arti": "Lise isteyene uygun; kaplıca", "eksi": "Sosyal hayat çok sınırlı",
+     "karne": [3, 3, 2, 2, 2, 2]},
+    {"excel": "TUTAK", "ad": "Tutak", "lat": 39.54, "lon": 42.77, "km": "40", "etiket": [-52, -22],
+     "puanim": "2,5/5", "nufus": "~30.000 (2022)", "okullar": "3 ortaokul (köy) · 2 lise",
+     "saglik": "Sağlık merkezi düzeyi", "kira": "ilan yok",
+     "arti": "3/6 okulda yüksek puan", "eksi": "Köy okulları uzak ve küçük",
+     "karne": [3, 2, 1, 1, 2, 4]},
+    {"excel": "TAŞLIÇAY", "ad": "Taşlıçay", "lat": 39.63, "lon": 43.38, "km": "~38", "etiket": [4, 6],
+     "puanim": "2,5/5", "nufus": "~20.000 (2022)", "okullar": "1 ortaokul · 2 lise",
+     "saglik": "Sağlık merkezi düzeyi", "kira": "ilan yok",
+     "arti": "Ana yol üstünde; merkezden gidip gelinebilir", "eksi": "Çok küçük; −26 °C'ler görülüyor",
+     "karne": [4, 2, 1, 1, 1, 2]},
+    {"excel": "HAMUR", "ad": "Hamur", "lat": 39.61, "lon": 42.99, "km": "15", "etiket": [-62, 12],
+     "puanim": "2/5", "nufus": "~16.100", "okullar": "1 köy ortaokulu (Adımova, 3/5)",
+     "saglik": "Sağlık merkezi düzeyi", "kira": "ilan yok",
+     "arti": "Merkeze çok yakın", "eksi": "Köy okuluna ulaşım; 2026'daki olaylar",
+     "karne": [4, 2, 1, 1, 1, 3]}
+  ],
+  "harita_noktalari": [
+    {"ad": "Erzurum 185 km ✈ + tren", "lat": 39.98, "lon": 42.15},
+    {"ad": "Iğdır ✈", "lat": 39.92, "lon": 44.04},
+    {"ad": "Gürbulak sınır kapısı", "lat": 39.47, "lon": 44.43},
+    {"ad": "Erciş (Van)", "lat": 39.03, "lon": 43.36},
+    {"ad": "Van ✈ ~230 km", "lat": 38.72, "lon": 43.38}
+  ],
+  "havalimani": {"ad": "Ağrı Havalimanı", "lat": 39.65, "lon": 43.03},
+  "iklim": {
+    "istasyon": "Ağrı merkez",
+    "yuksek": [-5.2, -3.3, 2.4, 12.0, 18.8, 24.4, 29.4, 30.2, 25.5, 17.4, 8.0, -1.5],
+    "dusuk": [-15.4, -14.3, -7.7, 0.8, 5.3, 8.3, 12.2, 12.0, 7.0, 2.1, -3.4, -10.4],
+    "rekor": "rekor: −45,6 °C"
+  },
+  "kira": [
+    {"ad": "Ağrı Merkez (Ağu 2026, ilan aralığı)", "min": 10000, "max": 22000},
+    {"ad": "Patnos (Tem 2026, ortalama)", "min": 16353, "max": 16353},
+    {"ad": "Doğubayazıt (Kas 2026, ortalama)", "min": 14046, "max": 14046}
+  ],
+  "yasam": [
+    ["Kira", "Merkez 10–22 bin TL · Patnos ~16,4 bin · Doğubayazıt ~14 bin", "Küçük ilçelerde ilan yok denecek kadar az; ev tanıdıkla bulunuyor"],
+    ["Kış faturası", "Isınma Ekim–Nisan · kademeli doğalgaz tarifesi", "Yalıtımlı, ara kat, kombili ev seç"],
+    ["Ulaşım", "Şehir içi otobüs/dolmuş · metro/tramvay yok", "Akşam ilçeler arası dolmuş seyrek; kışın yol kapanabilir"],
+    ["Sağlık", "Merkez: Eğitim ve Araştırma Hst. + Devlet Hst. · İlçe hastaneleri: Patnos, Doğubayazıt, Diyadin, Eleşkirt", "İleri tedavi için Erzurum"],
+    ["Sosyal hayat", "Kafeler, parklar, halk eğitim kursları · sinema sınırlı · büyük AVM henüz inşaatta", "Hafta sonu çoğu öğretmen Erzurum'a (~2,5 sa) gidiyor"],
+    ["Doğa / gezi", "Ağrı Dağı · İshak Paşa Sarayı · Balık Gölü · Diyadin kaplıcaları", "En güçlü yanı"],
+    ["Öğrenciler", "Çoğu Kürtçe konuşan evlerden geliyor", "İngilizce 3. dil: görsel, oyun, bol tekrar"]
+  ],
+  "guvenlik_notu": "<b>Haziran 2026 · Hamur:</b> İlk görev yeri bir köy okulu olan 24 yaşındaki kadın öğretmen evinde ölü bulundu; soruşturma sürüyor. Sendikaların ve basının gündeme getirdikleri: okul ilçeye ~50 km, servis yok (taksi masrafı maaşı zorluyor), tek lojman erkek öğretmende, “kendimi güvende hissetmiyorum” dilekçesi sonuçsuz, müdür hakkında şiddet/mobbing iddiası. Sonrasında ilde başka taciz ve mobbing şikâyetleri de basına yansıdı.",
+  "riskler": [
+    ["Ulaşım", "Servissiz, uzak köy okulları", "Tercihten önce servis olup olmadığını sor"],
+    ["Barınma", "Köy lojmanları", "İlk yıl merkezde / ilçe merkezinde, öğretmenlerin oturduğu binada otur"],
+    ["Yönetici sorunu", "Küçük, kapalı okullar", "Her şeyi yazılı yap, tarih tut; sendika ve İl MEM'e bildir"],
+    ["Tek yaşamak (kadın)", "Köyler · gece yolculukları", "Merkez ve büyük ilçeler (Patnos, Doğubayazıt) daha uygun; akşam yolculuğunu planla"]
+  ],
+  "ozet": [
+    ["1", "Ağrı Merkez (14)", "Yaşam konforu en iyi; puan kazancı en düşük"],
+    ["2", "Patnos merkez (25) · Doğubayazıt (10)", "110 bin+ nüfus, hastane, tek başına yaşanabilir"],
+    ["3", "Eleşkirt · Diyadin · Taşlıçay", "Merkeze/ana yola yakın küçük ilçeler"],
+    ["4", "Köy okulları (Patnos 3/5, Tutak, Eleşkirt 3/6, Hamur)", "Puan yüksek; servis ve lojman teyit edilmeden seçme"]
+  ],
+  "kisaca": "Kış sert, sosyal hayat sınırlı. İl merkezi ve büyük ilçeler 3–4 yıl için yaşanabilir; havalimanı sayesinde eve dönüş kolay. Risk, servissiz uzak köy okullarında.",
+  "sivas": [
+    ["Otobüs Ağrı → Sivas", "≈ 520 km · ≈ 9 saat · günde birkaç direkt sefer"],
+    ["Tren", "Ağrı'da yok; Erzurum'dan Doğu Ekspresi Sivas'tan geçiyor"]
+  ],
+  "fotograflar": [],
+  "kaynaklar": [
+    "Nüfus: TÜİK 2025 (karar.com.tr) · ilçeler citypopulation.de · Tutak/Taşlıçay Wikipedia (TÜİK 2022)",
+    "İklim: MGM Resmi İklim İstatistikleri — Ağrı · Hamur −32,7 °C (haber7) · Taşlıçay −26,1 °C (Hürriyet)",
+    "Kira: emlakjet.com (Ağrı Merkez Ağu 2026, Patnos Tem 2026, Doğubayazıt Kas 2026)",
+    "Ulaşım: enuygun.com, obilet.com, busbud.com (otobüs) · e-yasamrehberi.com (havalimanı, Doğu Ekspresi)",
+    "Mesafeler: mejoresrutas.com karayolu tablosu · serka.gov.tr · csb.gov.tr Ağrı il tanıtımı",
+    "Sağlık: doktortakvimi.com",
+    "2026 olayları: haber.sol.org.tr, sozcu.com.tr, nefes.com.tr, birgun.net, evrensel.net, ntv.com.tr, cumhuriyet.com.tr",
+    "Öğretmen deneyimleri: haberturk.com, memurlar.net, milliyet.com.tr, hurriyet.com.tr · YÖK Açık Bilim (Patnos tezi)"
+  ]
+}
