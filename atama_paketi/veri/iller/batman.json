@@ -1,0 +1,561 @@
+{
+ "excel_il": "BATMAN",
+ "baslik": "Batman",
+ "renk": "#0f766e",
+ "alt_baslik": "tamamı 3. hizmet bölgesi",
+ "van_km": 300,
+ "sivas_km": 530,
+ "il_merkezi": {
+  "ad": "Batman merkez",
+  "lat": 37.88,
+  "lon": 41.13,
+  "etiket": [
+   -80,
+   -16
+  ]
+ },
+ "havalimani": {
+  "ad": "Batman Havalimanı",
+  "lat": 37.93,
+  "lon": 41.12
+ },
+ "harita_noktalari": [
+  {
+   "ad": "Diyarbakır ~95 km",
+   "lat": 37.91,
+   "lon": 40.23
+  },
+  {
+   "ad": "Siirt",
+   "lat": 37.93,
+   "lon": 41.94
+  }
+ ],
+ "kisaca": "Petrol şehri; ~650 bin nüfus. Sadece 8 kadro: Kozluk 6 (çoğu 3/6 köy), Beşiri 1, Gercüş 1. Batman merkezde kira ortalaması ~15–16 bin TL (Tem–Ağu 2026). Tren: Güney Kurtalan Ekspresi Batman'da durur ve Sivas'tan geçer. Yaz çok sıcak (rekor 48,8 °C).",
+ "kunye": [
+  [
+   "Şehir tipi",
+   "Büyükşehir değil · 6 ilçe"
+  ],
+  [
+   "Nüfus",
+   "654.528 (2024, TÜİK bülteni)"
+  ],
+  [
+   "Havalimanı",
+   "Batman Havalimanı"
+  ],
+  [
+   "Tren",
+   "Güney Kurtalan Ekspresi (Ankara–Kurtalan), Batman garı"
+  ],
+  [
+   "Van / Sivas",
+   "~300 km (T), ~4,5 sa · ~530 km (T); tren"
+  ]
+ ],
+ "demografi": [
+  [
+   "Nüfus",
+   "654.528 (2024); 2025 için ~650 bin (DHA)",
+   "K"
+  ],
+  [
+   "İlçeler",
+   "Merkez 506.322, Kozluk 59.562, Beşiri 32.424, Gercüş 19.794 (2024)",
+   "K"
+  ],
+  [
+   "Yapı",
+   "Genç nüfus; evde çoğunlukla Kürtçe konuşan öğrenciler (Y)",
+   "Y"
+  ]
+ ],
+ "ekonomi": [
+  [
+   "Geçim",
+   "Petrol (TPAO, rafineri), ticaret, tarım",
+   "K"
+  ],
+  [
+   "Kira (ortalama ilan)",
+   "İl 15.933 TL, aralık 8.500–33.000 TL (6 Ağu 2026); Merkez 15.288 TL (Tem 2026)",
+   "K"
+  ],
+  [
+   "Kozluk",
+   "İlan yok (Ağu 2026)",
+   "K"
+  ]
+ ],
+ "kira": [
+  {
+   "ad": "Merkez (ilan)",
+   "min": 8.5,
+   "max": 33
+  }
+ ],
+ "butce": [
+  [
+   "Kira (1+1, merkez)",
+   "~10–15 bin TL",
+   "İlan ortalaması 15,3 bin TL (Tahmin aralığı)"
+  ],
+  [
+   "Doğalgaz (kış)",
+   "~2–3,5 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "Elektrik + su",
+   "~1,5–3 bin TL",
+   "Yaz klima (Tahmin)"
+  ],
+  [
+   "İnternet + telefon",
+   "~1–1,5 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "Market",
+   "~10–12 bin TL",
+   "(Tahmin)"
+  ]
+ ],
+ "butce_notu": "<b>Tek başına yaşam gerçekçi mi?</b> Batman merkezde evet; ilan bol. Kozluk'ta ilan bulunamadı.",
+ "iklim": {
+  "istasyon": "Batman (MGM, 1981–2010)",
+  "yuksek": [
+   8.0,
+   10.9,
+   16.2,
+   21.8,
+   27.8,
+   35.3,
+   39.7,
+   39.6,
+   34.5,
+   27.0,
+   17.0,
+   9.6
+  ],
+  "dusuk": [
+   -1.0,
+   0.2,
+   3.8,
+   7.8,
+   11.6,
+   16.4,
+   20.8,
+   20.4,
+   15.6,
+   10.8,
+   4.2,
+   0.5
+  ],
+  "rekor": "rekor: 48,8 °C / −24,0 °C"
+ },
+ "iklim_notlari": [
+  [
+   "Yaz",
+   "Çok sıcak; Temmuz ort. en yüksek 39,7 °C",
+   "K"
+  ],
+  [
+   "Kış",
+   "Ilıman; Kozluk daha soğuk ve karlı (Y)",
+   "K"
+  ],
+  [
+   "Etkisi",
+   "Klimalı ev şart (Y)",
+   "Y"
+  ]
+ ],
+ "ulasim": [
+  [
+   "Şehir içi",
+   "Belediye otobüsü, dolmuş",
+   "Y"
+  ],
+  [
+   "Havalimanı",
+   "Batman Havalimanı; Ankara/İstanbul uçuşları (Y)",
+   "Y"
+  ],
+  [
+   "Tren",
+   "Güney Kurtalan Ekspresi",
+   "K"
+  ],
+  [
+   "İlçeler",
+   "Minibüs",
+   "Y"
+  ]
+ ],
+ "memleket": [
+  [
+   "Van (Suden)",
+   "~300 km (Tahmin)",
+   "~4–4,5 sa (Tahmin)",
+   "Doğrulanmış sefer bilgisi bulunamadı",
+   "Tren yok; Tatvan üzerinden"
+  ],
+  [
+   "Sivas (sen)",
+   "~530 km (Tahmin)",
+   "~7 sa (Tahmin)",
+   "Doğrulanmadı",
+   "Tren: Güney Kurtalan Ekspresi Batman → Sivas"
+  ]
+ ],
+ "sosyal": [
+  [
+   "Şehir",
+   "AVM, sinema, kafeler (Y)",
+   "Y"
+  ],
+  [
+   "Gezilecek",
+   "Hasankeyf (yeni yerleşim), Malabadi Köprüsü",
+   "Y"
+  ]
+ ],
+ "kultur": [
+  [
+   "Yemekler",
+   "Perde pilavı, içli köfte, kaburga dolması"
+  ],
+  [
+   "Toplum",
+   "Muhafazakâr, genç"
+  ],
+  [
+   "Dil",
+   "Kürtçe, Türkçe, Arapça (bazı köyler)"
+  ]
+ ],
+ "kadin": [
+  [
+   "Merkez",
+   "Memur kadınların yaşadığı merkezi mahalleler var (Y)",
+   "Y"
+  ],
+  [
+   "İlçeler",
+   "Kozluk/Gercüş'te akşam hayatı sınırlı (Y)",
+   "Y"
+  ]
+ ],
+ "olaylar": [],
+ "suc_verisi": "Kadın öğretmenlere yönelik kamuoyuna yansımış güncel bir olay bulunamadı. İlçe bazlı resmî suç istatistiği yayımlanmıyor.",
+ "riskler": [
+  [
+   "Köy okulu",
+   "Kozluk",
+   "5 kadro 3/6; kış ulaşımı"
+  ],
+  [
+   "Yaz sıcağı",
+   "Tüm il",
+   "Klima"
+  ]
+ ],
+ "ogretmenlik": [
+  [
+   "Kontenjanlar",
+   "Kozluk 6, Beşiri 1, Gercüş 1",
+   "K"
+  ],
+  [
+   "Ulaşım",
+   "Beşiri'ye Batman'dan kolay",
+   "Y"
+  ],
+  [
+   "Lojman",
+   "Doğrulanmış güncel bilgi yok",
+   "K"
+  ]
+ ],
+ "ozet": [
+  [
+   "1",
+   "Beşiri (1)",
+   "Batman'a 20 km"
+  ],
+  [
+   "2",
+   "Kozluk (6)",
+   "Çok kadro, köy ağırlıklı"
+  ],
+  [
+   "3",
+   "Gercüş (1)",
+   "Uzak küçük ilçe"
+  ]
+ ],
+ "ilceler": [
+  {
+   "excel": "KOZLUK",
+   "ad": "Kozluk",
+   "lat": 38.18,
+   "lon": 41.43,
+   "km": "~45",
+   "nufus": "59.562 (2024)",
+   "puanim": "3/5",
+   "yapi": "İlin ikinci büyük ilçesi; Batman–Bitlis/Muş yolunda.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Kozluk Devlet Hastanesi (Y)"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "birkaç"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "Küçük ilçe; Batman ~45–50 dk.",
+   "kira1": "Kozluk'ta ilan yok (Ağu 2026)",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor; Batman'da kolay.",
+   "mahalle": "Batman merkez veya ilçe merkezi (Y).",
+   "ulasim": "Batman–Kozluk minibüsü.",
+   "kis": "Batman'a göre yüksek; kış daha karlı (Y).",
+   "okul": "6 kadro: 1'i 3/5, 5'i 3/6 → çoğu köy okulu.",
+   "kadin": "İlçe merkezinde aile yaşamı ağırlıklı (Y).",
+   "cevap": "Batman merkezde ev tutup minibüsle gitmek bir seçenek (~15–16 bin TL ortalama, Tem 2026). Köy okulu için servis olup olmadığını sor.",
+   "senaryo": [
+    "Batman'dan minibüsle Kozluk'a.",
+    "Köy okulu, kışın yol.",
+    "Akşam Batman'da.",
+    "Zorluk: köy ulaşımı."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Veri yok"
+    ],
+    [
+     2,
+     "İlan yok"
+    ],
+    [
+     2,
+     "Sınırlı"
+    ],
+    [
+     3,
+     "Minibüs"
+    ],
+    [
+     2,
+     "Kış karlı"
+    ],
+    [
+     2,
+     "Y"
+    ],
+    [
+     1,
+     "3/6 ağırlık"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "BEŞİRİ",
+   "ad": "Beşiri",
+   "lat": 37.9,
+   "lon": 41.32,
+   "km": "~20",
+   "nufus": "32.424 (2024)",
+   "puanim": "3/5",
+   "yapi": "Batman'a yakın tarım ilçesi.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Beşiri Devlet Hastanesi (Y)"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "Batman'da"
+    ]
+   ],
+   "sosyal": "Batman'ın imkânları ~25 dk.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Batman'da kolay.",
+   "mahalle": "Batman merkez.",
+   "ulasim": "Batman–Beşiri minibüsü.",
+   "kis": "Yaz çok sıcak (Batman Tem ort. en yüksek 39,7 °C).",
+   "okul": "1 kadro, 3/5.",
+   "kadin": "Batman'da oturmak mümkün (Y).",
+   "cevap": "Batman merkezde ev tut; minibüsle ~25 dk. Batman merkez ortalama ~15,3 bin TL (Tem 2026).",
+   "senaryo": [
+    "Batman'da oturuyorum.",
+    "Okula minibüs.",
+    "Akşam Batman.",
+    "Zorluk: yaz sıcağı."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Veri yok"
+    ],
+    [
+     3,
+     "Batman ilanları"
+    ],
+    [
+     3,
+     "Batman yakın"
+    ],
+    [
+     4,
+     "Yakın"
+    ],
+    [
+     2,
+     "Yaz sıcak"
+    ],
+    [
+     3,
+     "Y"
+    ],
+    [
+     2,
+     "3/5"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "GERCÜŞ",
+   "ad": "Gercüş",
+   "lat": 37.64,
+   "lon": 41.32,
+   "km": "~50",
+   "nufus": "19.794 (2024)",
+   "puanim": "2,5/5",
+   "yapi": "Güneyde dağlık küçük ilçe; Mardin yönünde.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Küçük ilçe hastanesi (Y)"
+    ],
+    [
+     "Eczane/market",
+     "az"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "yok (Y)"
+    ]
+   ],
+   "sosyal": "Çok sınırlı.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor.",
+   "mahalle": "İlçe merkezi veya Batman (Y).",
+   "ulasim": "Batman minibüsü ~1 sa.",
+   "kis": "Batman'a göre serin (Y).",
+   "okul": "1 kadro, 3/5.",
+   "kadin": "Küçük ilçe (Y).",
+   "cevap": "Batman'dan gidip gelmek ya da okul aracılığıyla ilçede ev bulmak. İlan bulunamadı.",
+   "senaryo": [
+    "Batman'dan gidiyorum.",
+    "Dağ yolu.",
+    "Akşam Batman.",
+    "Zorluk: uzaklık."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Veri yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     1,
+     "Sınırlı"
+    ],
+    [
+     2,
+     "Dağ yolu"
+    ],
+    [
+     3,
+     "Y"
+    ],
+    [
+     2,
+     "Y"
+    ],
+    [
+     2,
+     "3/5"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  }
+ ],
+ "kaynaklar": [
+  {
+   "metin": "Emlakjet Batman kiralık (Ağu 2026)",
+   "url": "https://www.emlakjet.com/kiralik-daire/batman"
+  },
+  {
+   "metin": "Emlakjet Batman Merkez piyasa (Tem 2026)",
+   "url": "https://www.emlakjet.com/emlak-piyasasi/kiralik-daire/batman-merkez"
+  },
+  {
+   "metin": "Emlakjet Kozluk kiralık",
+   "url": "https://www.emlakjet.com/kiralik-daire/batman-kozluk"
+  },
+  {
+   "metin": "Küre Ansiklopedi: Batman (TÜİK 2024)",
+   "url": "https://kureansiklopedi.com/tr/detay/batman-il-5"
+  },
+  {
+   "metin": "DHA: Batman kütüphane istatistiği (2025)",
+   "url": "https://www.dha.com.tr/foto-galeri/tuik-acikladi-batman-kutuphane-kullaniminda-turkiye-ikincisi-2926274"
+  },
+  {
+   "metin": "MGM Batman istatistikleri",
+   "url": "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=BATMAN"
+  }
+ ]
+}

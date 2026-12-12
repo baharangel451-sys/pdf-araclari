@@ -1,0 +1,672 @@
+{
+ "excel_il": "GAZİANTEP",
+ "baslik": "Gaziantep",
+ "renk": "#b45309",
+ "alt_baslik": "3. bölge (3/x) ve 1. bölge (1/x) karışık",
+ "van_km": 670,
+ "sivas_km": 400,
+ "il_merkezi": {
+  "ad": "Gaziantep merkez",
+  "lat": 37.07,
+  "lon": 37.38
+ },
+ "havalimani": {
+  "ad": "Gaziantep Havalimanı",
+  "lat": 36.95,
+  "lon": 37.48
+ },
+ "harita_noktalari": [
+  {
+   "ad": "Kahramanmaraş",
+   "lat": 37.58,
+   "lon": 36.93
+  },
+  {
+   "ad": "Şanlıurfa ~145 km",
+   "lat": 37.16,
+   "lon": 38.79
+  }
+ ],
+ "ulke_etiketleri": [
+  {
+   "ad": "SURİYE",
+   "lat": 36.71,
+   "lon": 36.85
+  }
+ ],
+ "kisaca": "Büyükşehir; 2,2 milyon nüfuslu, sanayi ve gastronomi şehri. 12 kadro dört ilçede: Nurdağı ve İslahiye 6 Şubat 2023 depremlerinin en ağır etkilediği yerlerden; Karkamış ve Araban 1. hizmet bölgesinde. Gaziantep merkezde kira ilanı ortalaması ~13–18 bin TL (Tem–Kas 2026). Sivas'a ~400 km/~7 sa; Van'a ~10–11 sa.",
+ "kunye": [
+  [
+   "Şehir tipi",
+   "Büyükşehir · 9 ilçe"
+  ],
+  [
+   "Nüfus",
+   "~2,19–2,22 milyon (2025; kaynaklar farklı)"
+  ],
+  [
+   "Havalimanı",
+   "Gaziantep Havalimanı"
+  ],
+  [
+   "Tren",
+   "Var (Y): şehir içi Gaziray banliyösü"
+  ],
+  [
+   "Van / Sivas",
+   "~670 km (T), ~10–11 sa · ~400 km, ~7 sa"
+  ]
+ ],
+ "demografi": [
+  [
+   "Nüfus",
+   "2.193.363 veya 2.222.415 (2025, haberlere göre; TÜİK tablosu doğrulanmadı)",
+   "K"
+  ],
+  [
+   "Merkez ilçeler",
+   "Şahinbey 957.792 · Şehitkamil 905.880 (2025)",
+   "K"
+  ],
+  [
+   "Kadrolu ilçeler",
+   "İslahiye 65.208, Nurdağı 38.701, Araban 32.832, Karkamış 9.512 (yıl belirsiz)",
+   "T"
+  ],
+  [
+   "Yapı",
+   "Büyük Suriyeli nüfus; Türkçe yanında Kürtçe ve Arapça konuşan öğrenciler (Y)",
+   "Y"
+  ]
+ ],
+ "ekonomi": [
+  [
+   "Geçim",
+   "Tekstil, gıda, OSB sanayisi; fıstık ve zeytin tarımı",
+   "K"
+  ],
+  [
+   "Kira (ortalama ilan)",
+   "Şahinbey 18.070 TL (Kas 2026, emlakjet); Şehitkamil Gaziler Mah. 13.172 TL (Tem 2026)",
+   "K"
+  ],
+  [
+   "Örnek ilanlar",
+   "Şahinbey 2+1 15.000 TL; eşyalı 1+1 13.000 TL (2026)",
+   "K"
+  ]
+ ],
+ "kira": [
+  {
+   "ad": "Merkez (ilan)",
+   "min": 9,
+   "max": 18
+  }
+ ],
+ "butce": [
+  [
+   "Kira (1+1, merkez)",
+   "~11–15 bin TL",
+   "İlan örnekleri (2026)"
+  ],
+  [
+   "Doğalgaz (kış)",
+   "~2–3 bin TL",
+   "Ilıman kış (Tahmin)"
+  ],
+  [
+   "Elektrik + su",
+   "~1,5–3 bin TL",
+   "Yazın klima (Tahmin)"
+  ],
+  [
+   "İnternet + telefon",
+   "~1–1,5 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "Market",
+   "~10–12 bin TL",
+   "(Tahmin)"
+  ]
+ ],
+ "butce_notu": "<b>Tek başına yaşam gerçekçi mi?</b> Gaziantep merkezde evet; büyük şehir kira seviyesi ama ilan çok. Kadrolu ilçelerin kendisinde ilan bulunamadı.",
+ "iklim": {
+  "istasyon": "Gaziantep (MGM, 1981–2010 ortalamaları)",
+  "yuksek": [
+   8.4,
+   10.2,
+   15.0,
+   20.3,
+   26.0,
+   31.9,
+   36.0,
+   36.2,
+   31.8,
+   25.0,
+   16.5,
+   10.4
+  ],
+  "dusuk": [
+   0.4,
+   0.9,
+   4.2,
+   8.3,
+   13.0,
+   18.1,
+   22.1,
+   22.1,
+   17.5,
+   11.7,
+   5.4,
+   1.9
+  ],
+  "rekor": "rekor: 44,0 °C / −17,5 °C"
+ },
+ "iklim_notlari": [
+  [
+   "Kış",
+   "Ilıman; Ocak ort. en düşük ~0 °C",
+   "K"
+  ],
+  [
+   "Yaz",
+   "Sıcak ve kuru; Tem–Ağu ort. en yüksek 36 °C",
+   "K"
+  ],
+  [
+   "Etkisi",
+   "Kış ulaşımı genelde sorunsuz; yaz klimalı ev önemli (Y)",
+   "Y"
+  ]
+ ],
+ "ulasim": [
+  [
+   "Şehir içi",
+   "Tramvay, otobüs, Gaziray banliyö (Y)",
+   "Y"
+  ],
+  [
+   "Havalimanı",
+   "Gaziantep Havalimanı; İstanbul, Ankara vb. uçuşlar",
+   "Y"
+  ],
+  [
+   "İlçeler",
+   "Minibüs ve otobüs; Nurdağı otoyol üstünde",
+   "Y"
+  ]
+ ],
+ "memleket": [
+  [
+   "Van (Suden)",
+   "~670 km (kaynaklar 550–784)",
+   "~10 sa (Tahmin)",
+   "10–11 sa · 1.200–1.700 TL (Ağu 2026)",
+   "Uçak: doğrudan uçuş doğrulanmadı"
+  ],
+  [
+   "Sivas (sen)",
+   "~400 km",
+   "~6 sa (Tahmin)",
+   "6,5–8 sa · ~1.050–1.300 TL (2026)",
+   "Uçak yok"
+  ]
+ ],
+ "sosyal": [
+  [
+   "Şehir",
+   "AVM'ler, sinema, kafeler, parklar; büyükşehir olanakları",
+   "Y"
+  ],
+  [
+   "Gezilecek",
+   "Zeugma Mozaik Müzesi, çarşılar; Halfeti yakın",
+   "Y"
+  ]
+ ],
+ "kultur": [
+  [
+   "Yemekler",
+   "Baklava, beyran, yuvarlama, ali nazik, lahmacun; UNESCO gastronomi şehri"
+  ],
+  [
+   "Toplum",
+   "Muhafazakâr ama büyük şehir çeşitliliği"
+  ],
+  [
+   "Dil",
+   "Türkçe; Kürtçe ve Arapça konuşan aileler"
+  ]
+ ],
+ "kadin": [
+  [
+   "Merkez",
+   "Büyükşehir; tek yaşayan çalışan kadınlar yaygın (Y)",
+   "Y"
+  ],
+  [
+   "İlçeler",
+   "Küçük ilçelerde akşam hayatı sınırlı (Y)",
+   "Y"
+  ]
+ ],
+ "olaylar": [
+  {
+   "tarih": "6 Şubat 2023",
+   "yer": "Nurdağı, İslahiye",
+   "ozet": "Kahramanmaraş merkezli depremlerde iki ilçede ağır yıkım; kalıcı konut yapımı sürüyor.",
+   "kaynak": "Paratic / resmî açıklamalar"
+  },
+  {
+   "tarih": "Haziran 2024",
+   "yer": "Nurdağı",
+   "ozet": "Konteynerde kalan öğretmenlerden konteynerleri boşaltmaları istendi; tartışma oldu.",
+   "kaynak": "BirGün, Medyascope"
+  }
+ ],
+ "suc_verisi": "Kadın öğretmenlere yönelik kamuoyuna yansımış güncel bir olay bulunamadı. İlçe bazlı resmî suç istatistiği yayımlanmıyor.",
+ "riskler": [
+  [
+   "Konut",
+   "Nurdağı, İslahiye",
+   "Deprem sonrası stok yenileniyor; ev bulmak zor olabilir"
+  ],
+  [
+   "Yaz sıcağı",
+   "Karkamış",
+   "Klimalı ev"
+  ],
+  [
+   "Hizmet puanı",
+   "Karkamış, Araban",
+   "1/x puanları düşük; bilinmiyor"
+  ]
+ ],
+ "ogretmenlik": [
+  [
+   "Kontenjanlar",
+   "Nurdağı 4, İslahiye 3, Karkamış 3, Araban 2",
+   "K"
+  ],
+  [
+   "Barınma",
+   "2024'te Nurdağı'nda öğretmen konteynerleri boşaltıldı; güncel lojman bilgisi yok",
+   "K"
+  ],
+  [
+   "Ulaşım",
+   "Gaziantep'ten gidip gelme Nurdağı ve Araban için mümkün (Y)",
+   "Y"
+  ]
+ ],
+ "ozet": [
+  [
+   "1",
+   "İslahiye (3)",
+   "İlçe merkezi, 3/4 ağırlık"
+  ],
+  [
+   "2",
+   "Nurdağı (4)",
+   "Gaziantep'e yakın, deprem sonrası"
+  ],
+  [
+   "3",
+   "Araban / Karkamış",
+   "1/x, küçük ilçe"
+  ]
+ ],
+ "ilceler": [
+  {
+   "excel": "NURDAĞI",
+   "ad": "Nurdağı",
+   "lat": 37.17,
+   "lon": 36.84,
+   "km": "~55",
+   "nufus": "veri yok",
+   "puanim": "3/5",
+   "yapi": "Depremde en çok yıkılan ilçelerden biri. 6 Şubat 2023 depremlerinde ağır hasar gördü; kalıcı konut yapımı sürüyor (K).",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Nurdağı Devlet Hastanesi (Y)"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "Sınırlı; Gaziantep ~45–60 dk.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor; konut stoku yenileniyor.",
+   "mahalle": "Yeni yapılan konut alanları veya Gaziantep (Y).",
+   "ulasim": "Gaziantep–Nurdağı minibüsü; otoyol bağlantısı.",
+   "kis": "Gaziantep'e göre biraz daha serin ve yağışlı (Y); yaz sıcak.",
+   "okul": "4 kadro: 2'si 3/5, 2'si 3/6 (köy).",
+   "kadin": "Gaziantep'te oturup gitmek daha kolay olabilir (Y).",
+   "cevap": "Gaziantep'in batı mahallelerinde ev tutup minibüsle git ya da ilçedeki yeni konutlardan sor. İlan bulunamadı; okuldan bilgi al.",
+   "senaryo": [
+    "Gaziantep'ten minibüsle gidiyorum.",
+    "Okul köyde, servis var mı soruyorum.",
+    "Akşam Gaziantep'te.",
+    "Zorluk: deprem sonrası yapılaşma."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Veri yok"
+    ],
+    [
+     2,
+     "İlan yok"
+    ],
+    [
+     2,
+     "Gaziantep yakın"
+    ],
+    [
+     3,
+     "Otoyol"
+    ],
+    [
+     3,
+     "Ilıman"
+    ],
+    [
+     3,
+     "Y"
+    ],
+    [
+     2,
+     "Köy"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "İSLAHİYE",
+   "ad": "İslahiye",
+   "lat": 37.0,
+   "lon": 36.72,
+   "km": "~90",
+   "nufus": "veri yok",
+   "puanim": "3/5",
+   "yapi": "Amanos eteklerinde ova ilçesi. 6 Şubat 2023 depremlerinde ağır hasar gördü; kalıcı konut yapımı sürüyor (K).",
+   "imkanlar": [
+    [
+     "Hastane",
+     "İslahiye Devlet Hastanesi (Y)"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "birkaç"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "Küçük ilçe imkânları.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Orta (Y).",
+   "mahalle": "İlçe merkezi.",
+   "ulasim": "Gaziantep'e otobüs/minibüs ~1,5 sa.",
+   "kis": "Ilıman; yaz sıcak.",
+   "okul": "3 kadro: 1'i 3/5, 2'si 3/4.",
+   "kadin": "İlçe merkezinde mümkün görünüyor (Y).",
+   "cevap": "İlçe merkezinde ev ara; köy okuluna servis/minibüs sor. Güncel kira ilanı bulunamadı.",
+   "senaryo": [
+    "İlçe merkezinde oturuyorum.",
+    "Okula minibüs.",
+    "Hafta sonu Gaziantep.",
+    "Zorluk: uzaklık."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Veri yok"
+    ],
+    [
+     2,
+     "İlan yok"
+    ],
+    [
+     3,
+     "İlçe merkezi"
+    ],
+    [
+     3,
+     "Otobüs"
+    ],
+    [
+     4,
+     "Ilıman"
+    ],
+    [
+     3,
+     "Y"
+    ],
+    [
+     3,
+     "3/4 ağırlık"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "KARKAMIŞ",
+   "ad": "Karkamış",
+   "lat": 36.85,
+   "lon": 37.91,
+   "km": "~65",
+   "nufus": "veri yok",
+   "puanim": "2,5/5",
+   "yapi": "Suriye sınırında küçük ilçe; Fırat kıyısı.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Küçük ilçe hastanesi (Y)"
+    ],
+    [
+     "Eczane/market",
+     "az"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "yok (Y)"
+    ]
+   ],
+   "sosyal": "Çok sınırlı; Nizip/Gaziantep.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor.",
+   "mahalle": "Nizip veya Gaziantep (Y).",
+   "ulasim": "Gaziantep/Nizip minibüsü.",
+   "kis": "Yaz çok sıcak.",
+   "okul": "3 kadro: 1'i 1/6, 2'si 1/5 (1. hizmet bölgesi).",
+   "kadin": "Küçük sınır ilçesi; Nizip'te oturmak daha kolay olabilir (Y).",
+   "cevap": "Nizip'te ev tutup minibüsle gitmeyi düşün. Kira ilanı bulunamadı.",
+   "senaryo": [
+    "Nizip'ten gidip geliyorum.",
+    "Yaz sıcağı.",
+    "Akşam Nizip/Gaziantep.",
+    "Zorluk: sınırlı imkân."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Veri yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     1,
+     "Sınırlı"
+    ],
+    [
+     2,
+     "Minibüs"
+    ],
+    [
+     2,
+     "Yaz sıcak"
+    ],
+    [
+     2,
+     "Y"
+    ],
+    [
+     null,
+     "1/x puanı bilinmiyor"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "ARABAN",
+   "ad": "Araban",
+   "lat": 37.43,
+   "lon": 37.76,
+   "km": "~65",
+   "nufus": "veri yok",
+   "puanim": "2,5/5",
+   "yapi": "Kuzeydoğuda tarım ilçesi (fıstık).",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Araban Devlet Hastanesi (Y)"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "Sınırlı.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor (Y).",
+   "mahalle": "İlçe merkezi.",
+   "ulasim": "Gaziantep minibüsü ~1 sa.",
+   "kis": "Yaz sıcak, kış ılıman.",
+   "okul": "2 kadro: 1'i 1/4, 1'i 1/6.",
+   "kadin": "Küçük ilçe (Y).",
+   "cevap": "İlçe merkezinde ev ara veya Gaziantep'ten git (~1 sa). Kira ilanı bulunamadı.",
+   "senaryo": [
+    "Gaziantep veya ilçede oturuyorum.",
+    "Okula minibüs.",
+    "Hafta sonu Gaziantep.",
+    "Zorluk: sınırlı sosyal hayat."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Veri yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     2,
+     "Sınırlı"
+    ],
+    [
+     3,
+     "Minibüs"
+    ],
+    [
+     3,
+     "Ilıman"
+    ],
+    [
+     2,
+     "Y"
+    ],
+    [
+     null,
+     "1/x puanı bilinmiyor"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  }
+ ],
+ "kaynaklar": [
+  {
+   "metin": "Emlakjet Şahinbey kiralık (Kas 2026)",
+   "url": "https://www.emlakjet.com/kiralik-daire/gaziantep-sahinbey"
+  },
+  {
+   "metin": "Emlakjet Şehitkamil Gaziler (Tem 2026)",
+   "url": "https://www.emlakjet.com/kiralik-daire/gaziantep-sehitkamil-gaziler-mahallesi"
+  },
+  {
+   "metin": "MGM Gaziantep istatistikleri",
+   "url": "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=GAZIANTEP"
+  },
+  {
+   "metin": "BirGün: ilk kez bir ilçe 1 milyonu geçti (2025 nüfus)",
+   "url": "https://www.birgun.net/haber/turkiye-de-ilk-kez-bir-ilcenin-nufusu-1-milyonu-gecti-691691"
+  },
+  {
+   "metin": "Emlakjet Gaziantep demografi",
+   "url": "https://www.emlakjet.com/emlak-piyasasi/demografi/gaziantep"
+  },
+  {
+   "metin": "Enuygun Gaziantep–Van (Ağu 2026)",
+   "url": "https://www.enuygun.com/otobus-bileti/gaziantep-van/"
+  },
+  {
+   "metin": "Obilet Gaziantep–Sivas",
+   "url": "https://www.obilet.com/otobus-bileti/gaziantep-sivas"
+  },
+  {
+   "metin": "Paratic: Nurdağı/İslahiye deprem konutları",
+   "url": "https://paratic.com/erdogan-200-bin-konut-icin-ilk-sozlesmeleri-imzaladik/"
+  },
+  {
+   "metin": "BirGün: depremzede öğretmenlere konteyner talimatı",
+   "url": "https://www.birgun.net/haber/depremzede-ogretmenlere-konteynerleri-bosaltin-talimati-537590"
+  }
+ ]
+}
