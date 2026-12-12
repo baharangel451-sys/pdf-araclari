@@ -1,0 +1,55 @@
+{
+ "tarih": "Aralık 2026",
+ "olcut_aciklama": [
+  "Kira, ısınma, market ve ulaşım giderlerinin net öğretmen maaşına oranı",
+  "Kiralık ilan sayısı, 1+1 / 2+1 bulunabilirliği, evin tanıdıkla mı ilanla mı bulunduğu",
+  "Kafe, restoran, AVM, sinema, spor salonu, park, kurs; akşam dışarıda vakit geçirme imkânı",
+  "İl merkezine ve diğer ilçelere düzenli araç, son sefer saati, havalimanı/otogar, okula servis",
+  "Yaz sıcağı ve kış soğuğu, kar ve yol kapanması, hava kirliliği; günlük hayata ve yola etkisi",
+  "Kadınların tek yaşama alışkınlığı, akşam ulaşımı ve aydınlatma, sosyal ortamlar, kamuya yansımış olaylar",
+  "Okulların merkez/köy dağılımı, servis ve lojman, öğretmen sayısı ve dayanışma, okula ulaşım zorluğu"
+ ],
+ "kodlar": [
+  ["3/4", "3. hizmet bölgesi · 4. hizmet alanı → genelde il veya ilçe merkezi", "≈ 26,7"],
+  ["3/5", "3. bölge · 5. alan → merkeze daha uzak, çoğu köy veya kırsal mahalle", "≈ 31,4"],
+  ["3/6", "3. bölge · 6. alan → en zor koşullar: uzak köy, mezra", "≈ 36,1"],
+  ["2/4 · 2/5 · 2/6", "2. hizmet bölgesi (Şanlıurfa, Erzincan)", "≈ 21,9 · 24,1 · 26,7"],
+  ["1/4 · 1/5 · 1/6", "1. hizmet bölgesi (Gaziantep'te Karkamış ve Araban)", "veri yok"]
+ ],
+ "kod_notu": "Hizmet puanları paketteki önceki çalışmadan aktarılmıştır (9 Ocak 2026 yönetmeliği: puan günlük işliyor; 3. bölgedeki okullar zorunlu çalışma kapsamında). 1. bölge puanları için güvenilir kaynak bulunamadı; tercihten önce MEB Atama Yönetmeliği'nden kontrol edin.",
+ "para": [
+  ["Net maaş", "Yeni atanan (9/1) kadrolu öğretmen, Temmuz–Aralık 2026: yaklaşık 64–73 bin TL; birçok hesapta ~72 bin TL. Ek ders ve aile yardımı hariç, vergi dilimiyle yıl içinde düşer.", "ayboga.av.tr, kadimhukuk.com.tr, harbiyehukuk.com (2026)"],
+  ["Emlakçı komisyonu", "Kiralamada en fazla 1 aylık kira + %20 KDV, bir kez ödenir. Yönetmeliğe göre kiracı ve ev sahibi yarı yarıya öder; uygulamada çoğunlukla kiracı ödüyor.", "harbiyehukuk.com, kazimceylan.av.tr"],
+  ["Depozito", "Konut kiralarında güvence en fazla 3 aylık kira olabilir (Türk Borçlar Kanunu); bölgede genelde 1–2 kira isteniyor (Tahmin).", "emlakkulisi.com (Ağu 2026)"],
+  ["Başlangıç masrafı", "Örnek: 15 bin TL kira → 1 kira peşin + 1–2 kira depozito + 18 bin TL komisyon ≈ 48–63 bin TL. Eşyasız evde beyaz eşya ve mobilya ayrıca. (Tahmin, hesap)", "hesap"],
+  ["Doğalgaz", "4 Nisan 2026'dan beri kademeli tarife: her il ve ay için tüketim limiti var; limitin üstü (Kademe-2) çok daha pahalı (toptan 10,63 → 18 TL/m³). Soğuk illerde yalıtımsız ev kışın faturayı katlar.", "milliyet.com.tr, bloomberght.com (2026)"],
+  ["Kira artışı", "Konutta yıllık kira artışı 12 aylık TÜFE ortalamasıyla sınırlı. Sözleşmeyi yazılı yapın, ödemeyi bankadan gönderin.", "genel mevzuat"]
+ ],
+ "ev_kontrol": [
+  "Binanın yapım yılına bak: 2000 sonrası (tercihen 2018 Deprem Yönetmeliği sonrası) bina. Bölgedeki illerin çoğu deprem riskli.",
+  "Isınma: doğalgaz-kombi mi, kalorifer mi, soba mı? Soba ve kömür, tek yaşayan biri için hem pahalı hem zahmetli.",
+  "Ara kat ve güneş alan cephe; zemin ve en üst katta ısınma gideri artar. Yazın sıcak illerde klima ve kuzey cephe önemli.",
+  "Kapı: çelik kapı, apartman kapısı kilitli mi, merdiven aydınlatması çalışıyor mu?",
+  "Akşam okul/servis durağından eve yürüyeceğin yol aydınlık ve işlek mi? Evi bir de akşam saatinde gör.",
+  "Öğretmenlerin, memurların oturduğu site veya binaları sor; yalnız yaşayan kadın için en pratik çözüm genelde bu.",
+  "Eşyalı ev bölgede az ve pahalı; eşyasızsa 2. el beyaz eşya için öğretmen gruplarına sor (devreden öğretmenler satıyor).",
+  "Sözleşmeyi yazılı yap, kira ve depozitoyu bankadan öde, evin fotoğraflarını teslim günü çek.",
+  "Kış öncesi: su donma riski (dış duvardaki borular), çatı ve pencere yalıtımı, yedek ısıtıcı.",
+  "Market, eczane ve hastaneye yürüme mesafesi; ilçe merkezinde oturmak çoğu zaman köyde oturmaktan güvenli ve pratiktir."
+ ],
+ "sorular": [
+  "Okul ilçe merkezine kaç km? Taşımalı servis öğretmeni de alıyor mu, sabah kaçta kalkıyor?",
+  "Lojman var mı, kimde, boş mu, ısınması nasıl? İlçede öğretmenevi veya misafirhane var mı?",
+  "Okulda kaç öğretmen var, kaçı kadın, kaçı kadrolu? Başka İngilizce öğretmeni var mı?",
+  "Kışın kaç gün yol kapanıyor / kar tatili oluyor?",
+  "İl merkezine son dolmuş/otobüs kaçta? Hafta sonu sefer var mı?",
+  "Yeni gelen öğretmenler genelde nerede ev tutuyor? Ev bulmada yardım eden bir öğretmen grubu var mı?",
+  "Bu okulda çalışmış bir öğretmenle konuşabilir miyim?"
+ ],
+ "kaynaklar": [
+  "Maaş: ayboga.av.tr/egitim-alaninda-memur-maaslari · kadimhukuk.com.tr · harbiyehukuk.com/ogretmen-maaslari (Temmuz–Aralık 2026)",
+  "Komisyon ve depozito: harbiyehukuk.com/ev-kiralarken-emlakci-ne-kadar-komisyon-alir-yasal-tavan · emlakkulisi.com (Ağu 2026)",
+  "Doğalgaz kademeli tarife: milliyet.com.tr · bloomberght.com · cumhuriyet.com.tr (2026)",
+  "İl ve ilçe sınırları (haritalar): geoBoundaries, CC BY 4.0 · Kadro verisi: kullanıcının Excel atama listesi"
+ ]
+}

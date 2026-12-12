@@ -13,7 +13,7 @@ for f in ("DejaVuSans.ttf", "DejaVuSans-Bold.ttf"):
 plt.rcParams.update({"font.family": "DejaVu Sans", "axes.spines.top": False, "axes.spines.right": False})
 INK = "#1f2a37"; MUT = "#6b7280"
 ALAN_RENK = {"4": "#16a34a", "5": "#f59e0b", "6": "#dc2626", "1": "#93c5fd", "2": "#60a5fa", "3": "#3b82f6"}
-PUAN = {"3/4": "≈26,7", "3/5": "≈31,4", "3/6": "≈36,1", "2/4": "≈21,9", "2/5": "≈24,1", "2/6": "≈26,7"}
+PUAN = {"3/4": "≈26,7", "3/5": "≈31,4", "3/6": "≈36,1", "2/4": "≈21,9", "2/5": "≈24,1", "2/6": "≈26,7"}  # 1/x: kaynak bulunamadı
 AYLAR = ["Oca", "Şub", "Mar", "Nis", "May", "Haz", "Tem", "Ağu", "Eyl", "Eki", "Kas", "Ara"]
 
 
@@ -94,23 +94,26 @@ def kadro_grafik(il, kadro, slug):
 
 
 def karne(il, slug):
-    cats = ["Ulaşım", "Sağlık", "Sosyal hayat", "Ev bulma", "Kış/İklim", "Hizmet puanı"]
-    M = np.array([x["karne"] for x in il["ilceler"]])
+    cats = ["Yaşam\nmaliyeti", "Ev\nbulma", "Sosyal\nyaşam", "Ulaşım", "İklim", "Kadın\ntek yaşam", "Öğretmenlik\npratiği"]
+    M = np.array([[np.nan if d[0] is None else d[0] for d in x["degerlendirme"]] for x in il["ilceler"]], dtype=float)
     cm = LinearSegmentedColormap.from_list("x", ["#ef4444", "#f59e0b", "#facc15", "#84cc16", "#16a34a"])
-    hgt = max(2.0, 0.36 * len(M) + 0.9)
+    cm.set_bad("#d1d5db")
+    hgt = max(2.2, 0.36 * len(M) + 1.1)
     fig, ax = plt.subplots(figsize=(7.4, hgt), dpi=220)
-    ax.imshow(M, cmap=cm, vmin=1, vmax=5, aspect="auto")
+    ax.imshow(np.ma.masked_invalid(M), cmap=cm, vmin=1, vmax=5, aspect="auto")
     for i in range(M.shape[0]):
         for j in range(M.shape[1]):
-            ax.text(j, i, M[i, j], ha="center", va="center", fontsize=10, weight="bold", color="white")
-    ax.set_xticks(range(6)); ax.set_xticklabels(cats, fontsize=8.5); ax.xaxis.tick_top()
+            v = M[i, j]
+            t = "?" if np.isnan(v) else (f"{v:g}".replace(".", ","))
+            ax.text(j, i, t, ha="center", va="center", fontsize=9.5, weight="bold", color="white")
+    ax.set_xticks(range(len(cats))); ax.set_xticklabels(cats, fontsize=7.6); ax.xaxis.tick_top()
     ax.set_yticks(range(len(M))); ax.set_yticklabels([x["ad"] for x in il["ilceler"]], fontsize=8.5)
     for s in ax.spines.values():
         s.set_visible(False)
-    ax.set_xticks(np.arange(-.5, 6), minor=True); ax.set_yticks(np.arange(-.5, len(M)), minor=True)
+    ax.set_xticks(np.arange(-.5, len(cats)), minor=True); ax.set_yticks(np.arange(-.5, len(M)), minor=True)
     ax.grid(which="minor", color="white", lw=2); ax.tick_params(which="both", length=0)
-    fig.text(.02, .01, "1 = zayıf · 5 = güçlü. Değerlendirmedir; kaynaklara dayanır ama özneldir. "
-             "“Hizmet puanı” = kadroların ortalama hizmet alanı.", fontsize=6.5, color=MUT)
+    fig.text(.02, .01, "1 = zayıf · 5 = güçlü · ? = veri yetersiz (puan verilmedi). Puanlar kaynaklara dayanan "
+             "değerlendirmelerdir; gerekçeleri ilçe kartlarında.", fontsize=6.3, color=MUT)
     plt.tight_layout(rect=(0, .05, 1, 1)); out = GRAFIK / f"{slug}_karne.png"; plt.savefig(out, facecolor="white"); plt.close()
     return out, hgt / 7.4
 
@@ -134,7 +137,7 @@ def kira_grafik(il, slug):
             ax.text(r["max"] + (hi - lo + 1) * .03 + 300, i, f"{tr(r['min'])} – {tr(r['max'])} TL", va="center", fontsize=8, weight="bold", color=c)
     ax.set_yticks(range(len(rows))); ax.set_yticklabels([r["ad"] for r in rows[::-1]], fontsize=8)
     ax.set_xlim(lo * 0.8, hi * 1.35); ax.set_ylim(-.6, len(rows) - .4); ax.tick_params(axis="x", labelsize=7)
-    ax.set_title("Aylık kira (1+1 / 2+1 ilanları — yön gösterir)", fontsize=10, loc="left", color=INK, weight="bold")
+    ax.set_title("Aylık kira (ilan verileri, tarihli — yön gösterir)", fontsize=10, loc="left", color=INK, weight="bold")
     plt.tight_layout(); out = GRAFIK / f"{slug}_kira.png"; plt.savefig(out, facecolor="white"); plt.close()
     return out, hgt / 7.4
 

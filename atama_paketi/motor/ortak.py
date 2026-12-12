@@ -95,7 +95,7 @@ def footer_fn(etiket):
     def footer(c, d):
         c.saveState(); c.setFillColor(TEAL); c.rect(0, 0, A4[0], 4 * mm, stroke=0, fill=1)
         c.setFont("DV", 7.5); c.setFillColor(MUT)
-        c.drawString(18 * mm, 8 * mm, f"İngilizce Atama 2025 · İlçe Araştırma Raporu · {etiket}")
+        c.drawString(18 * mm, 8 * mm, f"İngilizce Öğretmeni Atama Tercih Rehberi · {etiket}")
         c.restoreState()
     return footer
 
