@@ -1,0 +1,829 @@
+{
+ "excel_il": "BİNGÖL",
+ "baslik": "Bingöl",
+ "renk": "#15803d",
+ "alt_baslik": "tamamı 3. hizmet bölgesi (3/4–3/6)",
+ "van_km": 329,
+ "sivas_km": 480,
+ "il_merkezi": {
+  "ad": "Bingöl merkez",
+  "lat": 38.885,
+  "lon": 40.498,
+  "etiket": [
+   8,
+   4
+  ]
+ },
+ "havalimani": {
+  "ad": "Bingöl Havalimanı",
+  "lat": 38.86,
+  "lon": 40.59,
+  "etiket_gercek": [
+   6,
+   -12
+  ]
+ },
+ "harita_noktalari": [
+  {
+   "ad": "Elazığ ~140 km ✈",
+   "lat": 38.67,
+   "lon": 39.22
+  },
+  {
+   "ad": "Muş ~110 km",
+   "lat": 38.74,
+   "lon": 41.5,
+   "etiket": [
+    -80,
+    6
+   ]
+  },
+  {
+   "ad": "Erzurum",
+   "lat": 39.9,
+   "lon": 41.27
+  }
+ ],
+ "kisaca": "Küçük, yeşil ve dağlık bir il; merkez kira ortalaması ~15,5 bin TL. Kadroların çoğu Genç (7) ve Karlıova'da (6); ikisinde de okulların çoğu ilçe merkezinde (3/4). Genç ve Solhan'a Bingöl'den gidip gelinebilir; Karlıova çok soğuk. Van'a ~5,5 sa, Sivas'a ~7 sa (T).",
+ "kunye": [
+  [
+   "Şehir tipi",
+   "Büyükşehir değil · 8 ilçe"
+  ],
+  [
+   "Nüfus",
+   "285.655 (2023) · 2025'te azaldı"
+  ],
+  [
+   "Havalimanı",
+   "Bingöl Havalimanı (Y)"
+  ],
+  [
+   "Tren",
+   "Genç istasyonu Van Gölü Ekspresi hattında (Y)"
+  ],
+  [
+   "Van / Sivas",
+   "~329 km, 5–5,5 sa · ~480 km (T)"
+  ]
+ ],
+ "demografi": [
+  [
+   "Nüfus",
+   "285.655 (2023, ADNKS); 2025'te nüfusu azalan iller arasında",
+   "K"
+  ],
+  [
+   "Yapı",
+   "En büyük ilçe merkez, en küçük Kiğı; Yayladere 1.889 kişiyle Türkiye'nin en küçük ilçelerinden (2025)",
+   "K"
+  ],
+  [
+   "Dil",
+   "Zazaca ve Kürtçe konuşan haneler (Y)",
+   "Y"
+  ],
+  [
+   "Şehir tipi",
+   "Küçük il; kırsal",
+   "K"
+  ]
+ ],
+ "ekonomi": [
+  [
+   "Geçim",
+   "Hayvancılık, arıcılık (Bingöl balı), kamu",
+   "Y"
+  ],
+  [
+   "Kira (merkez)",
+   "Ortalama ~15,5 bin TL, 226 TL/m² (Tem 2026)",
+   "K"
+  ],
+  [
+   "Kira (mahalle)",
+   "R.T. Erdoğan Mah. ort. ~14,9 bin TL; 3+1 ilanları 25–30 bin TL",
+   "K"
+  ],
+  [
+   "İlçeler",
+   "İlan bulunamadı",
+   "K"
+  ]
+ ],
+ "kira": [
+  {
+   "ad": "Bingöl merkez ort. (Tem 2026)",
+   "min": 15522,
+   "max": 15522
+  },
+  {
+   "ad": "R.T. Erdoğan Mah. ort.",
+   "min": 14942,
+   "max": 14942
+  },
+  {
+   "ad": "Merkez 3+1 ilanları",
+   "min": 25000,
+   "max": 30000
+  }
+ ],
+ "butce": [
+  [
+   "Kira (1+1)",
+   "~13–16 bin TL",
+   "Bingöl merkez (Tahmin)"
+  ],
+  [
+   "Doğalgaz (kış)",
+   "~3–6 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "Elektrik + su",
+   "~1–1,5 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "İnternet + telefon",
+   "~1–1,5 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "Market",
+   "~10–12 bin TL",
+   "(Tahmin)"
+  ]
+ ],
+ "butce_notu": "<b>Tek başına yaşam gerçekçi mi?</b> Evet; kira maaşın ~%20'si. Kış ısınması ve uzak ilçelere ulaşım ek gider.",
+ "iklim": {
+  "istasyon": "Bingöl merkez (MGM 1961–2025; uç aylar MGM, ara aylar ~)",
+  "yuksek": [
+   1.6,
+   3.0,
+   9.0,
+   16.5,
+   22.5,
+   29.0,
+   34.6,
+   34.8,
+   29.5,
+   21.0,
+   11.5,
+   4.3
+  ],
+  "dusuk": [
+   -5.7,
+   -4.8,
+   -0.3,
+   5.2,
+   9.6,
+   14.4,
+   18.7,
+   18.4,
+   13.5,
+   8.2,
+   2.5,
+   -2.4
+  ],
+  "rekor": "rekor: 42,0 °C / −25,1 °C"
+ },
+ "iklim_notlari": [
+  [
+   "Kış",
+   "Soğuk ve karlı; Ocak ort. −2,1 °C, ort. en düşük −5,7 °C, rekor −25,1 °C. Karlıova çok daha soğuk (Y)",
+   "K"
+  ],
+  [
+   "Yaz",
+   "Sıcak; Temmuz ort. 26,7 °C, ort. en yüksek ~34,6 °C",
+   "K"
+  ],
+  [
+   "Etkisi",
+   "Dağ yollarında kışın aksama (Y)",
+   "Y"
+  ]
+ ],
+ "ulasim": [
+  [
+   "Şehir içi",
+   "Dolmuş/otobüs",
+   "Y"
+  ],
+  [
+   "Havalimanı",
+   "Bingöl Havalimanı (Y); Elazığ ~2 sa",
+   "Y"
+  ],
+  [
+   "Tren",
+   "Genç istasyonu (Van Gölü Ekspresi hattı) (Y)",
+   "Y"
+  ],
+  [
+   "İlçeler",
+   "Minibüs; tarife yok",
+   "K"
+  ]
+ ],
+ "memleket": [
+  [
+   "Van (Suden)",
+   "~329 km",
+   "~4,5 sa",
+   "5–5,5 sa · 700–1.000 TL (Eyl 2026)",
+   "Tren: Genç'ten Tatvan'a, oradan otobüs (Y)"
+  ],
+  [
+   "Sivas (sen)",
+   "~480 km (Tahmin)",
+   "~6,5 sa (Tahmin)",
+   "Doğrulanmış süre bulunamadı",
+   "Tren: Genç'ten Van Gölü Ekspresi ile Sivas (Y)"
+  ]
+ ],
+ "sosyal": [
+  [
+   "Şehir",
+   "Küçük; merkezde kafeler, parklar (Y)",
+   "Y"
+  ],
+  [
+   "AVM ve sinema",
+   "Doğrulanmış güncel bilgi bulunamadı",
+   "K"
+  ],
+  [
+   "Doğa",
+   "Yüzen adalar (Solhan), yaylalar, Murat nehri",
+   "Y"
+  ]
+ ],
+ "kultur": [
+  [
+   "Yemekler",
+   "Bingöl balı, ayran aşı, gaxirt, keşkek"
+  ],
+  [
+   "Toplum",
+   "Geleneksel, muhafazakâr"
+  ],
+  [
+   "Dil",
+   "Zazaca, Kürtçe, Türkçe"
+  ]
+ ],
+ "kadin": [
+  [
+   "Tek yaşayan kadın",
+   "Bingöl merkezde memur kadınlar var; ilçelerde nadir (Y)",
+   "Y"
+  ],
+  [
+   "Akşam",
+   "Şehir küçük; akşam sokak erken boşalıyor (Y)",
+   "Y"
+  ]
+ ],
+ "olaylar": [],
+ "suc_verisi": "Aramalarda kadın öğretmenlere yönelik kamuoyuna yansımış güncel bir olay bulunamadı. İlçe bazlı resmî suç istatistiği yayımlanmıyor.",
+ "riskler": [
+  [
+   "Kış",
+   "Karlıova, Yedisu, Kiğı, Adaklı",
+   "Kar ve tipide yol kapanabilir"
+  ],
+  [
+   "Ev bulma",
+   "İlçeler",
+   "İlan yok; okul aracılığıyla ara"
+  ]
+ ],
+ "ogretmenlik": [
+  [
+   "Kontenjanlar",
+   "19 kadronun 11'i 3/4 (ilçe merkezi: Genç 5, Karlıova 4, Solhan 2); 8'i köy",
+   "K"
+  ],
+  [
+   "Lojman/öğretmenevi",
+   "Güncel doğrulanabilir veri bulunamadı",
+   "K"
+  ],
+  [
+   "Dil",
+   "Zazaca/Kürtçe konuşan öğrenciler",
+   "Y"
+  ]
+ ],
+ "ozet": [
+  [
+   "1",
+   "Genç (7) · Solhan (2)",
+   "Bingöl'den gidilebilir, çoğu merkez okulu"
+  ],
+  [
+   "2",
+   "Karlıova (6)",
+   "Merkez okulları ama çok soğuk"
+  ],
+  [
+   "3",
+   "Adaklı (2) · Kiğı (1) · Yedisu (1)",
+   "Uzak, köy okulları"
+  ]
+ ],
+ "ilceler": [
+  {
+   "excel": "GENÇ",
+   "ad": "Genç",
+   "lat": 38.75,
+   "lon": 40.56,
+   "km": "~30",
+   "nufus": "veri yok",
+   "puanim": "3/5",
+   "yapi": "Murat vadisinde, Diyarbakır yoluna yakın ilçe; tren istasyonu var (Y).",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Genç Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "İlçede sınırlı; kafe ve AVM için Bingöl merkez.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Bingöl'de orta.",
+   "mahalle": "Bingöl merkez (Y).",
+   "ulasim": "Bingöl'e minibüs ~30–40 dk (T); Van Gölü Ekspresi hattında (Y).",
+   "kis": "Soğuk ve karlı (Y).",
+   "okul": "7 kadro: 5'i 3/4 (ilçe merkezi), 1'i 3/5, 1'i 3/6.",
+   "kadin": "Bingöl merkezde oturup gitmek mümkün (Y).",
+   "cevap": "Bingöl merkezde 1+1 için ~13–16 bin TL ayır (Bingöl merkez ortalaması ~15,5 bin TL (Tem 2026, emlakjet)). Genç'e ~30 km minibüsle git; köy okuluysa servis sor.",
+   "senaryo": [
+    "Bingöl'de oturuyorum, minibüsle gidiyorum.",
+    "Akşam merkezde kafe.",
+    "Kışın yol buzlu.",
+    "Zorluk: kış."
+   ],
+   "degerlendirme": [
+    [
+     3,
+     "Bingöl kirası"
+    ],
+    [
+     3,
+     "Merkezde var"
+    ],
+    [
+     3,
+     "Bingöl yakın"
+    ],
+    [
+     3,
+     "Minibüs"
+    ],
+    [
+     2,
+     "Soğuk kış"
+    ],
+    [
+     3,
+     "Merkezde yaşam (Y)"
+    ],
+    [
+     3,
+     "Okul koduna bak"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "KARLIOVA",
+   "ad": "Karlıova",
+   "lat": 39.29,
+   "lon": 41.01,
+   "km": "~75",
+   "nufus": "veri yok",
+   "puanim": "2,5/5",
+   "yapi": "Yüksek ovada, Erzurum–Muş yollarının kavşağında ilçe; Türkiye'nin en soğuk yerlerinden.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Karlıova Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "İlçede sınırlı; kafe ve AVM için Bingöl merkez.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor; ilan yok.",
+   "mahalle": "İlçe merkezi (Y).",
+   "ulasim": "Bingöl'e ~1–1,5 sa (T); Erzurum ve Muş yönüne de yol var.",
+   "kis": "Soğuk ve karlı (Y).",
+   "okul": "6 kadro: 4'ü 3/4, 2'si 3/5.",
+   "kadin": "Küçük ilçe; tek yaşamak zor (Y).",
+   "cevap": "İlçe merkezinde okul aracılığıyla ev ara; ilan bulunamadı. Bingöl'den her gün gitmek kışın zor. Köy okuluysa servis ve lojman sor.",
+   "senaryo": [
+    "İlçe merkezinde küçük bir ev.",
+    "Kışın kar, yol zor.",
+    "Ayda birkaç kez Bingöl/Muş.",
+    "Zorluk: izolasyon."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Veri yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     1,
+     "Çok sınırlı"
+    ],
+    [
+     2,
+     "Minibüs, dağ yolu"
+    ],
+    [
+     1,
+     "Sert kış"
+    ],
+    [
+     2,
+     "Y"
+    ],
+    [
+     3,
+     "Okul koduna bak"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "ADAKLI",
+   "ad": "Adaklı",
+   "lat": 39.23,
+   "lon": 40.48,
+   "km": "~60",
+   "nufus": "veri yok",
+   "puanim": "2,5/5",
+   "yapi": "Küçük yayla ilçesi.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Adaklı Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "İlçede sınırlı; kafe ve AVM için Bingöl merkez.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor; ilan yok.",
+   "mahalle": "İlçe merkezi (Y).",
+   "ulasim": "Bingöl'e minibüs; tarife yok.",
+   "kis": "Soğuk ve karlı (Y).",
+   "okul": "2 kadro, ikisi de 3/5.",
+   "kadin": "Küçük ilçe; tek yaşamak zor (Y).",
+   "cevap": "İlçe merkezinde okul aracılığıyla ev ara; ilan bulunamadı. Bingöl'den her gün gitmek kışın zor. Köy okuluysa servis ve lojman sor.",
+   "senaryo": [
+    "İlçe merkezinde küçük bir ev.",
+    "Kışın kar, yol zor.",
+    "Ayda birkaç kez Bingöl/Muş.",
+    "Zorluk: izolasyon."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Veri yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     1,
+     "Çok sınırlı"
+    ],
+    [
+     2,
+     "Minibüs, dağ yolu"
+    ],
+    [
+     1,
+     "Sert kış"
+    ],
+    [
+     2,
+     "Y"
+    ],
+    [
+     2,
+     "Okul koduna bak"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "SOLHAN",
+   "ad": "Solhan",
+   "lat": 38.97,
+   "lon": 41.06,
+   "km": "~55",
+   "nufus": "veri yok",
+   "puanim": "3/5",
+   "yapi": "Bingöl–Muş yolu üstünde ilçe.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Solhan Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "İlçede sınırlı; kafe ve AVM için Bingöl merkez.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Bingöl'de orta.",
+   "mahalle": "Bingöl merkez (Y).",
+   "ulasim": "Bingöl–Muş yolu; minibüs.",
+   "kis": "Soğuk ve karlı (Y).",
+   "okul": "2 kadro, ikisi de 3/4 (ilçe merkezi).",
+   "kadin": "Bingöl merkezde oturup gitmek mümkün (Y).",
+   "cevap": "Bingöl merkezde 1+1 için ~13–16 bin TL ayır (Bingöl merkez ortalaması ~15,5 bin TL (Tem 2026, emlakjet)). Solhan'e ~55 km minibüsle git; köy okuluysa servis sor.",
+   "senaryo": [
+    "Bingöl'de oturuyorum, minibüsle gidiyorum.",
+    "Akşam merkezde kafe.",
+    "Kışın yol buzlu.",
+    "Zorluk: kış."
+   ],
+   "degerlendirme": [
+    [
+     3,
+     "Bingöl kirası"
+    ],
+    [
+     3,
+     "Merkezde var"
+    ],
+    [
+     3,
+     "Bingöl yakın"
+    ],
+    [
+     3,
+     "Minibüs"
+    ],
+    [
+     2,
+     "Soğuk kış"
+    ],
+    [
+     3,
+     "Merkezde yaşam (Y)"
+    ],
+    [
+     3,
+     "Okul koduna bak"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "YEDİSU",
+   "ad": "Yedisu",
+   "lat": 39.43,
+   "lon": 40.54,
+   "km": "~100",
+   "nufus": "veri yok",
+   "puanim": "2,5/5",
+   "yapi": "Çok küçük, uzak dağ ilçesi.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Sağlık merkezi düzeyi (Y)"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "İlçede sınırlı; kafe ve AVM için Bingöl merkez.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor; ilan yok.",
+   "mahalle": "İlçe merkezi (Y).",
+   "ulasim": "Bingöl'e dağ yolu; kışın zor (Y).",
+   "kis": "Soğuk ve karlı (Y).",
+   "okul": "1 kadro, 3/6.",
+   "kadin": "Küçük ilçe; tek yaşamak zor (Y).",
+   "cevap": "İlçe merkezinde okul aracılığıyla ev ara; ilan bulunamadı. Bingöl'den her gün gitmek kışın zor. Köy okuluysa servis ve lojman sor.",
+   "senaryo": [
+    "İlçe merkezinde küçük bir ev.",
+    "Kışın kar, yol zor.",
+    "Ayda birkaç kez Bingöl/Muş.",
+    "Zorluk: izolasyon."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Veri yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     1,
+     "Çok sınırlı"
+    ],
+    [
+     2,
+     "Minibüs, dağ yolu"
+    ],
+    [
+     1,
+     "Sert kış"
+    ],
+    [
+     2,
+     "Y"
+    ],
+    [
+     1,
+     "Okul koduna bak"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "KİĞI",
+   "ad": "Kiğı",
+   "lat": 39.31,
+   "lon": 40.35,
+   "km": "~80",
+   "nufus": "veri yok",
+   "puanim": "2,5/5",
+   "yapi": "İlin en az nüfuslu ilçelerinden; Keban baraj gölüne yakın.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Sağlık merkezi düzeyi (Y)"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "İlçede sınırlı; kafe ve AVM için Bingöl merkez.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor; ilan yok.",
+   "mahalle": "İlçe merkezi (Y).",
+   "ulasim": "Bingöl'e dağ yolu; minibüs.",
+   "kis": "Soğuk ve karlı (Y).",
+   "okul": "1 kadro, 3/5.",
+   "kadin": "Küçük ilçe; tek yaşamak zor (Y).",
+   "cevap": "İlçe merkezinde okul aracılığıyla ev ara; ilan bulunamadı. Bingöl'den her gün gitmek kışın zor. Köy okuluysa servis ve lojman sor.",
+   "senaryo": [
+    "İlçe merkezinde küçük bir ev.",
+    "Kışın kar, yol zor.",
+    "Ayda birkaç kez Bingöl/Muş.",
+    "Zorluk: izolasyon."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Veri yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     1,
+     "Çok sınırlı"
+    ],
+    [
+     2,
+     "Minibüs, dağ yolu"
+    ],
+    [
+     1,
+     "Sert kış"
+    ],
+    [
+     2,
+     "Y"
+    ],
+    [
+     2,
+     "Okul koduna bak"
+    ]
+   ],
+   "etiket_gercek": [
+    -10,
+    -9
+   ]
+  }
+ ],
+ "kaynaklar": [
+  {
+   "metin": "Nüfus 2023 (dergipark)",
+   "url": "https://dergipark.org.tr/en/download/article-file/2346969"
+  },
+  {
+   "metin": "Nüfusu azalan iller 2025 (Yeni Birlik)",
+   "url": "https://www.gazetebirlik.com/gundem/rakamlar-aciklandi-turkiyede-33-ilin-nufusu-azaldi/934568"
+  },
+  {
+   "metin": "MGM Bingöl istatistikleri (1961–2025)",
+   "url": "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=BINGOL"
+  },
+  {
+   "metin": "Kira: emlakjet Bingöl merkez (Tem 2026)",
+   "url": "https://www.emlakjet.com/emlak-piyasasi/kiralik-daire/bingol-merkez"
+  },
+  {
+   "metin": "Bingöl–Van otobüs (enuygun, Eyl 2026)",
+   "url": "https://www.enuygun.com/otobus-bileti/bingol-van/"
+  }
+ ]
+}

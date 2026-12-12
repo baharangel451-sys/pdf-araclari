@@ -1,0 +1,577 @@
+{
+ "excel_il": "IĞDIR",
+ "baslik": "Iğdır",
+ "renk": "#be123c",
+ "alt_baslik": "tamamı 3. hizmet bölgesi",
+ "van_km": 222,
+ "sivas_km": 760,
+ "il_merkezi": {
+  "ad": "Iğdır merkez",
+  "lat": 39.92,
+  "lon": 44.04,
+  "etiket": [
+   -40,
+   10
+  ]
+ },
+ "havalimani": {
+  "ad": "Iğdır Şehit Bülent Aydın Havalimanı",
+  "lat": 39.98,
+  "lon": 43.88,
+  "etiket_gercek": [
+   -80,
+   10
+  ]
+ },
+ "harita_noktalari": [
+  {
+   "ad": "Doğubayazıt (Ağrı)",
+   "lat": 39.55,
+   "lon": 44.08
+  },
+  {
+   "ad": "Kars ~150 km",
+   "lat": 40.6,
+   "lon": 43.1
+  },
+  {
+   "ad": "Dilucu kapısı",
+   "lat": 39.68,
+   "lon": 44.8,
+   "etiket": [
+    -95,
+    10
+   ]
+  }
+ ],
+ "ulke_etiketleri": [
+  {
+   "ad": "ERMENİSTAN",
+   "lat": 40.2,
+   "lon": 44.2
+  },
+  {
+   "ad": "NAHÇIVAN",
+   "lat": 39.55,
+   "lon": 44.68
+  },
+  {
+   "ad": "İRAN",
+   "lat": 39.4,
+   "lon": 44.6
+  }
+ ],
+ "kisaca": "Küçük ama ovada kurulu, Doğu'nun en ılıman kışlarından birine sahip il. 12 kadronun 7'si Aralık'ta (köy okulları), 4'ü Iğdır'a 15 dk Karakoyunlu'da. Iğdır merkezde oturup gidip gelmek mümkün. Van'a ~3 sa; Sivas'a ~10–11 sa (T). Kira verisi bulunamadı.",
+ "kunye": [
+  [
+   "Şehir tipi",
+   "Büyükşehir değil · 4 ilçe"
+  ],
+  [
+   "Nüfus",
+   "Güncel resmî değer bulunamadı (kaynaklar çelişkili)"
+  ],
+  [
+   "Havalimanı",
+   "Iğdır Havalimanı, merkeze ~15 km (T)"
+  ],
+  [
+   "Tren",
+   "Yok"
+  ],
+  [
+   "Van / Sivas",
+   "~222 km, ~3 sa · ~760 km (T)"
+  ]
+ ],
+ "demografi": [
+  [
+   "Nüfus",
+   "Güncel TÜİK değeri bulunamadı; bir kaynak 192.056 (yıl belirsiz)",
+   "K"
+  ],
+  [
+   "Yapı",
+   "Azerbaycan Türkçesi konuşan ve Kürtçe konuşan topluluklar birlikte (Y)",
+   "Y"
+  ],
+  [
+   "Şehir tipi",
+   "Küçük il; ova tarımı",
+   "K"
+  ]
+ ],
+ "ekonomi": [
+  [
+   "Geçim",
+   "Tarım (kayısı, pamuk), sınır ticareti (Dilucu), hayvancılık",
+   "Y"
+  ],
+  [
+   "Kira",
+   "Güncel ortalama bulunamadı",
+   "K"
+  ]
+ ],
+ "kira": [],
+ "butce": [
+  [
+   "Kira (1+1)",
+   "veri yok",
+   "İlan verisi bulunamadı"
+  ],
+  [
+   "Doğalgaz (kış)",
+   "~2–4 bin TL",
+   "Ilıman kış (Tahmin)"
+  ],
+  [
+   "Elektrik + su",
+   "~1–2 bin TL",
+   "Yazın klima (Tahmin)"
+  ],
+  [
+   "İnternet + telefon",
+   "~1–1,5 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "Market",
+   "~10–12 bin TL",
+   "(Tahmin)"
+  ]
+ ],
+ "butce_notu": "<b>Tek başına yaşam gerçekçi mi?</b> Muhtemelen evet (komşu Ağrı ve Kars'ta kira 10–20 bin TL aralığında), ama Iğdır'a özgü kira verisi bulunamadı; atanırsan ilk iş ilanları ve öğretmen gruplarını kontrol et.",
+ "iklim": {
+  "istasyon": "Iğdır (MGM 1940–2025; Oca/Tem/Ağu/Ara MGM, ara aylar ~)",
+  "yuksek": [
+   2.0,
+   5.0,
+   12.0,
+   19.0,
+   24.0,
+   29.5,
+   33.4,
+   33.3,
+   28.5,
+   20.5,
+   11.0,
+   4.0
+  ],
+  "dusuk": [
+   -7.8,
+   -6.0,
+   0.0,
+   6.0,
+   10.5,
+   14.5,
+   18.0,
+   17.5,
+   12.0,
+   6.0,
+   0.0,
+   -4.3
+  ],
+  "rekor": "rekor: 42,0 °C / −30,3 °C"
+ },
+ "iklim_notlari": [
+  [
+   "Kış",
+   "Doğu Anadolu'ya göre ılıman; Ocak ort. −3,2 °C, ort. en düşük −7,8 °C",
+   "K"
+  ],
+  [
+   "Yaz",
+   "Sıcak; Temmuz ort. en yüksek 33,4 °C, rekor 42 °C",
+   "K"
+  ],
+  [
+   "Etkisi",
+   "Ova kesiminde kış ulaşımı görece kolay (Y)",
+   "Y"
+  ]
+ ],
+ "ulasim": [
+  [
+   "Şehir içi",
+   "Dolmuş",
+   "Y"
+  ],
+  [
+   "Havalimanı",
+   "Iğdır Havalimanı; İstanbul/Ankara uçuşları (Y)",
+   "Y"
+  ],
+  [
+   "Tren",
+   "Yok; en yakın Kars",
+   "K"
+  ],
+  [
+   "İlçeler",
+   "Minibüs",
+   "Y"
+  ]
+ ],
+ "memleket": [
+  [
+   "Van (Suden)",
+   "~222 km",
+   "~3 sa",
+   "3–3,75 sa · 1.000–1.130 TL (Eyl 2026)",
+   "Uçuş yok"
+  ],
+  [
+   "Sivas (sen)",
+   "~760 km (Tahmin)",
+   "~10 sa (Tahmin)",
+   "Doğrulanmış süre bulunamadı",
+   "Tren: Kars'tan Doğu Ekspresi Sivas'tan geçer"
+  ]
+ ],
+ "sosyal": [
+  [
+   "Şehir",
+   "Küçük; merkezde kafeler ve çarşı (Y)",
+   "Y"
+  ],
+  [
+   "AVM ve sinema",
+   "Doğrulanmış güncel bilgi bulunamadı",
+   "K"
+  ],
+  [
+   "Gezilecek",
+   "Ağrı Dağı manzarası, Tuzluca tuz mağarası, Doğubayazıt, Kars",
+   "Y"
+  ]
+ ],
+ "kultur": [
+  [
+   "Yemekler",
+   "Bozbaş, tava ekmeği, Iğdır kayısısı, piti"
+  ],
+  [
+   "Toplum",
+   "Azerbaycan ve Kürt kültürleri birlikte"
+  ],
+  [
+   "Dil",
+   "Türkçe (Azeri ağzı), Kürtçe"
+  ]
+ ],
+ "kadin": [
+  [
+   "Tek yaşayan kadın",
+   "Iğdır merkezde memur kadınlar var (Y)",
+   "Y"
+  ],
+  [
+   "Akşam",
+   "Şehir küçük; akşam erken sakinleşiyor (Y)",
+   "Y"
+  ]
+ ],
+ "olaylar": [],
+ "suc_verisi": "Aramalarda kadın öğretmenlere yönelik kamuoyuna yansımış güncel bir olay bulunamadı. İlçe bazlı resmî suç istatistiği yayımlanmıyor.",
+ "riskler": [
+  [
+   "Ev bulma",
+   "Tüm il",
+   "Kira verisi yok; erken ara"
+  ],
+  [
+   "Köy okulu",
+   "Aralık",
+   "Servis sor"
+  ]
+ ],
+ "ogretmenlik": [
+  [
+   "Kontenjanlar",
+   "12 kadronun 11'i 3/5–3/6 (köy); 1'i 3/4",
+   "K"
+  ],
+  [
+   "Ulaşım",
+   "Ova ilçeleri; Iğdır'dan gidip gelme mümkün",
+   "Y"
+  ],
+  [
+   "Lojman/öğretmenevi",
+   "Güncel doğrulanabilir veri bulunamadı",
+   "K"
+  ]
+ ],
+ "ozet": [
+  [
+   "1",
+   "Karakoyunlu (4)",
+   "Iğdır'a 15 dk"
+  ],
+  [
+   "2",
+   "Aralık (7)",
+   "Iğdır'dan gidilebilir köy okulları"
+  ],
+  [
+   "3",
+   "Tuzluca (1)",
+   "Uzak, 3/6"
+  ]
+ ],
+ "ilceler": [
+  {
+   "excel": "ARALIK",
+   "ad": "Aralık",
+   "lat": 39.87,
+   "lon": 44.52,
+   "km": "~45",
+   "nufus": "veri yok",
+   "puanim": "3/5",
+   "yapi": "Ermenistan ve Nahçıvan sınırına yakın tarım ilçesi; Dilucu sınır kapısı yakınında.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Aralık Devlet Hastanesi (küçük) (Y)"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "Sınırlı; Iğdır merkez ~40–45 dk.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor; Iğdır'da daha kolay (Y).",
+   "mahalle": "Iğdır merkez veya ilçe merkezi (Y).",
+   "ulasim": "Iğdır–Aralık minibüsü; tarife yok.",
+   "kis": "Ova ilçesi; kış soğuk ama Doğu'ya göre ılıman, yaz sıcak.",
+   "okul": "7 kadro, hepsi 3/5 → köy ve ilçe kırsalı okulları.",
+   "kadin": "Iğdır merkezde oturup gidip gelmek mümkün (Y).",
+   "cevap": "Iğdır merkezde ev tutup minibüsle git (~45 dk); kira verisi bulunamadı, okul ve öğretmenlerden sor. Köy okuluysa servis olup olmadığını öğren.",
+   "senaryo": [
+    "Iğdır'da oturuyorum, minibüsle Aralık'a.",
+    "Kış Doğu'ya göre yumuşak.",
+    "Akşam Iğdır'da kafe.",
+    "Zorluk: yol, ev bulmak."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Veri yok"
+    ],
+    [
+     2,
+     "Belirsiz"
+    ],
+    [
+     2,
+     "Iğdır yakın"
+    ],
+    [
+     3,
+     "Minibüs"
+    ],
+    [
+     3,
+     "Ilıman ova"
+    ],
+    [
+     3,
+     "Iğdır'da yaşam (Y)"
+    ],
+    [
+     2,
+     "Köy okulları"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "KARAKOYUNLU",
+   "ad": "Karakoyunlu",
+   "lat": 39.92,
+   "lon": 44.23,
+   "km": "~15",
+   "nufus": "veri yok",
+   "puanim": "3,5/5",
+   "yapi": "Iğdır'a çok yakın küçük ova ilçesi.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Iğdır'da"
+    ],
+    [
+     "Eczane/market",
+     "az"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "Iğdır'da"
+    ]
+   ],
+   "sosyal": "Iğdır merkezin imkânları ~15–20 dk.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Iğdır'da (Y).",
+   "mahalle": "Iğdır merkez.",
+   "ulasim": "Iğdır–Karakoyunlu minibüsü (Y).",
+   "kis": "Ova; ılıman kış, sıcak yaz.",
+   "okul": "4 kadro: 2'si 3/6, 1'i 3/5, 1'i 3/4.",
+   "kadin": "Iğdır'da oturarak tek yaşam mümkün (Y).",
+   "cevap": "Iğdır merkezde ev tut; minibüsle ~15–20 dk. Kira için güncel veri bulunamadı.",
+   "senaryo": [
+    "Iğdır'da oturuyorum, okula 20 dk.",
+    "Akşam Iğdır.",
+    "Hafta sonu Doğubayazıt veya Kars.",
+    "Zorluk: az."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Veri yok"
+    ],
+    [
+     2,
+     "Belirsiz"
+    ],
+    [
+     3,
+     "Iğdır yakın"
+    ],
+    [
+     4,
+     "Çok yakın"
+    ],
+    [
+     3,
+     "Ilıman ova"
+    ],
+    [
+     3,
+     "Iğdır'da yaşam"
+    ],
+    [
+     2,
+     "Köy ağırlıklı"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "TUZLUCA",
+   "ad": "Tuzluca",
+   "lat": 39.96,
+   "lon": 43.59,
+   "km": "~55",
+   "nufus": "veri yok",
+   "puanim": "2,5/5",
+   "yapi": "Kars yolu üstünde ilçe; tuz mağarası.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Tuzluca Devlet Hastanesi (Y)"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "Sınırlı.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor.",
+   "mahalle": "İlçe merkezi veya Iğdır (Y).",
+   "ulasim": "Iğdır–Kars yolu; minibüs.",
+   "kis": "Iğdır'dan daha soğuk (Y).",
+   "okul": "1 kadro, 3/6.",
+   "kadin": "Küçük ilçe (Y).",
+   "cevap": "İlçede okul aracılığıyla ev ara ya da Iğdır'dan git (~1 sa).",
+   "senaryo": [
+    "Iğdır'dan gidip geliyorum.",
+    "Kışın yol.",
+    "Akşam Iğdır.",
+    "Zorluk: uzak okul."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Veri yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     1,
+     "Sınırlı"
+    ],
+    [
+     2,
+     "Ana yol"
+    ],
+    [
+     2,
+     "Soğuk"
+    ],
+    [
+     2,
+     "Y"
+    ],
+    [
+     1,
+     "3/6"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  }
+ ],
+ "kaynaklar": [
+  {
+   "metin": "MGM Iğdır istatistikleri (1940–2025)",
+   "url": "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=IGDIR"
+  },
+  {
+   "metin": "Iğdır, Ağrı ve Kars iklim analizi (MGM)",
+   "url": "https://igdir.mgm.gov.tr/files/bolgeiklim.pdf"
+  },
+  {
+   "metin": "Van–Iğdır otobüs (enuygun, Eyl 2026)",
+   "url": "https://www.enuygun.com/otobus-bileti/van-igdir/"
+  },
+  {
+   "metin": "citypopulation Iğdır",
+   "url": "https://www.citypopulation.de/en/turkey/igdir"
+  }
+ ]
+}
