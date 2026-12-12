@@ -1,0 +1,972 @@
+{
+ "excel_il": "DİYARBAKIR",
+ "baslik": "Diyarbakır",
+ "renk": "#334155",
+ "alt_baslik": "tamamı 3. hizmet bölgesi (3/5–3/6)",
+ "van_km": 410,
+ "sivas_km": 490,
+ "il_merkezi": {
+  "ad": "Diyarbakır merkez",
+  "lat": 37.91,
+  "lon": 40.22,
+  "etiket": [
+   8,
+   4
+  ]
+ },
+ "havalimani": {
+  "ad": "Diyarbakır Havalimanı",
+  "lat": 37.89,
+  "lon": 40.2,
+  "etiket_gercek": [
+   -30,
+   -14
+  ]
+ },
+ "harita_noktalari": [
+  {
+   "ad": "Batman ~100 km ✈",
+   "lat": 37.88,
+   "lon": 41.13
+  },
+  {
+   "ad": "Elazığ ~150 km",
+   "lat": 38.67,
+   "lon": 39.22
+  },
+  {
+   "ad": "Mardin ~95 km",
+   "lat": 37.31,
+   "lon": 40.73
+  }
+ ],
+ "kisaca": "Bölgenin en büyük şehri (1,85 milyon). Merkezde AVM, kafe, hastane, havalimanı, tren var; ama kira yüksek (Kayapınar ort. ~29,6 bin TL). 32 kadronun hepsi köy okulu (3/5–3/6). Bismil ve Çınar'da şehirde oturup gidip gelmek mümkün; Hani, Lice, Kulp, Kocaköy, Çüngüş dağlık ve uzak. Sivas'a ~8 sa otobüs veya tren; Van'a ~7,5 sa.",
+ "kunye": [
+  [
+   "Şehir tipi",
+   "Büyükşehir (17 ilçe) · merkez: Bağlar, Kayapınar, Yenişehir, Sur"
+  ],
+  [
+   "Nüfus",
+   "1.852.356 (2025)"
+  ],
+  [
+   "Havalimanı",
+   "Diyarbakır Havalimanı, şehir içinde"
+  ],
+  [
+   "Tren",
+   "Güney Kurtalan Ekspresi (Sivas'tan geçer)"
+  ],
+  [
+   "Van / Sivas",
+   "~410 km (T), ~7,5 sa · ~490 km (T), ~8 sa"
+  ]
+ ],
+ "demografi": [
+  [
+   "Nüfus",
+   "1.852.356 (2025, TÜİK Diyarbakır BM)",
+   "K"
+  ],
+  [
+   "Yapı",
+   "Bağlar ilin en kalabalık ilçesi; Bağcılar Türkiye'nin en kalabalık mahallesi",
+   "K"
+  ],
+  [
+   "Yaş",
+   "Genç nüfus (Y)",
+   "Y"
+  ],
+  [
+   "Dil",
+   "Kürtçe (Kurmancî ve Zazaca) ve Türkçe",
+   "Y"
+  ],
+  [
+   "Şehir tipi",
+   "Büyükşehir; kadro olan ilçeler kırsal",
+   "K"
+  ]
+ ],
+ "ekonomi": [
+  [
+   "Geçim",
+   "Ticaret, kamu, tarım, sanayi",
+   "K"
+  ],
+  [
+   "Kira (Kayapınar)",
+   "Ortalama ~29,6 bin TL; ilanlar 13–65 bin TL (2 Ağu 2026)",
+   "K"
+  ],
+  [
+   "Kira (Sur)",
+   "Ortalama ~21,6 bin TL (8 ilan, Tem–Ağu 2026)",
+   "K"
+  ],
+  [
+   "Kira (Yenişehir)",
+   "3+1 ilanları 18–24 bin TL (2026, tek ilanlar)",
+   "K"
+  ],
+  [
+   "İlçeler",
+   "Kadro olan ilçelerde ilan bulunamadı",
+   "K"
+  ]
+ ],
+ "kira": [
+  {
+   "ad": "Kayapınar ort. (Ağu 2026)",
+   "min": 29632,
+   "max": 29632
+  },
+  {
+   "ad": "Kayapınar ilan aralığı",
+   "min": 13000,
+   "max": 65000
+  },
+  {
+   "ad": "Sur ort. (2026, 8 ilan)",
+   "min": 21611,
+   "max": 21611
+  },
+  {
+   "ad": "Yenişehir 3+1 (tek ilanlar)",
+   "min": 18000,
+   "max": 24000
+  }
+ ],
+ "butce": [
+  [
+   "Kira (1+1, merkez)",
+   "~15–22 bin TL",
+   "Kayapınar'da daha yüksek (Tahmin)"
+  ],
+  [
+   "Elektrik (yaz)",
+   "~2–4 bin TL",
+   "Klima (Tahmin)"
+  ],
+  [
+   "Doğalgaz (kış)",
+   "~2–3,5 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "İnternet + telefon",
+   "~1–1,5 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "Market",
+   "~10–13 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "Ulaşım",
+   "~2–4 bin TL",
+   "İlçeye gidiş (Tahmin)"
+  ]
+ ],
+ "butce_notu": "<b>Tek başına yaşam gerçekçi mi?</b> Merkezde evet ama Kayapınar pahalı; Bağlar/Yenişehir'de daha uygun daire aranabilir. İlçe okuluna günlük gidiş ek masraf.",
+ "iklim": {
+  "istasyon": "Diyarbakır merkez (MGM)",
+  "yuksek": [
+   6.8,
+   9.3,
+   14.5,
+   20.5,
+   26.7,
+   33.7,
+   38.5,
+   38.3,
+   33.4,
+   25.4,
+   16.4,
+   9.2
+  ],
+  "dusuk": [
+   -2.2,
+   -1.0,
+   2.5,
+   7.0,
+   11.3,
+   16.7,
+   21.7,
+   21.1,
+   16.1,
+   10.1,
+   4.2,
+   -0.1
+  ],
+  "rekor": "rekor: 46,2 °C / −24,2 °C"
+ },
+ "iklim_notlari": [
+  [
+   "Yaz",
+   "Çok sıcak; Temmuz ort. en yüksek 38,5 °C, rekor 46,2 °C",
+   "K"
+  ],
+  [
+   "Kış",
+   "Serin; Ocak ort. en düşük −2,2 °C. Hani, Lice, Kulp, Çüngüş dağlık: kar (Y)",
+   "K"
+  ],
+  [
+   "Etkisi",
+   "Klima şart; dağ ilçelerinde kışın yol aksaması (Y)",
+   "Y"
+  ]
+ ],
+ "ulasim": [
+  [
+   "Şehir içi",
+   "Belediye otobüsü, dolmuş",
+   "K"
+  ],
+  [
+   "Havalimanı",
+   "Şehir içinde; İstanbul, Ankara, İzmir direkt",
+   "Y"
+  ],
+  [
+   "Tren",
+   "Güney Kurtalan Ekspresi: Diyarbakır ve Bismil'de durur, Sivas'tan geçer",
+   "K"
+  ],
+  [
+   "İlçeler",
+   "Minibüs; tarife yok",
+   "K"
+  ]
+ ],
+ "memleket": [
+  [
+   "Van (Suden)",
+   "~410 km (Tahmin)",
+   "~5,5 sa (Tahmin)",
+   "~7,5 sa · 840–1.000 TL (2026)",
+   "Uçuş aktarmalı (obilet listeliyor)"
+  ],
+  [
+   "Sivas (sen)",
+   "~490 km (Tahmin)",
+   "~6,5 sa (Tahmin)",
+   "~8 sa · 1.200 TL'den · günde ~12 sefer",
+   "Tren: Güney Kurtalan Ekspresi (Diyarbakır/Bismil → Sivas)"
+  ]
+ ],
+ "sosyal": [
+  [
+   "AVM ve sinema",
+   "Birden çok büyük AVM ve sinema (ör. Forum Diyarbakır, Ceylan Karavil Park) (Y)",
+   "Y"
+  ],
+  [
+   "Kafe",
+   "Ofis semti ve Kayapınar'da yoğun kafe ve restoran (Y)",
+   "Y"
+  ],
+  [
+   "Kültür",
+   "Sur içi, Hevsel Bahçeleri, Dicle köprüsü; konser ve tiyatro",
+   "Y"
+  ]
+ ],
+ "kultur": [
+  [
+   "Yemekler",
+   "Ciğer kebabı, meftune, kaburga dolması, içli köfte, Diyarbakır karpuzu"
+  ],
+  [
+   "Kahvaltı",
+   "Sur içinde kahvaltı ve ciğer kültürü"
+  ],
+  [
+   "Toplum",
+   "Büyük şehir; merkez görece modern, ilçeler geleneksel"
+  ]
+ ],
+ "kadin": [
+  [
+   "Tek yaşayan kadın",
+   "Merkezde (Kayapınar, Ofis) çalışan ve tek yaşayan kadınlar var (Y)",
+   "Y"
+  ],
+  [
+   "Okul olayları",
+   "Eylül 2025: Bağlar'da kadın öğretmen veliler tarafından darp edildi (haber); Mayıs 2026: Yenişehir İlçe MEM'de taciz iddiası (Eğitim Sen)",
+   "K"
+  ],
+  [
+   "Akşam",
+   "Merkezde akşam hayatı var; ilçelerde sokak erken boşalıyor (Y)",
+   "Y"
+  ]
+ ],
+ "olaylar": [
+  {
+   "tarih": "17 Eyl 2025",
+   "yer": "Bağlar (merkez)",
+   "ozet": "Öğrencileri ayıran kadın öğretmen ertesi gün iki veli tarafından darp edildi; şüpheli gözaltına alındı.",
+   "kaynak": "tgrthaber.com"
+  },
+  {
+   "tarih": "14 May 2026",
+   "yer": "Yenişehir İlçe MEM",
+   "ozet": "Bir yöneticinin kadın çalışana yönelik taciz iddiası; Eğitim Sen hızlı soruşturma istedi.",
+   "kaynak": "evrensel.net"
+  }
+ ],
+ "suc_verisi": "Olaylar merkez ilçelerde; kadro olan kırsal ilçelerde (Bismil, Lice, Kulp vb.) güncel olay bulunamadı. Tekil olaylar ilçe veya halk hakkında genelleme değildir; ilçe bazlı resmî suç verisi yok.",
+ "riskler": [
+  [
+   "Uzak köy okulu",
+   "Hani, Lice, Kulp, Kocaköy, Çüngüş",
+   "Servis ve konaklama koşullarını önceden sor"
+  ],
+  [
+   "Kira",
+   "Diyarbakır merkez",
+   "Kayapınar pahalı; Yenişehir/Bağlar'a da bak"
+  ],
+  [
+   "Sıcak",
+   "Tüm il · Haz–Eyl",
+   "Klimalı ev"
+  ]
+ ],
+ "ogretmenlik": [
+  [
+   "Kontenjanlar",
+   "32 kadronun hepsi 3/5–3/6 → köy okulu; merkez okulu yok",
+   "K"
+  ],
+  [
+   "Ulaşım",
+   "Bismil ve Çınar şehirden gidilebilir; dağ ilçelerinde ilçede yaşamak gerekir",
+   "Y"
+  ],
+  [
+   "Lojman/öğretmenevi",
+   "Merkezde öğretmenevi var (Y); köy lojmanları için güncel veri yok",
+   "Y"
+  ],
+  [
+   "Dil",
+   "Kürtçe/Zazaca konuşan öğrenciler; İngilizce 3. dil",
+   "Y"
+  ]
+ ],
+ "ozet": [
+  [
+   "1",
+   "Bismil (8) · Çınar (1)",
+   "Diyarbakır'dan gidip gelinebilir; Bismil'de tren"
+  ],
+  [
+   "2",
+   "Kocaköy (5)",
+   "Merkeze ~1 sa"
+  ],
+  [
+   "3",
+   "Hani (6) · Lice (6)",
+   "Dağlık, ilçede yaşamak gerekir"
+  ],
+  [
+   "4",
+   "Kulp (5) · Çüngüş (1)",
+   "Çok uzak"
+  ]
+ ],
+ "ilceler": [
+  {
+   "excel": "BİSMİL",
+   "ad": "Bismil",
+   "lat": 37.85,
+   "lon": 40.66,
+   "km": "~50",
+   "nufus": "veri yok (ilçe 2025 verisi bulunamadı)",
+   "puanim": "3/5",
+   "yapi": "Dicle ovasında büyük tarım ilçesi; Batman yolu üstünde.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Bismil Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "İlçede sınırlı; AVM, sinema, kafe için Diyarbakır.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor; ilan yok.",
+   "mahalle": "Diyarbakır merkez (Kayapınar/Yenişehir) ya da ilçe merkezi (Y).",
+   "ulasim": "Diyarbakır'a minibüs sık (Y); Güney Kurtalan Ekspresi Bismil'de duruyor (Sivas'tan geçer).",
+   "kis": "Yaz çok sıcak, kış ılık.",
+   "okul": "8 kadro, hepsi 3/5 → köy okulları.",
+   "kadin": "Diyarbakır merkezde oturarak tek yaşam mümkün; ilçede zor (Y).",
+   "cevap": "Diyarbakır merkezde ev tutup ~50 km minibüs/trenle gitmek mümkün (Kayapınar ort. ~29,6 bin TL, Sur ~21,6 bin; Ağu 2026). Daha ucuz seçenek ilçe merkezinde ev aramak; ilan verisi yok. Köy okuluysa servis sor.",
+   "senaryo": [
+    "Diyarbakır'da oturuyorum, sabah minibüsle ilçeye.",
+    "Akşam Ofis'te kafe, AVM.",
+    "Yazın çok sıcak.",
+    "Zorluk: yol ve kira."
+   ],
+   "degerlendirme": [
+    [
+     2,
+     "Merkez kirası yüksek"
+    ],
+    [
+     4,
+     "Merkezde ilan çok"
+    ],
+    [
+     4,
+     "Büyükşehir yakın"
+    ],
+    [
+     4,
+     "Ulaşım"
+    ],
+    [
+     2,
+     "Çok sıcak yaz"
+    ],
+    [
+     3,
+     "Merkezde yaşam (Y)"
+    ],
+    [
+     2,
+     "Köy okulları"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "HANİ",
+   "ad": "Hani",
+   "lat": 38.4,
+   "lon": 40.4,
+   "km": "~75",
+   "nufus": "veri yok (ilçe 2025 verisi bulunamadı)",
+   "puanim": "2/5",
+   "yapi": "Dağ eteğinde küçük ilçe.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Hani Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "İlçede sınırlı; AVM, sinema, kafe için Diyarbakır.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor; ilan yok.",
+   "mahalle": "İlçe merkezi; ev okul ve öğretmenler aracılığıyla (Y).",
+   "ulasim": "Diyarbakır'a minibüs; tarife yok.",
+   "kis": "Kışın kar (Y).",
+   "okul": "6 kadro, hepsi 3/6 → uzak köy okulları.",
+   "kadin": "Küçük, kapalı ilçe; tek yaşayan genç kadın az (Y).",
+   "cevap": "İlçe merkezinde okul aracılığıyla ev ara; ilan bulunamadı. Diyarbakır'dan her gün gitmek (~75 km, dağ yolu) yorucu. Köy okuluna servis olup olmadığını sor.",
+   "senaryo": [
+    "İlçe merkezinde küçük bir ev.",
+    "Köy okuluna servisle.",
+    "Ayda birkaç kez Diyarbakır.",
+    "Zorluk: izolasyon, kış yolu."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Kira verisi yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     1,
+     "Çok sınırlı"
+    ],
+    [
+     2,
+     "Ulaşım"
+    ],
+    [
+     2,
+     "Dağlık: kışın kar"
+    ],
+    [
+     2,
+     "Y"
+    ],
+    [
+     1,
+     "Uzak köy okulları"
+    ]
+   ],
+   "etiket_gercek": [
+    -24,
+    -9
+   ]
+  },
+  {
+   "excel": "LİCE",
+   "ad": "Lice",
+   "lat": 38.46,
+   "lon": 40.65,
+   "km": "~90",
+   "nufus": "veri yok (ilçe 2025 verisi bulunamadı)",
+   "puanim": "2/5",
+   "yapi": "Dağlık küçük ilçe.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Lice Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "İlçede sınırlı; AVM, sinema, kafe için Diyarbakır.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor; ilan yok.",
+   "mahalle": "İlçe merkezi; ev okul ve öğretmenler aracılığıyla (Y).",
+   "ulasim": "Diyarbakır'a minibüs; tarife yok.",
+   "kis": "Kışın kar (Y).",
+   "okul": "6 kadro: 4'ü 3/5, 2'si 3/6.",
+   "kadin": "Küçük, kapalı ilçe; tek yaşayan genç kadın az (Y).",
+   "cevap": "İlçe merkezinde okul aracılığıyla ev ara; ilan bulunamadı. Diyarbakır'dan her gün gitmek (~90 km, dağ yolu) yorucu. Köy okuluna servis olup olmadığını sor.",
+   "senaryo": [
+    "İlçe merkezinde küçük bir ev.",
+    "Köy okuluna servisle.",
+    "Ayda birkaç kez Diyarbakır.",
+    "Zorluk: izolasyon, kış yolu."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Kira verisi yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     1,
+     "Çok sınırlı"
+    ],
+    [
+     2,
+     "Ulaşım"
+    ],
+    [
+     2,
+     "Dağlık: kışın kar"
+    ],
+    [
+     2,
+     "Y"
+    ],
+    [
+     1,
+     "Uzak köy okulları"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "KOCAKÖY",
+   "ad": "Kocaköy",
+   "lat": 38.29,
+   "lon": 40.5,
+   "km": "~60",
+   "nufus": "veri yok (ilçe 2025 verisi bulunamadı)",
+   "puanim": "2/5",
+   "yapi": "Küçük kırsal ilçe.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Kocaköy Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "İlçede sınırlı; AVM, sinema, kafe için Diyarbakır.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor; ilan yok.",
+   "mahalle": "İlçe merkezi; ev okul ve öğretmenler aracılığıyla (Y).",
+   "ulasim": "Diyarbakır'a minibüs; tarife yok.",
+   "kis": "Kışın soğuk (Y).",
+   "okul": "5 kadro: 3'ü 3/5, 2'si 3/6.",
+   "kadin": "Küçük, kapalı ilçe; tek yaşayan genç kadın az (Y).",
+   "cevap": "İlçe merkezinde okul aracılığıyla ev ara; ilan bulunamadı. Diyarbakır'dan her gün gitmek (~60 km, dağ yolu) yorucu. Köy okuluna servis olup olmadığını sor.",
+   "senaryo": [
+    "İlçe merkezinde küçük bir ev.",
+    "Köy okuluna servisle.",
+    "Ayda birkaç kez Diyarbakır.",
+    "Zorluk: izolasyon, kış yolu."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Kira verisi yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     1,
+     "Çok sınırlı"
+    ],
+    [
+     2,
+     "Ulaşım"
+    ],
+    [
+     2,
+     "Dağlık: kışın kar"
+    ],
+    [
+     2,
+     "Y"
+    ],
+    [
+     1,
+     "Uzak köy okulları"
+    ]
+   ],
+   "etiket_gercek": [
+    16,
+    -9
+   ]
+  },
+  {
+   "excel": "KULP",
+   "ad": "Kulp",
+   "lat": 38.5,
+   "lon": 41.01,
+   "km": "~135",
+   "nufus": "veri yok (ilçe 2025 verisi bulunamadı)",
+   "puanim": "2/5",
+   "yapi": "Muş sınırında dağlık ilçe.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Kulp Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "İlçede sınırlı; AVM, sinema, kafe için Diyarbakır.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor; ilan yok.",
+   "mahalle": "İlçe merkezi; ev okul ve öğretmenler aracılığıyla (Y).",
+   "ulasim": "Diyarbakır'a ~2 sa (T); tarife yok.",
+   "kis": "Kar ve dağ yolu (Y).",
+   "okul": "5 kadro: 3'ü 3/5, 2'si 3/6.",
+   "kadin": "Küçük, kapalı ilçe; tek yaşayan genç kadın az (Y).",
+   "cevap": "İlçe merkezinde okul aracılığıyla ev ara; ilan bulunamadı. Diyarbakır'dan her gün gitmek (~135 km, dağ yolu) yorucu. Köy okuluna servis olup olmadığını sor.",
+   "senaryo": [
+    "İlçe merkezinde küçük bir ev.",
+    "Köy okuluna servisle.",
+    "Ayda birkaç kez Diyarbakır.",
+    "Zorluk: izolasyon, kış yolu."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Kira verisi yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     1,
+     "Çok sınırlı"
+    ],
+    [
+     1,
+     "Ulaşım"
+    ],
+    [
+     2,
+     "Dağlık: kışın kar"
+    ],
+    [
+     2,
+     "Y"
+    ],
+    [
+     1,
+     "Uzak köy okulları"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "ÇINAR",
+   "ad": "Çınar",
+   "lat": 37.72,
+   "lon": 40.41,
+   "km": "~35",
+   "nufus": "veri yok (ilçe 2025 verisi bulunamadı)",
+   "puanim": "3/5",
+   "yapi": "Mardin yolu üstünde ilçe.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Çınar Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "İlçede sınırlı; AVM, sinema, kafe için Diyarbakır.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor; ilan yok.",
+   "mahalle": "Diyarbakır merkez (Kayapınar/Yenişehir) ya da ilçe merkezi (Y).",
+   "ulasim": "Diyarbakır'a minibüs sık (Y).",
+   "kis": "Yaz çok sıcak.",
+   "okul": "1 kadro, 3/6.",
+   "kadin": "Diyarbakır merkezde oturarak tek yaşam mümkün; ilçede zor (Y).",
+   "cevap": "Diyarbakır merkezde ev tutup ~35 km minibüs/trenle gitmek mümkün (Kayapınar ort. ~29,6 bin TL, Sur ~21,6 bin; Ağu 2026). Daha ucuz seçenek ilçe merkezinde ev aramak; ilan verisi yok. Köy okuluysa servis sor.",
+   "senaryo": [
+    "Diyarbakır'da oturuyorum, sabah minibüsle ilçeye.",
+    "Akşam Ofis'te kafe, AVM.",
+    "Yazın çok sıcak.",
+    "Zorluk: yol ve kira."
+   ],
+   "degerlendirme": [
+    [
+     2,
+     "Merkez kirası yüksek"
+    ],
+    [
+     4,
+     "Merkezde ilan çok"
+    ],
+    [
+     4,
+     "Büyükşehir yakın"
+    ],
+    [
+     4,
+     "Ulaşım"
+    ],
+    [
+     2,
+     "Çok sıcak yaz"
+    ],
+    [
+     3,
+     "Merkezde yaşam (Y)"
+    ],
+    [
+     2,
+     "Köy okulları"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "ÇÜNGÜŞ",
+   "ad": "Çüngüş",
+   "lat": 38.21,
+   "lon": 39.29,
+   "km": "~140",
+   "nufus": "veri yok (ilçe 2025 verisi bulunamadı)",
+   "puanim": "2/5",
+   "yapi": "Elazığ/Malatya sınırına yakın, uzak dağ ilçesi.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Sağlık merkezi düzeyi (Y)"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "İlçede sınırlı; AVM, sinema, kafe için Diyarbakır.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor; ilan yok.",
+   "mahalle": "İlçe merkezi; ev okul ve öğretmenler aracılığıyla (Y).",
+   "ulasim": "Diyarbakır'a ~2,5 sa (T); Çermik üzerinden.",
+   "kis": "Kışın kar (Y).",
+   "okul": "1 kadro, 3/6.",
+   "kadin": "Küçük, kapalı ilçe; tek yaşayan genç kadın az (Y).",
+   "cevap": "İlçe merkezinde okul aracılığıyla ev ara; ilan bulunamadı. Diyarbakır'dan her gün gitmek (~140 km, dağ yolu) yorucu. Köy okuluna servis olup olmadığını sor.",
+   "senaryo": [
+    "İlçe merkezinde küçük bir ev.",
+    "Köy okuluna servisle.",
+    "Ayda birkaç kez Diyarbakır.",
+    "Zorluk: izolasyon, kış yolu."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Kira verisi yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     1,
+     "Çok sınırlı"
+    ],
+    [
+     1,
+     "Ulaşım"
+    ],
+    [
+     2,
+     "Dağlık: kışın kar"
+    ],
+    [
+     2,
+     "Y"
+    ],
+    [
+     1,
+     "Uzak köy okulları"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  }
+ ],
+ "kaynaklar": [
+  {
+   "metin": "Nüfus 2025 (Evrensel / TÜİK Diyarbakır BM)",
+   "url": "https://www.evrensel.net/haber/5970436/5-ilden-kalabalik-mahalle"
+  },
+  {
+   "metin": "MGM Diyarbakır istatistikleri",
+   "url": "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=DIYARBAKIR"
+  },
+  {
+   "metin": "Kira: emlakjet Kayapınar (Ağu 2026)",
+   "url": "https://www.emlakjet.com/kiralik-daire/diyarbakir-kayapinar"
+  },
+  {
+   "metin": "Kira: emlakjet Sur",
+   "url": "https://www.emlakjet.com/kiralik-daire/diyarbakir-sur"
+  },
+  {
+   "metin": "Diyarbakır–Sivas otobüs (obilet)",
+   "url": "https://www.obilet.com/otobus-bileti/diyarbakir-sivas"
+  },
+  {
+   "metin": "Van–Diyarbakır otobüs (turna)",
+   "url": "https://www.turna.com/otobus-bileti/van-diyarbakir"
+  },
+  {
+   "metin": "Güney Kurtalan Ekspresi",
+   "url": "https://e-yasamrehberi.com/tren-saatleri/anahat-trenleri/guney-kurtalan-ekspresi.htm"
+  },
+  {
+   "metin": "Öğretmene veli saldırısı (Eyl 2025)",
+   "url": "https://www.tgrthaber.com/gundem/cocuklari-ayiran-ogretmene-veli-dayagi-okulu-bastilar-3249501"
+  },
+  {
+   "metin": "Yenişehir İlçe MEM taciz iddiası (May 2026)",
+   "url": "https://www.evrensel.net/haber/5984133/diyarbakir-yenisehir-ilce-milli-egitim-mudurlugunde-taciz-iddiasi-sessiz-kalmayacagiz"
+  }
+ ]
+}

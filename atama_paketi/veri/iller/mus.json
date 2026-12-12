@@ -1,0 +1,683 @@
+{
+ "excel_il": "MUŞ",
+ "baslik": "Muş",
+ "renk": "#4d7c0f",
+ "alt_baslik": "tamamı 3. hizmet bölgesi (3/4–3/6)",
+ "van_km": 245,
+ "sivas_km": 610,
+ "il_merkezi": {
+  "ad": "Muş merkez",
+  "lat": 38.74,
+  "lon": 41.5,
+  "etiket": [
+   -70,
+   8
+  ]
+ },
+ "havalimani": {
+  "ad": "Muş Sultan Alparslan Havalimanı",
+  "lat": 38.75,
+  "lon": 41.66,
+  "etiket_gercek": [
+   -60,
+   10
+  ]
+ },
+ "harita_noktalari": [
+  {
+   "ad": "Tatvan ~100 km (tren)",
+   "lat": 38.5,
+   "lon": 42.28
+  },
+  {
+   "ad": "Bingöl",
+   "lat": 38.88,
+   "lon": 40.5
+  },
+  {
+   "ad": "Erciş (Van)",
+   "lat": 39.03,
+   "lon": 43.36
+  }
+ ],
+ "kisaca": "Küçük ve kışı çok sert bir il; kira Doğu'nun en uygunlarından (merkez ortalama ~12 bin TL). Korkut ve Hasköy'de Muş merkezde oturup gidip gelmek mümkün. Bulanık ve Malazgirt uzak ama okulların bir kısmı ilçe merkezinde. Van Gölü Ekspresi Muş'tan geçiyor ve Sivas'ta duruyor: Bahar için trenle dönüş; Van'a otobüsle ~3,5 sa.",
+ "kunye": [
+  [
+   "Şehir tipi",
+   "Büyükşehir değil · 6 ilçe"
+  ],
+  [
+   "Nüfus",
+   "389.127 (2025) · azalıyor"
+  ],
+  [
+   "Havalimanı",
+   "Muş Sultan Alparslan, merkeze ~15 km (T)"
+  ],
+  [
+   "Tren",
+   "Van Gölü Ekspresi (Tatvan–Ankara yönü, Sivas'tan geçer)"
+  ],
+  [
+   "Van / Sivas",
+   "~245 km, ~3,5 sa · ~610 km (T)"
+  ]
+ ],
+ "demografi": [
+  [
+   "Nüfus",
+   "389.127 (2025); 2024'te 392.301 · azalıyor",
+   "K"
+  ],
+  [
+   "Dağılım",
+   "Merkez 203.810, Bulanık 68.983, Malazgirt 40.595, Varto 28.804 (2025)",
+   "K"
+  ],
+  [
+   "Yaş",
+   "Genç nüfus (Y)",
+   "Y"
+  ],
+  [
+   "Dil",
+   "Kürtçe ve Zazaca konuşan haneler (Y)",
+   "Y"
+  ]
+ ],
+ "ekonomi": [
+  [
+   "Geçim",
+   "Tarım, hayvancılık, kamu",
+   "K"
+  ],
+  [
+   "Kira (merkez)",
+   "Ortalama ~12 bin TL (emlakjet, 2026); Tem 2026'da 2 ilan 11–17 bin TL",
+   "K"
+  ],
+  [
+   "Kira (Bulanık)",
+   "~13,7 bin TL (tek ilan, 2026)",
+   "K"
+  ],
+  [
+   "Malazgirt",
+   "İlan yok",
+   "K"
+  ]
+ ],
+ "kira": [
+  {
+   "ad": "Muş merkez ort. (2026)",
+   "min": 12016,
+   "max": 12016
+  },
+  {
+   "ad": "Muş ilanlar (Tem 2026, 2 ilan)",
+   "min": 11000,
+   "max": 17000
+  },
+  {
+   "ad": "Bulanık (tek ilan, 2026)",
+   "min": 13687,
+   "max": 13687
+  }
+ ],
+ "butce": [
+  [
+   "Kira (1+1)",
+   "~11–14 bin TL",
+   "Muş merkez (Tahmin)"
+  ],
+  [
+   "Doğalgaz (kış)",
+   "~4–7 bin TL",
+   "Uzun kış (Tahmin)"
+  ],
+  [
+   "Elektrik + su",
+   "~1–1,5 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "İnternet + telefon",
+   "~1–1,5 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "Market",
+   "~10–12 bin TL",
+   "(Tahmin)"
+  ]
+ ],
+ "butce_notu": "<b>Tek başına yaşam gerçekçi mi?</b> Evet; kira maaşın ~%15–20'si. Asıl gider kış ısınması ve sınırlı sosyal hayat nedeniyle hafta sonu yolculukları.",
+ "iklim": {
+  "istasyon": "Muş merkez (MGM; Oca/Tem/Ağu/Ara MGM, ara aylar ~)",
+  "yuksek": [
+   -2.8,
+   -1.0,
+   5.0,
+   14.0,
+   20.5,
+   27.5,
+   33.0,
+   33.3,
+   28.0,
+   19.5,
+   9.5,
+   1.3
+  ],
+  "dusuk": [
+   -10.3,
+   -9.3,
+   -4.0,
+   3.0,
+   7.5,
+   12.0,
+   17.2,
+   17.2,
+   12.0,
+   6.0,
+   -0.5,
+   -5.5
+  ],
+  "rekor": "rekor: 41,6 °C / −34,4 °C"
+ },
+ "iklim_notlari": [
+  [
+   "Kış",
+   "Çok sert; Ocak ort. en düşük −10,3 °C, rekor −34,4 °C. 8–9 Ara 2026 gecesi istasyonlarda −12,8 ile −19,9 °C",
+   "K"
+  ],
+  [
+   "Yaz",
+   "Sıcak ve kuru; Ağustos ort. en yüksek 33,3 °C",
+   "K"
+  ],
+  [
+   "Etkisi",
+   "Kar ve tipide köy yolları kapanabilir (Y)",
+   "Y"
+  ]
+ ],
+ "ulasim": [
+  [
+   "Şehir içi",
+   "Dolmuş/otobüs",
+   "Y"
+  ],
+  [
+   "Havalimanı",
+   "Muş Sultan Alparslan (Ankara/İstanbul uçuşları, Y)",
+   "Y"
+  ],
+  [
+   "Tren",
+   "Van Gölü Ekspresi Muş'ta durur; Sivas'tan geçer",
+   "K"
+  ],
+  [
+   "İlçeler",
+   "Minibüs; tarife yok",
+   "K"
+  ]
+ ],
+ "memleket": [
+  [
+   "Van (Suden)",
+   "~245 km",
+   "~3 sa",
+   "3,5–4,5 sa · 650–1.428 TL (Ağu 2026)",
+   "Tren: Muş–Tatvan, oradan Van'a otobüs"
+  ],
+  [
+   "Sivas (sen)",
+   "~610 km (Tahmin)",
+   "~8 sa (Tahmin)",
+   "Süre bulunamadı · 1.700 TL'den (Ağu 2026)",
+   "Tren: Van Gölü Ekspresi Muş'tan Sivas'a direkt"
+  ]
+ ],
+ "sosyal": [
+  [
+   "Şehir",
+   "Küçük; merkezde kafeler ve çarşı (Y)",
+   "Y"
+  ],
+  [
+   "AVM ve sinema",
+   "Güncel doğrulanmış bilgi bulunamadı",
+   "K"
+  ],
+  [
+   "Gezilecek",
+   "Muş ovası, Malazgirt Meydan Muharebesi alanı, Haspet/Varto yaylaları",
+   "Y"
+  ]
+ ],
+ "kultur": [
+  [
+   "Yemekler",
+   "Muş köftesi, keledoş, hasude, ayran aşı"
+  ],
+  [
+   "Toplum",
+   "Geleneksel, kapalı"
+  ],
+  [
+   "Dil",
+   "Kürtçe, Zazaca, Türkçe"
+  ]
+ ],
+ "kadin": [
+  [
+   "Tek yaşayan kadın",
+   "Muş merkezde memur kadınlar var; ilçelerde nadir (Y)",
+   "Y"
+  ],
+  [
+   "Akşam",
+   "Şehir küçük; akşam sokaklar erken boşalıyor (Y)",
+   "Y"
+  ]
+ ],
+ "olaylar": [],
+ "suc_verisi": "Aramalarda kadın öğretmenlere yönelik kamuoyuna yansımış güncel bir olay bulunamadı. İlçe bazlı resmî suç istatistiği yayımlanmıyor.",
+ "riskler": [
+  [
+   "Kış",
+   "Tüm il",
+   "Doğalgazlı, yalıtımlı ev; köy yolları kapanabilir"
+  ],
+  [
+   "Köy okulları",
+   "Korkut, Bulanık",
+   "Servis olup olmadığını sor"
+  ],
+  [
+   "Sosyal hayat",
+   "Tüm il",
+   "Hafta sonu Van/Tatvan planı"
+  ]
+ ],
+ "ogretmenlik": [
+  [
+   "Kontenjanlar",
+   "24 kadronun 11'i 3/4 (ilçe merkezi), 13'ü 3/5–3/6",
+   "K"
+  ],
+  [
+   "Lojman/öğretmenevi",
+   "Güncel doğrulanabilir veri bulunamadı",
+   "K"
+  ],
+  [
+   "Dil",
+   "Kürtçe/Zazaca konuşan öğrenciler",
+   "Y"
+  ]
+ ],
+ "ozet": [
+  [
+   "1",
+   "Hasköy (1) · Korkut (9)",
+   "Muş merkezde oturulabilir"
+  ],
+  [
+   "2",
+   "Malazgirt (3)",
+   "Hepsi merkez okulu"
+  ],
+  [
+   "3",
+   "Bulanık (11)",
+   "Büyük ilçe, yarısı merkez okulu"
+  ]
+ ],
+ "ilceler": [
+  {
+   "excel": "BULANIK",
+   "ad": "Bulanık",
+   "lat": 39.09,
+   "lon": 42.27,
+   "km": "~70",
+   "nufus": "68.983 (2025)",
+   "puanim": "3/5",
+   "yapi": "Muş'un en büyük ilçesi; ova ilçesi, tarım ve hayvancılık.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Bulanık Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "var"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "Sınırlı; AVM ve sinema için Muş merkez (~1 sa).",
+   "kira1": "Ayrı 1+1 verisi yok · ortalama ~13,7 bin TL (2026, tek ilan)",
+   "kira2": "Tek ilan; ortalama sayılamaz",
+   "ev_bulma": "Zor; ilan çok az.",
+   "mahalle": "İlçe merkezi (Y).",
+   "ulasim": "Muş'a ve Malazgirt'e minibüs; tarife yok.",
+   "kis": "Çok soğuk ve karlı (Muş ovası).",
+   "okul": "11 kadro: 5'i 3/4 (ilçe merkezi), 5'i 3/5, 1'i 3/6.",
+   "kadin": "Orta büyüklükte ilçe; tek yaşayan kadın öğretmen hakkında veri yok (Y).",
+   "cevap": "Bulanık merkezde okul ve öğretmenlerden sorarak ev ara; tek ilanda ~13,7 bin TL (2026). Merkez okulu (3/4) ise yürüyerek; köy (3/5–3/6) ise servis sor.",
+   "senaryo": [
+    "İlçe merkezinde ev tuttum.",
+    "Okula yürüyorum ya da servisle köye.",
+    "Ayda birkaç kez Muş merkez.",
+    "Zorluk: kış, sosyal hayat."
+   ],
+   "degerlendirme": [
+    [
+     3,
+     "~13–14 bin (tek ilan)"
+    ],
+    [
+     1,
+     "İlan çok az"
+    ],
+    [
+     2,
+     "Sınırlı"
+    ],
+    [
+     2,
+     "Minibüs"
+    ],
+    [
+     1,
+     "Çok soğuk"
+    ],
+    [
+     2,
+     "Y"
+    ],
+    [
+     3,
+     "Yarısı merkez"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "KORKUT",
+   "ad": "Korkut",
+   "lat": 38.74,
+   "lon": 41.78,
+   "km": "~25",
+   "nufus": "veri yok (ilin en az nüfuslu ilçesi)",
+   "puanim": "3/5",
+   "yapi": "Muş'a yakın, en küçük ilçe.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Sağlık merkezi düzeyi (Y)"
+    ],
+    [
+     "Eczane/market",
+     "az"
+    ],
+    [
+     "Kafe",
+     "yok denecek kadar"
+    ],
+    [
+     "Spor salonu",
+     "Muş'ta"
+    ]
+   ],
+   "sosyal": "Muş merkezin imkânları ~25–30 dk.",
+   "kira1": "İlan yok · Muş merkez ortalaması ~12 bin TL (emlakjet, 2026); Tem 2026'da 2 ilan 11–17 bin TL",
+   "kira2": "İlan yok",
+   "ev_bulma": "Muş'ta zor değil (az ilan).",
+   "mahalle": "Muş merkez (Y).",
+   "ulasim": "Muş–Korkut minibüsü ~30 dk (T).",
+   "kis": "Çok soğuk ve karlı.",
+   "okul": "9 kadro: 6'sı 3/5, 2'si 3/4, 1'i 3/6 → çoğu köy okulu.",
+   "kadin": "Muş merkezde oturup gitmek mümkün (Y).",
+   "cevap": "Muş merkezde 1+1 için ~11–14 bin TL ayır (Muş merkez ortalaması ~12 bin TL (emlakjet, 2026); Tem 2026'da 2 ilan 11–17 bin TL). Okul köydeyse servis olup olmadığını tercihten önce sor.",
+   "senaryo": [
+    "Muş'ta oturuyorum, minibüsle 30 dk.",
+    "Kışın kar ve buz.",
+    "Akşam Muş'ta kafe, AVM.",
+    "Zorluk: köy yolu."
+   ],
+   "degerlendirme": [
+    [
+     4,
+     "Muş kirası ~12 bin"
+    ],
+    [
+     3,
+     "Muş'ta"
+    ],
+    [
+     3,
+     "Muş yakın"
+    ],
+    [
+     3,
+     "Minibüs"
+    ],
+    [
+     1,
+     "Çok soğuk"
+    ],
+    [
+     3,
+     "Muş'ta yaşam"
+    ],
+    [
+     2,
+     "Köy okulları"
+    ]
+   ],
+   "etiket_gercek": [
+    14,
+    -9
+   ]
+  },
+  {
+   "excel": "MALAZGİRT",
+   "ad": "Malazgirt",
+   "lat": 39.14,
+   "lon": 42.53,
+   "km": "~95",
+   "nufus": "40.595 (2025)",
+   "puanim": "3/5",
+   "yapi": "Tarihî ilçe; ova ve hayvancılık.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Malazgirt Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "var"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "Sınırlı.",
+   "kira1": "İlan yok (emlakjet 0 ilan, 2026)",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor.",
+   "mahalle": "İlçe merkezi (Y).",
+   "ulasim": "Muş'a ve Erciş/Patnos'a minibüs; tarife yok.",
+   "kis": "Çok soğuk; MGM 2024 raporunda kış koşullarıyla anılıyor.",
+   "okul": "3 kadro, hepsi 3/4 (ilçe merkezi).",
+   "kadin": "Küçük ilçe (Y).",
+   "cevap": "İlçe merkezinde okul aracılığıyla ev ara; ilan yok. Okullar merkezde, yürüyerek ulaşılabilir.",
+   "senaryo": [
+    "İlçe merkezinde ev.",
+    "Okula yürüyorum.",
+    "Hafta sonu Muş veya Van (Erciş üzerinden).",
+    "Zorluk: kış, sosyal hayat."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Veri yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     2,
+     "Sınırlı"
+    ],
+    [
+     2,
+     "Minibüs"
+    ],
+    [
+     1,
+     "Çok soğuk"
+    ],
+    [
+     2,
+     "Y"
+    ],
+    [
+     4,
+     "Merkez okulları"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "HASKÖY",
+   "ad": "Hasköy",
+   "lat": 38.68,
+   "lon": 41.69,
+   "km": "~25",
+   "nufus": "veri yok",
+   "puanim": "3/5",
+   "yapi": "Muş'a yakın küçük ilçe; Muş–Tatvan yolu üstünde.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Hasköy Devlet Hastanesi (küçük) (Y)"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "Muş'ta"
+    ]
+   ],
+   "sosyal": "Muş merkezin imkânları ~25 dk.",
+   "kira1": "İlan yok · Muş merkez ortalaması ~12 bin TL (emlakjet, 2026); Tem 2026'da 2 ilan 11–17 bin TL",
+   "kira2": "İlan yok",
+   "ev_bulma": "Muş'ta orta.",
+   "mahalle": "Muş merkez (Y).",
+   "ulasim": "Ana yol; Muş ve Tatvan minibüsleri.",
+   "kis": "Çok soğuk ve karlı.",
+   "okul": "1 kadro, 3/4 (ilçe merkezi).",
+   "kadin": "Muş'ta oturarak tek yaşam mümkün (Y).",
+   "cevap": "Muş merkezde 1+1 (~11–14 bin TL) tutup ana yoldan minibüsle git (~25 dk).",
+   "senaryo": [
+    "Muş'ta oturuyorum.",
+    "Ana yoldan minibüs.",
+    "Akşam Muş.",
+    "Zorluk: kış."
+   ],
+   "degerlendirme": [
+    [
+     4,
+     "Muş kirası"
+    ],
+    [
+     3,
+     "Muş'ta"
+    ],
+    [
+     3,
+     "Muş yakın"
+    ],
+    [
+     4,
+     "Ana yol"
+    ],
+    [
+     1,
+     "Çok soğuk"
+    ],
+    [
+     3,
+     "Muş'ta yaşam"
+    ],
+    [
+     4,
+     "Merkez okulu"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  }
+ ],
+ "kaynaklar": [
+  {
+   "metin": "Nüfus 2025 (habergazetesi, TÜİK)",
+   "url": "https://www.habergazetesi.com.tr/mus-ilinin-nufusu-ne-kadar"
+  },
+  {
+   "metin": "MGM Muş istatistikleri",
+   "url": "https://www.bisip.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=MUS"
+  },
+  {
+   "metin": "MGM en düşük sıcaklıklar (Ara 2026)",
+   "url": "https://www.mgm.gov.tr/sondurum/en-dusuk-sicakliklar.aspx"
+  },
+  {
+   "metin": "Kira: emlakjet Muş merkez",
+   "url": "https://www.emlakjet.com/kiralik-daire/mus-merkez"
+  },
+  {
+   "metin": "Kira: emlakjet Bulanık",
+   "url": "https://www.emlakjet.com/kiralik-daire/mus-bulanik"
+  },
+  {
+   "metin": "Muş–Van otobüs (enuygun, Ağu 2026)",
+   "url": "https://www.enuygun.com/otobus-bileti/mus-van/"
+  },
+  {
+   "metin": "Muş–Sivas otobüs (enuygun)",
+   "url": "https://www.enuygun.com/otobus-bileti/mus-sivas/"
+  }
+ ],
+ "kucuk_harita_konum": "sol_ust"
+}
