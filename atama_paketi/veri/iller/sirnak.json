@@ -1,0 +1,854 @@
+{
+ "excel_il": "ŞIRNAK",
+ "baslik": "Şırnak",
+ "renk": "#9a3412",
+ "alt_baslik": "tamamı 3. hizmet bölgesi (3/5–3/6)",
+ "van_km": 349,
+ "sivas_km": 750,
+ "havalimani": {
+  "ad": "Şerafettin Elçi Havalimanı",
+  "lat": 37.36,
+  "lon": 42.06,
+  "etiket_gercek": [
+   6,
+   -16
+  ]
+ },
+ "harita_noktalari": [
+  {
+   "ad": "Cizre",
+   "lat": 37.33,
+   "lon": 42.19,
+   "etiket": [
+    5,
+    6
+   ]
+  },
+  {
+   "ad": "Habur kapısı",
+   "lat": 37.14,
+   "lon": 42.58
+  },
+  {
+   "ad": "Van ~349 km",
+   "lat": 38.5,
+   "lon": 43.38
+  }
+ ],
+ "ulke_etiketleri": [
+  {
+   "ad": "IRAK",
+   "lat": 37.1,
+   "lon": 43.0
+  },
+  {
+   "ad": "SURİYE",
+   "lat": 37.0,
+   "lon": 42.0
+  }
+ ],
+ "kisaca": "Türkiye'nin en genç ili. Kadroların yarısı Silopi'de (25, hepsi 3/5); diğerleri merkez köyleri ve dağlık ilçelerde. Kira ve ev ilanı verisi neredeyse yok. Yaz çok sıcak (Silopi 50,5 °C Türkiye rekoru), dağ ilçelerinde kış sert. Havalimanı Cizre yakınında. Van'a ~5 sa, Sivas'a ~10–11 sa.",
+ "kunye": [
+  [
+   "Şehir tipi",
+   "Büyükşehir değil · 7 ilçe; en kalabalık ilçeler Cizre ve Silopi"
+  ],
+  [
+   "Nüfus",
+   "573.666 (2025) · artıyor"
+  ],
+  [
+   "Havalimanı",
+   "Şerafettin Elçi, merkeze ~60 km (Cizre yakını)"
+  ],
+  [
+   "Tren",
+   "Yok"
+  ],
+  [
+   "Van / Sivas",
+   "~349 km, ~5 sa · ~750 km (T), ~10–11 sa"
+  ]
+ ],
+ "demografi": [
+  [
+   "Nüfus",
+   "573.666 (2025); 2015'te 490.184 · 10 yılda +%17",
+   "K"
+  ],
+  [
+   "Yaş",
+   "65+ oranı %3,8 → Türkiye'nin en genç ili (2025)",
+   "K"
+  ],
+  [
+   "Doğurganlık",
+   "2,53 çocuk (Türkiye'nin en yükseklerinden)",
+   "K"
+  ],
+  [
+   "Aile",
+   "Kalabalık aileler (Y)",
+   "Y"
+  ],
+  [
+   "Dil",
+   "Evde Kürtçe yaygın; İdil–Cizre çevresinde Arapça da (Y)",
+   "Y"
+  ]
+ ],
+ "ekonomi": [
+  [
+   "Geçim",
+   "Sınır ticareti (Habur), kamu, madencilik, hayvancılık",
+   "K"
+  ],
+  [
+   "Kira",
+   "Silopi'de emlakjet'te ilan yok (Ara 2026); il geneli için güvenilir ortalama bulunamadı",
+   "K"
+  ],
+  [
+   "Karşılaştırma",
+   "Komşu Siirt merkez ortalaması ~16,9 bin TL (emlakjet, tarih belirsiz)",
+   "K"
+  ]
+ ],
+ "kira": [
+  {
+   "ad": "Siirt merkez ort. (karşılaştırma)",
+   "min": 16861,
+   "max": 16861
+  }
+ ],
+ "butce": [
+  [
+   "Kira (1+1)",
+   "veri yok",
+   "Silopi/Şırnak'ta ilan yok"
+  ],
+  [
+   "Elektrik (yaz)",
+   "~2–4 bin TL",
+   "Klima (Tahmin)"
+  ],
+  [
+   "Isınma (kış)",
+   "~2–4 bin TL",
+   "Merkez ve dağ ilçelerinde (Tahmin)"
+  ],
+  [
+   "İnternet + telefon",
+   "~1–1,5 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "Market",
+   "~10–13 bin TL",
+   "(Tahmin)"
+  ]
+ ],
+ "butce_notu": "<b>Tek başına yaşam gerçekçi mi?</b> Maaş yeterli görünüyor ama kira rakamı doğrulanamadı. Ev bulmak asıl sorun: ilan yok, çevreden sormak gerekiyor.",
+ "iklim": {
+  "istasyon": "Şırnak merkez (MGM)",
+  "yuksek": [
+   6.2,
+   7.5,
+   11.4,
+   16.9,
+   22.8,
+   29.6,
+   34.0,
+   33.9,
+   29.5,
+   21.9,
+   13.9,
+   8.4
+  ],
+  "dusuk": [
+   -0.5,
+   0.4,
+   3.9,
+   8.6,
+   13.7,
+   19.8,
+   24.0,
+   24.0,
+   19.8,
+   13.3,
+   6.4,
+   1.7
+  ],
+  "rekor": "rekor: 42,3 °C (merkez) · Silopi 50,5 °C"
+ },
+ "iklim_notlari": [
+  [
+   "Yaz",
+   "Merkezde Temmuz ort. en yüksek 34 °C; Silopi ve Cizre çok daha sıcak: 50,5 °C Türkiye rekoru (Silopi, 25 Tem 2025)",
+   "K"
+  ],
+  [
+   "Kış",
+   "Merkezde ılık-soğuk (Ocak ort. en düşük −0,5 °C); Beytüşşebap, Uludere gibi dağ ilçelerinde kar",
+   "K"
+  ],
+  [
+   "Etkisi",
+   "Silopi'de klima şart; dağ yollarında kışın aksama (Y)",
+   "Y"
+  ]
+ ],
+ "ulasim": [
+  [
+   "Şehir içi",
+   "Dolmuş",
+   "Y"
+  ],
+  [
+   "Havalimanı",
+   "Şerafettin Elçi; merkeze ~60 km, belediye servisi yok",
+   "K"
+  ],
+  [
+   "Tren",
+   "Yok",
+   "K"
+  ],
+  [
+   "İlçeler",
+   "Minibüs; tarife yayımlanmıyor",
+   "K"
+  ]
+ ],
+ "memleket": [
+  [
+   "Van (Suden)",
+   "~349 km",
+   "~5 sa",
+   "Sefer var; süre ve fiyat bilet sitelerinde değişiyor",
+   "Uçuş aktarmalı"
+  ],
+  [
+   "Sivas (sen)",
+   "~750 km (Tahmin)",
+   "~10 sa (Tahmin)",
+   "Sefer var (obilet, ort. ~32 €); süre doğrulanamadı",
+   "Direkt uçuş yok"
+  ]
+ ],
+ "sosyal": [
+  [
+   "AVM ve sinema",
+   "Doğrulanabilir güncel bilgi bulunamadı",
+   "K"
+  ],
+  [
+   "Kafe",
+   "İlçe merkezlerinde çarşı kafeleri (Y)",
+   "Y"
+  ],
+  [
+   "Gezilecek",
+   "Cudi ve Gabar dağları, Dicle kıyısı; Mardin/Midyat 1,5–2 sa",
+   "Y"
+  ]
+ ],
+ "kultur": [
+  [
+   "Yemekler",
+   "Perde pilavı (bölgesel), kaburga dolması, içli köfte, Cizre'de balık"
+  ],
+  [
+   "Toplum",
+   "Geleneksel, aile bağları güçlü"
+  ],
+  [
+   "Dil",
+   "Kürtçe; bazı yerlerde Arapça"
+  ]
+ ],
+ "kadin": [
+  [
+   "Tek yaşayan kadın",
+   "Doğrulanabilir bilgi bulunamadı; il merkezinde ve Silopi merkezinde memur kadınlar var (Y)",
+   "Y"
+  ],
+  [
+   "Akşam",
+   "Küçük ilçelerde akşam sokaklar boşalıyor (Y)",
+   "Y"
+  ]
+ ],
+ "olaylar": [],
+ "suc_verisi": "Aramalarda son yıllarda kadın öğretmenlere yönelik kamuoyuna yansımış güncel bir olay bulunamadı. İlçe bazlı resmî suç istatistiği yayımlanmıyor.",
+ "riskler": [
+  [
+   "Aşırı sıcak",
+   "Silopi, İdil, Güçlükonak · Haz–Eyl",
+   "Klimalı ev; okulda serinletme sor"
+  ],
+  [
+   "Ev bulma",
+   "Tüm il",
+   "İlan yok; okul ve öğretmen gruplarından iste"
+  ],
+  [
+   "Dağ yolları",
+   "Uludere, Beytüşşebap",
+   "Kışın ve gece yolculuğundan kaçın"
+  ]
+ ],
+ "ogretmenlik": [
+  [
+   "Kontenjanlar",
+   "52 kadronun tamamı 3/5 veya 3/6 → köy ya da uzak okul; 3/4 yok",
+   "K"
+  ],
+  [
+   "Okul",
+   "Kalabalık sınıflar (en genç il)",
+   "Y"
+  ],
+  [
+   "Lojman/öğretmenevi",
+   "Güncel doğrulanabilir veri bulunamadı",
+   "K"
+  ],
+  [
+   "Dil",
+   "Kürtçe (bazı yerlerde Arapça) konuşan öğrenciler; İngilizce 3. dil",
+   "Y"
+  ]
+ ],
+ "ozet": [
+  [
+   "1",
+   "Silopi (25)",
+   "Kalabalık sınır ilçesi; Cizre ve havalimanı yakın"
+  ],
+  [
+   "2",
+   "Şırnak Merkez (13)",
+   "İl merkezi, köy okulları"
+  ],
+  [
+   "3",
+   "İdil (2)",
+   "Ana yol, Midyat yakın"
+  ],
+  [
+   "4",
+   "Uludere · Beytüşşebap · Güçlükonak",
+   "Uzak, dağlık, 3/6"
+  ]
+ ],
+ "ilceler": [
+  {
+   "excel": "SİLOPİ",
+   "ad": "Silopi",
+   "lat": 37.25,
+   "lon": 42.47,
+   "km": "~90",
+   "nufus": "108.880 (2023)",
+   "puanim": "3/5",
+   "yapi": "Irak sınırında (Habur kapısı) ticaret ilçesi; ilin en kalabalık ilçelerinden. Cizre'ye ~25 km.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Silopi Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "bol"
+    ],
+    [
+     "Kafe",
+     "var (Y)"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "Çarşı ve kafeler; daha fazlası için Cizre. AVM/sinema verisi bulunamadı.",
+   "kira1": "İlan yok (emlakjet'te Ara 2026'da 0 ilan)",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor görünüyor; ev çevreden bulunuyor (Y).",
+   "mahalle": "İlçe merkezi; okul köydeyse Silopi merkez veya Cizre (Y).",
+   "ulasim": "Silopi–Cizre minibüsü sık (Y); Şırnak merkeze ~1,5 sa. Havalimanı ~45 dk (T).",
+   "kis": "Kış ılık; yaz aşırı sıcak: Türkiye rekoru 50,5 °C (25 Tem 2025, MGM).",
+   "okul": "25 kadro, hepsi 3/5 (köy veya ilçe kırsalı). Servis/lojman verisi yok.",
+   "kadin": "Kalabalık sınır ilçesi; tek yaşayan kadın öğretmenle ilgili doğrulanabilir bilgi yok (Y).",
+   "cevap": "Silopi merkezde, okul ve öğretmen gruplarından sorarak ev ara; ilan bulunamadı. Kira için güvenilir bir rakam yok. Okul köydeyse servis olup olmadığını sor; yaz sıcağı için klimalı ev şart.",
+   "senaryo": [
+    "Silopi merkezde ev tuttum, köydeki okula servisle gidiyorum.",
+    "Haziran'da ve Eylül'de sıcak çok bunaltıcı.",
+    "Hafta sonu Cizre veya Mardin.",
+    "Zorluk: sıcak, ev bulmak, sosyal hayat."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Kira verisi yok"
+    ],
+    [
+     2,
+     "İlan yok"
+    ],
+    [
+     2,
+     "Çarşı, Cizre yakın"
+    ],
+    [
+     3,
+     "Cizre, havalimanı yakın"
+    ],
+    [
+     1,
+     "50 °C yaz"
+    ],
+    [
+     2,
+     "Veri yok, Y"
+    ],
+    [
+     2,
+     "Köy okulları (3/5)"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "MERKEZ",
+   "ad": "Şırnak Merkez",
+   "lat": 37.52,
+   "lon": 42.46,
+   "km": "0",
+   "nufus": "veri yok (güvenilir ilçe verisi bulunamadı)",
+   "puanim": "3/5",
+   "yapi": "Dağlık bölgede küçük il merkezi; üniversite, hastane, valilik.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Şırnak Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "var"
+    ],
+    [
+     "Kafe",
+     "var (Y)"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "Küçük şehir; sosyal imkân sınırlı. Gabar dağı ve yaylalar.",
+   "kira1": "İlan yok / veri yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Orta–zor (Y).",
+   "mahalle": "Merkez mahalleler (Y).",
+   "ulasim": "Şehir içi dolmuş; Cizre ~1 sa; havalimanı ~60 km.",
+   "kis": "Kış soğuk ve karlı, yaz sıcak (ort. en yüksek Temmuz 34 °C).",
+   "okul": "13 kadro: 12'si 3/5, 1'i 3/6 → çoğu merkeze bağlı köy okulu.",
+   "kadin": "İl merkezinde memur ve öğretmen kadınlar var (Y).",
+   "cevap": "Şırnak merkezde ev için ilan verisi yok; okul ve İlçe MEM'den bilgi al. Okul köydeyse taşımalı servis var mı sor.",
+   "senaryo": [
+    "Merkezde ev tuttum, köy okuluna servisle gidiyorum.",
+    "Şehir küçük; akşam seçenek az.",
+    "Hafta sonu Cizre veya Mardin.",
+    "Zorluk: dağ yolu, kış."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Veri yok"
+    ],
+    [
+     2,
+     "Belirsiz"
+    ],
+    [
+     2,
+     "Küçük şehir"
+    ],
+    [
+     2,
+     "Havalimanı 60 km"
+    ],
+    [
+     2,
+     "Karlı kış, sıcak yaz"
+    ],
+    [
+     3,
+     "İl merkezi (Y)"
+    ],
+    [
+     2,
+     "Köy okulları"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -12
+   ],
+   "sinir_ad": "Şırnak merkez"
+  },
+  {
+   "excel": "ULUDERE",
+   "ad": "Uludere",
+   "lat": 37.45,
+   "lon": 42.85,
+   "km": "~55",
+   "nufus": "veri yok",
+   "puanim": "2/5",
+   "yapi": "Irak sınırına yakın, dağlık küçük ilçe.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Uludere Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "çok az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "Çok sınırlı.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor.",
+   "mahalle": "İlçe merkezi (Y).",
+   "ulasim": "Şırnak'a minibüs; dağ yolu. Tarife yok.",
+   "kis": "Dağlık; kışın yol sorunu olabilir (Y).",
+   "okul": "6 kadro, hepsi 3/6 → uzak köy okulları.",
+   "kadin": "Küçük ve kapalı; tek yaşamak zor (Y).",
+   "cevap": "İlçe merkezinde okul aracılığıyla ev ara; ilan yok. Şırnak'tan gidip gelmek dağ yolu nedeniyle zor.",
+   "senaryo": [
+    "İlçede kalıyorum.",
+    "Köy okuluna ulaşım zor.",
+    "Ayda birkaç kez Şırnak/Cizre.",
+    "Zorluk: izolasyon."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Veri yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     1,
+     "Çok sınırlı"
+    ],
+    [
+     1,
+     "Dağ yolu"
+    ],
+    [
+     2,
+     "Dağlık"
+    ],
+    [
+     2,
+     "Y"
+    ],
+    [
+     1,
+     "Uzak köy (3/6)"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "BEYTÜŞŞEBAP",
+   "ad": "Beytüşşebap",
+   "lat": 37.57,
+   "lon": 43.17,
+   "km": "~95",
+   "nufus": "42.550 (2023, tek kaynak)",
+   "puanim": "2/5",
+   "yapi": "Hakkari sınırında dağlık ilçe.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Beytüşşebap Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "çok az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "Çok sınırlı.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor.",
+   "mahalle": "İlçe merkezi (Y).",
+   "ulasim": "Şırnak'a dağ yolu; minibüs. Tarife yok.",
+   "kis": "Kış sert ve karlı (Y).",
+   "okul": "5 kadro, hepsi 3/6 → uzak köy okulları.",
+   "kadin": "Küçük ve uzak; tek yaşamak zor (Y).",
+   "cevap": "İlçe merkezinde okul aracılığıyla ev ara; ilan yok.",
+   "senaryo": [
+    "İlçede kalıyorum.",
+    "Kışın yollar zor.",
+    "Nadiren Şırnak'a iniyorum.",
+    "Zorluk: izolasyon, kış."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Veri yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     1,
+     "Çok sınırlı"
+    ],
+    [
+     1,
+     "Uzak"
+    ],
+    [
+     1,
+     "Sert kış"
+    ],
+    [
+     2,
+     "Y"
+    ],
+    [
+     1,
+     "Uzak köy (3/6)"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "İDİL",
+   "ad": "İdil",
+   "lat": 37.34,
+   "lon": 41.89,
+   "km": "~85",
+   "nufus": "veri yok",
+   "puanim": "3/5",
+   "yapi": "Cizre–Midyat yolu üstünde ilçe.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "İdil Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "Sınırlı; Midyat ve Cizre yakın.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor.",
+   "mahalle": "İlçe merkezi (Y).",
+   "ulasim": "Cizre ve Midyat'a minibüs.",
+   "kis": "Sıcak yaz, ılık kış.",
+   "okul": "2 kadro, ikisi de 3/5.",
+   "kadin": "Küçük ilçe (Y).",
+   "cevap": "İlçe merkezinde ev ara; Midyat veya Cizre'den gidip gelme de seçenek (T).",
+   "senaryo": [
+    "İlçede kalıyorum.",
+    "Hafta sonu Midyat/Mardin.",
+    "Sıcak yaz.",
+    "Zorluk: sosyal hayat."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Veri yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     2,
+     "Midyat yakın"
+    ],
+    [
+     3,
+     "Ana yol"
+    ],
+    [
+     2,
+     "Sıcak yaz"
+    ],
+    [
+     2,
+     "Y"
+    ],
+    [
+     2,
+     "3/5"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "GÜÇLÜKONAK",
+   "ad": "Güçlükonak",
+   "lat": 37.47,
+   "lon": 41.91,
+   "km": "~70",
+   "nufus": "veri yok",
+   "puanim": "2/5",
+   "yapi": "Dicle kıyısında çok küçük ilçe.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Sağlık merkezi düzeyi (Y)"
+    ],
+    [
+     "Eczane/market",
+     "az"
+    ],
+    [
+     "Kafe",
+     "yok denecek kadar"
+    ],
+    [
+     "Spor salonu",
+     "yok (Y)"
+    ]
+   ],
+   "sosyal": "Yok denecek kadar az.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Çok zor.",
+   "mahalle": "İlçe merkezi (Y).",
+   "ulasim": "Cizre'ye minibüs (Y).",
+   "kis": "Sıcak yaz.",
+   "okul": "1 kadro, 3/6 → uzak okul.",
+   "kadin": "Çok küçük; tek yaşamak zor (Y).",
+   "cevap": "İlçede okul aracılığıyla ev ara; ilan yok.",
+   "senaryo": [
+    "İlçede kalıyorum.",
+    "Sosyal hayat yok.",
+    "Hafta sonu Cizre.",
+    "Zorluk: izolasyon."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Veri yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     1,
+     "Yok"
+    ],
+    [
+     2,
+     "Cizre'ye minibüs"
+    ],
+    [
+     2,
+     "Sıcak"
+    ],
+    [
+     2,
+     "Y"
+    ],
+    [
+     1,
+     "Uzak (3/6)"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  }
+ ],
+ "kaynaklar": [
+  {
+   "metin": "Nüfus 2025 (rudaw, TÜİK)",
+   "url": "https://rudaw.net/turkish/categories/turkey/932799"
+  },
+  {
+   "metin": "En genç il, doğurganlık (TÜİK haberleri)",
+   "url": "https://www.milligazete.com.tr/turkiye-hizla-yaslaniyor-2025-nufus-verileri-aciklandi-iste-en-yasli-ve-en-genc-illerimiz"
+  },
+  {
+   "metin": "MGM Şırnak istatistikleri",
+   "url": "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=SIRNAK"
+  },
+  {
+   "metin": "MGM 2025 iklim raporu (Silopi 50,5 °C)",
+   "url": "https://www.mgm.gov.tr/FILES/iklim/yillikiklim/2025-iklim-raporu.pdf"
+  },
+  {
+   "metin": "Silopi kiralık (emlakjet, 0 ilan)",
+   "url": "https://www.emlakjet.com/kiralik-daire/sirnak-silopi"
+  },
+  {
+   "metin": "Van–Şırnak mesafe (e-sehir)",
+   "url": "https://www.e-sehir.com/turkiye-haritasi/van-sirnak-mesafe-kac-kilometre-yol-tarifi.html"
+  },
+  {
+   "metin": "Şırnak–Sivas otobüs (obilet)",
+   "url": "https://www.obilet.com/en/bus-ticket/sirnak-sivas"
+  },
+  {
+   "metin": "Havalimanı (yolcu360)",
+   "url": "https://yolcu360.com/ucak-bileti/turkiye/sirnak/serafettin-elci-havalimani"
+  },
+  {
+   "metin": "Silopi nüfusu 2023 (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Silopi"
+  }
+ ]
+}

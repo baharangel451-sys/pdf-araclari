@@ -1,0 +1,1219 @@
+{
+ "excel_il": "ERZURUM",
+ "baslik": "Erzurum",
+ "renk": "#1d4ed8",
+ "alt_baslik": "tamamı 3. hizmet bölgesi (çoğu 3/5–3/6)",
+ "van_km": 410,
+ "sivas_km": 440,
+ "il_merkezi": {
+  "ad": "Erzurum merkez",
+  "lat": 39.905,
+  "lon": 41.27,
+  "etiket": [
+   -10,
+   20
+  ]
+ },
+ "havalimani": {
+  "ad": "Erzurum Havalimanı",
+  "lat": 39.96,
+  "lon": 41.17,
+  "etiket_gercek": [
+   -85,
+   10
+  ]
+ },
+ "harita_noktalari": [
+  {
+   "ad": "Ağrı ~185 km",
+   "lat": 39.72,
+   "lon": 43.05
+  },
+  {
+   "ad": "Erzincan ~190 km",
+   "lat": 39.75,
+   "lon": 39.49
+  },
+  {
+   "ad": "Muş",
+   "lat": 38.75,
+   "lon": 41.5
+  },
+  {
+   "ad": "Palandöken kayak",
+   "lat": 39.83,
+   "lon": 41.29,
+   "etiket": [
+    6,
+    -10
+   ]
+  }
+ ],
+ "kisaca": "Büyükşehir ve üniversite şehri; merkezde AVM, sinema, kayak (Palandöken), hastane ve ev bulmak kolay. Ancak 58 kadronun neredeyse tamamı uzak ilçelerin köy okullarında (3/5–3/6). Pasinler, Köprüköy ve Aşkale'de şehirde oturup gidip gelmek mümkün; Tekman, Karayazı, Çat, Karaçoban, Hınıs'ta ilçede yaşamak gerekir. Kış Türkiye'nin en serti. Van'a ~6 sa, Sivas'a ~6–6,5 sa; Sivas'a tren de var.",
+ "kunye": [
+  [
+   "Şehir tipi",
+   "Büyükşehir (20 ilçe) · merkez: Yakutiye, Palandöken, Aziziye"
+  ],
+  [
+   "Nüfus",
+   "736.877 (2025) · azalıyor"
+  ],
+  [
+   "Havalimanı",
+   "Erzurum Havalimanı, merkeze ~10 km"
+  ],
+  [
+   "Tren",
+   "Doğu Ekspresi + bölgesel tren (Sivas'a ~10,5 sa)"
+  ],
+  [
+   "Van / Sivas",
+   "~410 km, ~6 sa · ~440 km, 6–6,5 sa"
+  ]
+ ],
+ "demografi": [
+  [
+   "Nüfus",
+   "736.877 (2025); 2024'te 745.005 · azalıyor",
+   "K"
+  ],
+  [
+   "Şehir tipi",
+   "Büyükşehir; nüfusun çoğu merkez üç ilçede",
+   "K"
+  ],
+  [
+   "Genç nüfus",
+   "Atatürk ve Erzurum Teknik Üniversitesi öğrencileri şehri canlı tutuyor (Y)",
+   "Y"
+  ],
+  [
+   "Sosyal yapı",
+   "Muhafazakâr ve geleneksel; bir röportajda 'kapalı toplum' görüşü (bianet, kanaat)",
+   "Y"
+  ]
+ ],
+ "ekonomi": [
+  [
+   "Geçim",
+   "Kamu, üniversite, hayvancılık, kış turizmi",
+   "K"
+  ],
+  [
+   "Kira (il geneli)",
+   "Ortalama ~19,3 bin TL, 149 TL/m², yıllık +%13,7 (Haz 2026)",
+   "K"
+  ],
+  [
+   "Kira (Palandöken)",
+   "Ortalama ~18,6 bin TL, 128 TL/m²; aralık 7,5–38 bin (Eki 2026)",
+   "K"
+  ],
+  [
+   "1+1 örneği",
+   "Yakutiye eşyalı 1+1 15,5 bin TL (tek ilan, tarihsiz)",
+   "K"
+  ],
+  [
+   "İlçeler",
+   "Kadro olan ilçelerde ilan bulunamadı",
+   "K"
+  ]
+ ],
+ "kira": [
+  {
+   "ad": "Erzurum geneli ort. (Haz 2026)",
+   "min": 19323,
+   "max": 19323
+  },
+  {
+   "ad": "Palandöken ort. (Eki 2026)",
+   "min": 18601,
+   "max": 18601
+  },
+  {
+   "ad": "Palandöken aralık (Eki 2026)",
+   "min": 7500,
+   "max": 38000
+  },
+  {
+   "ad": "Yakutiye eşyalı 1+1 (tek ilan)",
+   "min": 15500,
+   "max": 15500
+  }
+ ],
+ "butce": [
+  [
+   "Kira (1+1, merkez)",
+   "~13–17 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "Doğalgaz (kış)",
+   "~4–8 bin TL",
+   "Ekim–Mayıs ısınma (Tahmin)"
+  ],
+  [
+   "Elektrik + su",
+   "~1–1,5 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "İnternet + telefon",
+   "~1–1,5 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "Market",
+   "~10–13 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "Ulaşım",
+   "~2–5 bin TL",
+   "İlçeye günlük gidiş (Tahmin)"
+  ]
+ ],
+ "butce_notu": "<b>Tek başına yaşam gerçekçi mi?</b> Şehirde evet. Uzak ilçelerde ev ilanı yok; ısınma gideri Türkiye'nin en yükseklerinden. Kışlık giysi ve kar lastiği/zincir gibi ek masraflar var.",
+ "iklim": {
+  "istasyon": "Erzurum merkez (MGM 1929–2025; en yüksek: Oca/Tem/Ağu MGM, diğer aylar ~)",
+  "yuksek": [
+   -3.9,
+   -2.3,
+   3.3,
+   11.5,
+   16.9,
+   22.0,
+   26.6,
+   27.4,
+   22.9,
+   15.6,
+   6.6,
+   -1.1
+  ],
+  "dusuk": [
+   -13.9,
+   -12.6,
+   -7.0,
+   0.1,
+   4.3,
+   7.3,
+   11.1,
+   11.2,
+   6.4,
+   1.7,
+   -3.8,
+   -10.2
+  ],
+  "rekor": "rekor: −37,2 °C"
+ },
+ "iklim_notlari": [
+  [
+   "Kış",
+   "Kasım–Nisan; Ocak ort. en düşük −13,9 °C, rekor −37,2 °C; 3 Oca 2026'da −33,1 °C",
+   "K"
+  ],
+  [
+   "Kar",
+   "Tekman'da kar 5 m (Şub 2026); Tekman, Karayazı, Hınıs, Aşkale'de eğitime ara (Şub 2026)",
+   "K"
+  ],
+  [
+   "Yaz",
+   "Kısa, serin; Ağustos ort. en yüksek 27,4 °C",
+   "K"
+  ],
+  [
+   "Ulaşıma etkisi",
+   "Tipide ilçe ve köy yolları kapanıyor",
+   "K"
+  ]
+ ],
+ "ulasim": [
+  [
+   "Şehir içi",
+   "Belediye otobüsü, dolmuş",
+   "K"
+  ],
+  [
+   "Havalimanı",
+   "Merkeze ~10 km; İstanbul, Ankara direkt",
+   "K"
+  ],
+  [
+   "Tren",
+   "Doğu Ekspresi ve günlük bölgesel tren (Sivas yönü)",
+   "K"
+  ],
+  [
+   "İlçelere",
+   "Minibüs; tarifeler yayımlanmıyor",
+   "K"
+  ]
+ ],
+ "memleket": [
+  [
+   "Van (Suden)",
+   "~410 km",
+   "~5,5 sa (Tahmin)",
+   "~4–7 sa (sefere göre) · 1.209 TL'den (2026)",
+   "Tren yok; uçuş aktarmalı"
+  ],
+  [
+   "Sivas (sen)",
+   "~440 km",
+   "~5,5 sa (Tahmin)",
+   "6–6,5 sa · günde ~87 sefer (obilet)",
+   "Tren: günlük bölgesel ~10,5 sa + Doğu Ekspresi"
+  ]
+ ],
+ "sosyal": [
+  [
+   "AVM ve sinema",
+   "Merkezde birden çok AVM ve sinema (ör. MNG Mall, Erzurum AVM) (Y)",
+   "Y"
+  ],
+  [
+   "Kış sporları",
+   "Palandöken ve Konaklı kayak merkezleri, şehre ~5–20 dk",
+   "K"
+  ],
+  [
+   "Kafe",
+   "Üniversite çevresi ve merkezde çok sayıda kafe (Y)",
+   "Y"
+  ],
+  [
+   "Kültür",
+   "Çifte Minareli Medrese, Tabyalar; üniversite etkinlikleri",
+   "K"
+  ]
+ ],
+ "kultur": [
+  [
+   "Yemekler",
+   "Cağ kebabı, kadayıf dolması, su böreği, ayran aşı, kesme aşı"
+  ],
+  [
+   "Kahvehane/çay",
+   "Çay ve sohbet kültürü güçlü"
+  ],
+  [
+   "Toplum",
+   "Muhafazakâr, geleneksel"
+  ]
+ ],
+ "kadin": [
+  [
+   "Tek yaşayan kadın",
+   "Merkezde öğretmen, memur ve öğrenci kadınlar var (Y)",
+   "Y"
+  ],
+  [
+   "Güvenlik algısı",
+   "Ölçen resmî veri bulunamadı; bir röportajda kadınların sokakta rahat olmadığı görüşü (bianet, kanaat)",
+   "K"
+  ],
+  [
+   "Resmî plan",
+   "Kadına yönelik şiddetle mücadele il eylem planı 2026–2030 (Aile Bakanlığı)",
+   "K"
+  ]
+ ],
+ "olaylar": [],
+ "suc_verisi": "Aramalarda kadın öğretmenlere yönelik, il genelinde kamuoyuna yansımış güncel bir olay bulunamadı. İlçe bazlı resmî suç istatistiği yayımlanmıyor.",
+ "riskler": [
+  [
+   "Kış ulaşımı",
+   "Tekman, Karayazı, Hınıs, Çat, Karaçoban",
+   "Taşımalı eğitim sık duruyor; köy yolu kapanabilir"
+  ],
+  [
+   "Barınma",
+   "Uzak ilçeler",
+   "İlçede ev ilanı yok; okula önceden sor"
+  ],
+  [
+   "Isınma",
+   "Tüm il",
+   "Doğalgazlı, yalıtımlı ev şart"
+  ]
+ ],
+ "ogretmenlik": [
+  [
+   "Kontenjanlar",
+   "58 kadronun 53'ü 3/5–3/6 (köy okulları); yalnızca 5'i 3/4",
+   "K"
+  ],
+  [
+   "Taşımalı eğitim",
+   "Kar ve buzlanmada sık sık duruyor (Şub 2026)",
+   "K"
+  ],
+  [
+   "Lojman/öğretmenevi",
+   "Güncel doğrulanabilir veri bulunamadı",
+   "K"
+  ],
+  [
+   "Yakın ilçeler",
+   "Pasinler, Köprüköy, Aşkale: şehirden gidip gelme mümkün",
+   "Y"
+  ]
+ ],
+ "ozet": [
+  [
+   "1",
+   "Pasinler (6) · Aşkale (3) · Köprüköy (4)",
+   "Erzurum'da oturup gidip gelinebilir"
+  ],
+  [
+   "2",
+   "Horasan (2) · Narman (1)",
+   "Ana yol/tren üstü"
+  ],
+  [
+   "3",
+   "Hınıs (6) · Çat (7)",
+   "İlçede yaşamak gerekir"
+  ],
+  [
+   "4",
+   "Tekman (16) · Karayazı (6) · Karaçoban (7)",
+   "Uzak, çok karlı köy okulları"
+  ]
+ ],
+ "ilceler": [
+  {
+   "excel": "TEKMAN",
+   "ad": "Tekman",
+   "lat": 39.64,
+   "lon": 41.51,
+   "km": "~95",
+   "nufus": "veri yok",
+   "puanim": "2/5",
+   "yapi": "Yayla ilçesi; hayvancılık. Türkiye'nin en karlı yerlerinden.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Tekman Devlet Hastanesi (küçük)"
+    ],
+    [
+     "Eczane/market",
+     "ilçe merkezinde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "İlçede sosyal imkân sınırlı; AVM, sinema, kayak için Erzurum.",
+   "kira1": "İlan yok (Ara 2026)",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor; ilan yok.",
+   "mahalle": "İlçe merkezi; ev okul ve öğretmenler aracılığıyla bulunuyor (Y).",
+   "ulasim": "Erzurum–Tekman minibüsü; tarife bulunamadı.",
+   "kis": "Kar kalınlığı 5 metreye ulaştı (Şub 2026); köy yolları kapanıyor.",
+   "okul": "16 kadro: 11'i 3/6, 5'i 3/5 → hepsi köy okulu. Şubat 2026'da taşımalı eğitime kar nedeniyle ara verildi.",
+   "kadin": "Küçük ilçe; tek yaşayan genç kadın az (Y). Okul ve lojman koşullarını önceden sor.",
+   "cevap": "İlçe merkezinde ev için ilan bulunamadı; okul müdürü ve diğer öğretmenlerden yardım iste. Erzurum'dan her gün gitmek (~95 km) kışın gerçekçi değil. Köy okuluna servis olup olmadığını sor.",
+   "senaryo": [
+    "İlçe merkezinde küçük bir ev tuttum.",
+    "Köydeki okula servis/minibüsle gidiyorum.",
+    "Kar ve tipide okul tatil, yol kapalı.",
+    "Ayda birkaç kez Erzurum'a gidiyorum."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Kira verisi yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     1,
+     "Çok sınırlı"
+    ],
+    [
+     2,
+     "Erzurum'a minibüs"
+    ],
+    [
+     1,
+     "Çok sert kış"
+    ],
+    [
+     2,
+     "Küçük, kapalı yapı (Y)"
+    ],
+    [
+     2,
+     "Köy okulları"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "ÇAT",
+   "ad": "Çat",
+   "lat": 39.61,
+   "lon": 40.98,
+   "km": "~85",
+   "nufus": "14.015 (2025)",
+   "puanim": "2/5",
+   "yapi": "Küçük yayla ilçesi; hayvancılık.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Çat Devlet Hastanesi (küçük)"
+    ],
+    [
+     "Eczane/market",
+     "ilçe merkezinde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "İlçede sosyal imkân sınırlı; AVM, sinema, kayak için Erzurum.",
+   "kira1": "İlan yok (Ara 2026)",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor; ilan yok.",
+   "mahalle": "İlçe merkezi; ev okul ve öğretmenler aracılığıyla bulunuyor (Y).",
+   "ulasim": "Erzurum–Çat minibüsü; tarife yok.",
+   "kis": "Çok soğuk ve karlı.",
+   "okul": "7 kadro: 4'ü 3/6, 3'ü 3/5 → köy okulları.",
+   "kadin": "Küçük ilçe; tek yaşayan genç kadın az (Y). Okul ve lojman koşullarını önceden sor.",
+   "cevap": "İlçe merkezinde ev için ilan bulunamadı; okul müdürü ve diğer öğretmenlerden yardım iste. Erzurum'dan her gün gitmek (~85 km) kışın gerçekçi değil. Köy okuluna servis olup olmadığını sor.",
+   "senaryo": [
+    "İlçe merkezinde küçük bir ev tuttum.",
+    "Köydeki okula servis/minibüsle gidiyorum.",
+    "Kar ve tipide okul tatil, yol kapalı.",
+    "Ayda birkaç kez Erzurum'a gidiyorum."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Kira verisi yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     1,
+     "Çok sınırlı"
+    ],
+    [
+     2,
+     "Erzurum'a minibüs"
+    ],
+    [
+     1,
+     "Çok sert kış"
+    ],
+    [
+     2,
+     "Küçük, kapalı yapı (Y)"
+    ],
+    [
+     2,
+     "Köy okulları"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "KARAÇOBAN",
+   "ad": "Karaçoban",
+   "lat": 39.35,
+   "lon": 42.1,
+   "km": "~150",
+   "nufus": "veri yok",
+   "puanim": "2/5",
+   "yapi": "Muş sınırında küçük ilçe; Erzurum'a uzak.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Sağlık merkezi düzeyi (Y)"
+    ],
+    [
+     "Eczane/market",
+     "ilçe merkezinde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "İlçede sosyal imkân sınırlı; AVM, sinema, kayak için Erzurum.",
+   "kira1": "İlan yok (Ara 2026)",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor; ilan yok.",
+   "mahalle": "İlçe merkezi; ev okul ve öğretmenler aracılığıyla bulunuyor (Y).",
+   "ulasim": "Erzurum'a ~2–2,5 sa (T); Muş (Malazgirt) yönü daha yakın.",
+   "kis": "Sert kış.",
+   "okul": "7 kadro: 4'ü 3/5, 3'ü 3/6 → köy okulları.",
+   "kadin": "Küçük ilçe; tek yaşayan genç kadın az (Y). Okul ve lojman koşullarını önceden sor.",
+   "cevap": "İlçe merkezinde ev için ilan bulunamadı; okul müdürü ve diğer öğretmenlerden yardım iste. Erzurum'dan her gün gitmek (~150 km) kışın gerçekçi değil. Köy okuluna servis olup olmadığını sor.",
+   "senaryo": [
+    "İlçe merkezinde küçük bir ev tuttum.",
+    "Köydeki okula servis/minibüsle gidiyorum.",
+    "Kar ve tipide okul tatil, yol kapalı.",
+    "Ayda birkaç kez Erzurum'a gidiyorum."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Kira verisi yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     1,
+     "Çok sınırlı"
+    ],
+    [
+     2,
+     "Erzurum'a minibüs"
+    ],
+    [
+     1,
+     "Çok sert kış"
+    ],
+    [
+     2,
+     "Küçük, kapalı yapı (Y)"
+    ],
+    [
+     2,
+     "Köy okulları"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "HINIS",
+   "ad": "Hınıs",
+   "lat": 39.37,
+   "lon": 41.7,
+   "km": "~120",
+   "nufus": "23.011 (2025)",
+   "puanim": "2,5/5",
+   "yapi": "Orta büyüklükte kırsal ilçe.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Hınıs Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "ilçe merkezinde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "İlçede sosyal imkân sınırlı; AVM, sinema, kayak için Erzurum.",
+   "kira1": "İlan yok (Ara 2026)",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor; ilan yok.",
+   "mahalle": "İlçe merkezi; ev okul ve öğretmenler aracılığıyla bulunuyor (Y).",
+   "ulasim": "Erzurum–Hınıs minibüs/otobüs; tarife yok.",
+   "kis": "Sert kış; köy yolları kapanabiliyor.",
+   "okul": "6 kadro: 5'i 3/6, 1'i 3/5 → köy okulları. Şubat 2026'da eğitime kar arası.",
+   "kadin": "Küçük ilçe; tek yaşayan genç kadın az (Y). Okul ve lojman koşullarını önceden sor.",
+   "cevap": "İlçe merkezinde ev için ilan bulunamadı; okul müdürü ve diğer öğretmenlerden yardım iste. Erzurum'dan her gün gitmek (~120 km) kışın gerçekçi değil. Köy okuluna servis olup olmadığını sor.",
+   "senaryo": [
+    "İlçe merkezinde küçük bir ev tuttum.",
+    "Köydeki okula servis/minibüsle gidiyorum.",
+    "Kar ve tipide okul tatil, yol kapalı.",
+    "Ayda birkaç kez Erzurum'a gidiyorum."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Kira verisi yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     1,
+     "Çok sınırlı"
+    ],
+    [
+     2,
+     "Erzurum'a minibüs"
+    ],
+    [
+     1,
+     "Çok sert kış"
+    ],
+    [
+     2,
+     "Küçük, kapalı yapı (Y)"
+    ],
+    [
+     2,
+     "Köy okulları"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "KARAYAZI",
+   "ad": "Karayazı",
+   "lat": 39.69,
+   "lon": 42.15,
+   "km": "~110",
+   "nufus": "22.570 (2025)",
+   "puanim": "2/5",
+   "yapi": "Yüksek rakımlı kırsal ilçe.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Karayazı Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "ilçe merkezinde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "İlçede sosyal imkân sınırlı; AVM, sinema, kayak için Erzurum.",
+   "kira1": "İlan yok (Ara 2026)",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor; ilan yok.",
+   "mahalle": "İlçe merkezi; ev okul ve öğretmenler aracılığıyla bulunuyor (Y).",
+   "ulasim": "Erzurum–Karayazı minibüsü; tarife yok.",
+   "kis": "Sıcaklık zaman zaman −30 °C'ye iniyor (haber).",
+   "okul": "6 kadro: 5'i 3/6, 1'i 3/5 → köy okulları. Şubat 2026'da taşımalı eğitime ara.",
+   "kadin": "Küçük ilçe; tek yaşayan genç kadın az (Y). Okul ve lojman koşullarını önceden sor.",
+   "cevap": "İlçe merkezinde ev için ilan bulunamadı; okul müdürü ve diğer öğretmenlerden yardım iste. Erzurum'dan her gün gitmek (~110 km) kışın gerçekçi değil. Köy okuluna servis olup olmadığını sor.",
+   "senaryo": [
+    "İlçe merkezinde küçük bir ev tuttum.",
+    "Köydeki okula servis/minibüsle gidiyorum.",
+    "Kar ve tipide okul tatil, yol kapalı.",
+    "Ayda birkaç kez Erzurum'a gidiyorum."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Kira verisi yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     1,
+     "Çok sınırlı"
+    ],
+    [
+     2,
+     "Erzurum'a minibüs"
+    ],
+    [
+     1,
+     "Çok sert kış"
+    ],
+    [
+     2,
+     "Küçük, kapalı yapı (Y)"
+    ],
+    [
+     2,
+     "Köy okulları"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "PASİNLER",
+   "ad": "Pasinler",
+   "lat": 39.98,
+   "lon": 41.68,
+   "km": "~40",
+   "nufus": "veri yok",
+   "puanim": "3,5/5",
+   "yapi": "Erzurum'a yakın, ana yol ve demiryolu üstünde ilçe; kaplıcaları var.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Pasinler Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "ilçe merkezinde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "İlçede sosyal imkân sınırlı; AVM, sinema, kayak için Erzurum. Pasinler kaplıcaları.",
+   "kira1": "İlan yok (Ara 2026)",
+   "kira2": "İlan yok",
+   "ev_bulma": "Erzurum'da kolay; ilçede zor.",
+   "mahalle": "Erzurum merkez (Yakutiye/Palandöken), ilçe yoluna yakın semt (Y).",
+   "ulasim": "Erzurum–Pasinler minibüsü sık (Y); tren hattı üstünde.",
+   "kis": "Soğuk; ana yol genelde açık (Y).",
+   "okul": "6 kadro: 2'si 3/4 (ilçe merkezi), 4'ü 3/5 (köy).",
+   "kadin": "Erzurum merkezde oturup gidip gelmek mümkün; ilçede tek yaşamak zor (Y).",
+   "cevap": "Erzurum merkezde 1+1 için ~13–17 bin TL ayır (Palandöken ortalaması ~18,6 bin TL tüm tipler, Eki 2026). Pasinler'a ~40 km; minibüs/servisle git. Köy okuluysa servis olup olmadığını tercihten önce sor.",
+   "senaryo": [
+    "Erzurum'da oturuyorum, sabah minibüsle ilçeye gidiyorum.",
+    "Akşam şehirde AVM, kafe, spor.",
+    "Kışın tipi olan günlerde yol kapanabiliyor.",
+    "Zorluk: soğuk ve yol."
+   ],
+   "degerlendirme": [
+    [
+     3,
+     "Erzurum kirası"
+    ],
+    [
+     4,
+     "Erzurum'da kolay"
+    ],
+    [
+     4,
+     "Şehir yakın"
+    ],
+    [
+     3,
+     "Minibüs, ana yol"
+    ],
+    [
+     1,
+     "Çok soğuk"
+    ],
+    [
+     3,
+     "Şehirde yaşam"
+    ],
+    [
+     2,
+     "Köy okulları"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    44
+   ]
+  },
+  {
+   "excel": "KÖPRÜKÖY",
+   "ad": "Köprüköy",
+   "lat": 39.97,
+   "lon": 41.87,
+   "km": "~60",
+   "nufus": "veri yok",
+   "puanim": "3/5",
+   "yapi": "Ana yol üstünde küçük ilçe.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Sağlık merkezi düzeyi (Y)"
+    ],
+    [
+     "Eczane/market",
+     "ilçe merkezinde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "İlçede sosyal imkân sınırlı; AVM, sinema, kayak için Erzurum.",
+   "kira1": "İlan yok (Ara 2026)",
+   "kira2": "İlan yok",
+   "ev_bulma": "Erzurum'da kolay; ilçede zor.",
+   "mahalle": "Erzurum merkez (Yakutiye/Palandöken), ilçe yoluna yakın semt (Y).",
+   "ulasim": "Erzurum–Horasan yolu; minibüs.",
+   "kis": "Soğuk.",
+   "okul": "4 kadro, hepsi 3/5 → köy okulları.",
+   "kadin": "Erzurum merkezde oturup gidip gelmek mümkün; ilçede tek yaşamak zor (Y).",
+   "cevap": "Erzurum merkezde 1+1 için ~13–17 bin TL ayır (Palandöken ortalaması ~18,6 bin TL tüm tipler, Eki 2026). Köprüköy'a ~60 km; minibüs/servisle git. Köy okuluysa servis olup olmadığını tercihten önce sor.",
+   "senaryo": [
+    "Erzurum'da oturuyorum, sabah minibüsle ilçeye gidiyorum.",
+    "Akşam şehirde AVM, kafe, spor.",
+    "Kışın tipi olan günlerde yol kapanabiliyor.",
+    "Zorluk: soğuk ve yol."
+   ],
+   "degerlendirme": [
+    [
+     3,
+     "Erzurum kirası"
+    ],
+    [
+     4,
+     "Erzurum'da kolay"
+    ],
+    [
+     4,
+     "Şehir yakın"
+    ],
+    [
+     3,
+     "Minibüs, ana yol"
+    ],
+    [
+     1,
+     "Çok soğuk"
+    ],
+    [
+     3,
+     "Şehirde yaşam"
+    ],
+    [
+     2,
+     "Köy okulları"
+    ]
+   ],
+   "etiket_gercek": [
+    8,
+    -9
+   ]
+  },
+  {
+   "excel": "AŞKALE",
+   "ad": "Aşkale",
+   "lat": 39.92,
+   "lon": 40.69,
+   "km": "~50",
+   "nufus": "veri yok",
+   "puanim": "3/5",
+   "yapi": "Erzincan yolu üstünde ilçe.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Aşkale Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "ilçe merkezinde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "İlçede sosyal imkân sınırlı; AVM, sinema, kayak için Erzurum.",
+   "kira1": "İlan yok (Ara 2026)",
+   "kira2": "İlan yok",
+   "ev_bulma": "Erzurum'da kolay; ilçede zor.",
+   "mahalle": "Erzurum merkez (Yakutiye/Palandöken), ilçe yoluna yakın semt (Y).",
+   "ulasim": "Erzurum–Aşkale minibüsü; Erzincan otobüsleri yoldan geçer.",
+   "kis": "Soğuk, karlı.",
+   "okul": "3 kadro: 2'si 3/5, 1'i 3/4. Şubat 2026'da kırsalda taşımalı eğitime ara.",
+   "kadin": "Erzurum merkezde oturup gidip gelmek mümkün; ilçede tek yaşamak zor (Y).",
+   "cevap": "Erzurum merkezde 1+1 için ~13–17 bin TL ayır (Palandöken ortalaması ~18,6 bin TL tüm tipler, Eki 2026). Aşkale'a ~50 km; minibüs/servisle git. Köy okuluysa servis olup olmadığını tercihten önce sor.",
+   "senaryo": [
+    "Erzurum'da oturuyorum, sabah minibüsle ilçeye gidiyorum.",
+    "Akşam şehirde AVM, kafe, spor.",
+    "Kışın tipi olan günlerde yol kapanabiliyor.",
+    "Zorluk: soğuk ve yol."
+   ],
+   "degerlendirme": [
+    [
+     3,
+     "Erzurum kirası"
+    ],
+    [
+     4,
+     "Erzurum'da kolay"
+    ],
+    [
+     4,
+     "Şehir yakın"
+    ],
+    [
+     3,
+     "Minibüs, ana yol"
+    ],
+    [
+     1,
+     "Çok soğuk"
+    ],
+    [
+     3,
+     "Şehirde yaşam"
+    ],
+    [
+     2,
+     "Köy okulları"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "HORASAN",
+   "ad": "Horasan",
+   "lat": 40.04,
+   "lon": 42.17,
+   "km": "~80",
+   "nufus": "veri yok",
+   "puanim": "3/5",
+   "yapi": "Kars ve Ağrı yollarının ayrımında ilçe; tren istasyonu var.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Horasan Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "ilçe merkezinde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "İlçede sosyal imkân sınırlı; AVM, sinema, kayak için Erzurum.",
+   "kira1": "İlan yok (Ara 2026)",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor; ilan yok.",
+   "mahalle": "İlçe merkezi; ev okul ve öğretmenler aracılığıyla bulunuyor (Y).",
+   "ulasim": "Erzurum'a minibüs/otobüs; Doğu Ekspresi hattında.",
+   "kis": "Soğuk.",
+   "okul": "2 kadro: 1'i 3/4, 1'i 3/6.",
+   "kadin": "Küçük ilçe; tek yaşayan genç kadın az (Y). Okul ve lojman koşullarını önceden sor.",
+   "cevap": "İlçe merkezinde ev için ilan bulunamadı; okul müdürü ve diğer öğretmenlerden yardım iste. Erzurum'dan her gün gitmek (~80 km) kışın gerçekçi değil. Köy okuluna servis olup olmadığını sor.",
+   "senaryo": [
+    "İlçe merkezinde küçük bir ev tuttum.",
+    "Köydeki okula servis/minibüsle gidiyorum.",
+    "Kar ve tipide okul tatil, yol kapalı.",
+    "Ayda birkaç kez Erzurum'a gidiyorum."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Kira verisi yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     1,
+     "Çok sınırlı"
+    ],
+    [
+     2,
+     "Erzurum'a minibüs"
+    ],
+    [
+     1,
+     "Çok sert kış"
+    ],
+    [
+     2,
+     "Küçük, kapalı yapı (Y)"
+    ],
+    [
+     2,
+     "Köy okulları"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "NARMAN",
+   "ad": "Narman",
+   "lat": 40.35,
+   "lon": 41.87,
+   "km": "~95",
+   "nufus": "veri yok",
+   "puanim": "3/5",
+   "yapi": "Kuzeyde küçük ilçe; peri bacaları.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Narman Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "ilçe merkezinde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "İlçede sosyal imkân sınırlı; AVM, sinema, kayak için Erzurum.",
+   "kira1": "İlan yok (Ara 2026)",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor; ilan yok.",
+   "mahalle": "İlçe merkezi; ev okul ve öğretmenler aracılığıyla bulunuyor (Y).",
+   "ulasim": "Erzurum–Narman minibüsü.",
+   "kis": "Soğuk, karlı.",
+   "okul": "1 kadro, 3/4 (ilçe merkezi). Şubat 2026'da taşımalı eğitime ara.",
+   "kadin": "Küçük ilçe; tek yaşayan genç kadın az (Y). Okul ve lojman koşullarını önceden sor.",
+   "cevap": "İlçe merkezinde ev için ilan bulunamadı; okul müdürü ve diğer öğretmenlerden yardım iste. Erzurum'dan her gün gitmek (~95 km) kışın gerçekçi değil. Köy okuluna servis olup olmadığını sor.",
+   "senaryo": [
+    "İlçe merkezinde küçük bir ev tuttum.",
+    "Köydeki okula servis/minibüsle gidiyorum.",
+    "Kar ve tipide okul tatil, yol kapalı.",
+    "Ayda birkaç kez Erzurum'a gidiyorum."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Kira verisi yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     1,
+     "Çok sınırlı"
+    ],
+    [
+     2,
+     "Erzurum'a minibüs"
+    ],
+    [
+     1,
+     "Çok sert kış"
+    ],
+    [
+     2,
+     "Küçük, kapalı yapı (Y)"
+    ],
+    [
+     2,
+     "Köy okulları"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  }
+ ],
+ "kaynaklar": [
+  {
+   "metin": "Nüfus 2025 (Yeni Şafak, TÜİK)",
+   "url": "https://www.yenisafak.com/erzurumun-nufusu-kac-oldu-2025-erzurum-ilceleri-nufus-bilgileri-h-4795772"
+  },
+  {
+   "metin": "MGM Erzurum istatistikleri",
+   "url": "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=ERZURUM"
+  },
+  {
+   "metin": "MGM 2026 erken iklim değerlendirmesi (−33,1 °C)",
+   "url": "https://www.mgm.gov.tr/FILES/iklim/yillikiklim/2026-iklim-raporu.pdf"
+  },
+  {
+   "metin": "Kira: emlakjet Erzurum (Haz 2026)",
+   "url": "https://www.emlakjet.com/emlak-piyasasi/kiralik-konut/erzurum"
+  },
+  {
+   "metin": "Kira: emlakjet Palandöken (Eki 2026)",
+   "url": "https://www.emlakjet.com/kiralik-konut/erzurum-palandoken"
+  },
+  {
+   "metin": "Erzurum–Sivas otobüs (obilet)",
+   "url": "https://www.obilet.com/otobus-bileti/sivas-erzurum"
+  },
+  {
+   "metin": "Erzurum–Sivas tren (e-yaşamrehberi, Haz 2026)",
+   "url": "https://e-yasamrehberi.com/tren-saatleri/bolgesel-trenler/erzurum-sivas-tren-saatleri.html"
+  },
+  {
+   "metin": "Erzurum–Van otobüs (obilet)",
+   "url": "https://www.obilet.com/otobus-bileti/erzurum-van"
+  },
+  {
+   "metin": "Eğitime kar arası (CNN Türk, Şub 2026)",
+   "url": "https://www.cnnturk.com/turkiye/erzurumda-bazi-ilce-ve-kirsal-mahallerde-egitime-bir-gun-ara-verildi"
+  },
+  {
+   "metin": "Tekman'da 5 m kar (İstiklal)",
+   "url": "https://www.istiklal.com.tr/hayatin-icinden/tekmanda-kar-kalinligi-5-metreyi-buldu-1083713h"
+  },
+  {
+   "metin": "Kadın güvenliği röportajı (bianet)",
+   "url": "https://bianet.org/haber/ne-kampuste-ne-disarida-guvendeyiz-160550"
+  },
+  {
+   "metin": "Kadına şiddetle mücadele il eylem planı 2026–2030",
+   "url": "https://www.aile.tr/media/313166/kadina-yonelik-siddetle-mucadele-erzurum-il-eylem-plani-2026-2030.pdf"
+  }
+ ]
+}
