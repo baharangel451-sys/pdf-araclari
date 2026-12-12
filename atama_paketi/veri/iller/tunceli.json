@@ -1,0 +1,343 @@
+{
+ "excel_il": "TUNCELİ",
+ "baslik": "Tunceli",
+ "renk": "#15803d",
+ "alt_baslik": "tamamı 3. hizmet bölgesi (3/6)",
+ "van_km": 520,
+ "sivas_km": 380,
+ "il_merkezi": {
+  "ad": "Tunceli merkez",
+  "lat": 39.11,
+  "lon": 39.55
+ },
+ "harita_noktalari": [
+  {
+   "ad": "Elazığ ~70 km",
+   "lat": 38.68,
+   "lon": 39.22
+  }
+ ],
+ "kisaca": "Sadece 1 kadro: Çemişgezek (3/6, köy). Küçük ve sakin bir ilçe; ilan yok. Tunceli'de kira için resmî ortalama yok (TCMB yayımlamıyor); merkez m² kira ~240 TL (2026). Sivas ~380 km (T), Van ~520 km (T).",
+ "kunye": [
+  [
+   "Şehir tipi",
+   "Büyükşehir değil · 8 ilçe; Türkiye'nin en az nüfuslu illerinden"
+  ],
+  [
+   "Nüfus",
+   "2025 TÜİK değeri bulunamadı"
+  ],
+  [
+   "Havalimanı",
+   "Yok; Elazığ yakın (Y)"
+  ],
+  [
+   "Tren",
+   "Yok"
+  ],
+  [
+   "Van / Sivas",
+   "~520 km (T) · ~380 km (T)"
+  ]
+ ],
+ "demografi": [
+  [
+   "Nüfus",
+   "2025 değeri bulunamadı",
+   "K"
+  ],
+  [
+   "Yapı",
+   "Türkçe, Zazaca ve Kürtçe konuşan aileler (Y)",
+   "Y"
+  ],
+  [
+   "Üniversite",
+   "Munzur Üniversitesi",
+   "K"
+  ]
+ ],
+ "ekonomi": [
+  [
+   "Geçim",
+   "Kamu, üniversite, hayvancılık",
+   "Y"
+  ],
+  [
+   "Kira",
+   "TCMB 2026/3. çeyrekte Tunceli için kira değeri yayımlamadı; Emlakjet m²: Merkez 240, Mazgirt 161, Pertek 148 TL",
+   "K"
+  ],
+  [
+   "Barınma",
+   "Öğrenci barınma sorunu ve yüksek kira haberleri (Ağu 2026)",
+   "K"
+  ]
+ ],
+ "kira": [],
+ "butce": [
+  [
+   "Kira (1+1)",
+   "veri yok",
+   "İlan bulunamadı"
+  ],
+  [
+   "Doğalgaz (kış)",
+   "~3–5 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "Elektrik + su",
+   "~1–1,5 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "İnternet + telefon",
+   "~1–1,5 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "Market",
+   "~10–12 bin TL",
+   "(Tahmin)"
+  ]
+ ],
+ "butce_notu": "<b>Tek başına yaşam gerçekçi mi?</b> Çemişgezek'te ilan bulunamadı; okul ve İlçe MEM'den bilgi alınmalı.",
+ "iklim": {
+  "istasyon": "Tunceli (MGM 1960–2025: yalnızca Oca/Tem/Ara ort. en düşük doğrulandı; diğer değerler ~ tahmini)",
+  "yuksek": [
+   3.0,
+   5.0,
+   10.5,
+   17.0,
+   23.0,
+   29.5,
+   34.5,
+   34.5,
+   29.5,
+   21.5,
+   12.0,
+   5.0
+  ],
+  "dusuk": [
+   -5.3,
+   -4.5,
+   -0.5,
+   5.0,
+   9.5,
+   14.0,
+   18.9,
+   18.5,
+   13.5,
+   8.0,
+   1.5,
+   -2.2
+  ],
+  "rekor": "veri yok"
+ },
+ "iklim_notlari": [
+  [
+   "Kış",
+   "Soğuk; Ocak ort. en düşük −5,3 °C",
+   "K"
+  ],
+  [
+   "Yaz",
+   "Sıcak; Temmuz ort. en düşük 18,9 °C",
+   "K"
+  ],
+  [
+   "Not",
+   "Ortalama en yüksek değerler bulunamadı; grafik tahminidir",
+   "T"
+  ]
+ ],
+ "ulasim": [
+  [
+   "İlçeler",
+   "Minibüs",
+   "Y"
+  ],
+  [
+   "Feribot",
+   "Pertek–Elazığ yönü baraj feribotu (Y)",
+   "Y"
+  ]
+ ],
+ "memleket": [
+  [
+   "Van (Suden)",
+   "~520 km (Tahmin)",
+   "~7–8 sa (Tahmin)",
+   "Doğrulanmadı",
+   "Elazığ'dan uçak/tren (Y)"
+  ],
+  [
+   "Sivas (sen)",
+   "~380 km (Tahmin)",
+   "~5–6 sa (Tahmin)",
+   "Doğrulanmadı",
+   "Elazığ veya Erzincan üzerinden"
+  ]
+ ],
+ "sosyal": [
+  [
+   "Şehir",
+   "Küçük üniversite şehri; Munzur kıyısı kafeler (Y)",
+   "Y"
+  ],
+  [
+   "Gezilecek",
+   "Munzur Vadisi Milli Parkı, Ovacık",
+   "Y"
+  ]
+ ],
+ "kultur": [
+  [
+   "Yemekler",
+   "Zerefet, kuymak, Tunceli tulum peyniri (Y)"
+  ],
+  [
+   "Toplum",
+   "Laik ve eğitimli nüfus oranı yüksek (Y)"
+  ],
+  [
+   "Dil",
+   "Türkçe, Zazaca, Kürtçe"
+  ]
+ ],
+ "kadin": [
+  [
+   "Genel",
+   "Tek yaşayan kadın öğretmen deneyimine dair doğrulanmış veri yok",
+   "K"
+  ]
+ ],
+ "olaylar": [],
+ "suc_verisi": "Kadın öğretmenlere yönelik kamuoyuna yansımış güncel bir olay bulunamadı. İlçe bazlı resmî suç istatistiği yayımlanmıyor.",
+ "riskler": [
+  [
+   "İzolasyon",
+   "Çemişgezek",
+   "Küçük ilçe, tek kadro"
+  ],
+  [
+   "Ev bulma",
+   "Çemişgezek",
+   "İlan yok"
+  ]
+ ],
+ "ogretmenlik": [
+  [
+   "Kontenjanlar",
+   "Çemişgezek 1 (3/6)",
+   "K"
+  ],
+  [
+   "Lojman",
+   "Doğrulanmış güncel bilgi yok",
+   "K"
+  ]
+ ],
+ "ozet": [
+  [
+   "1",
+   "Çemişgezek (1)",
+   "Tek seçenek; köy okulu"
+  ]
+ ],
+ "ilceler": [
+  {
+   "excel": "ÇEMİŞGEZEK",
+   "ad": "Çemişgezek",
+   "lat": 39.05,
+   "lon": 38.93,
+   "km": "~100",
+   "nufus": "veri yok",
+   "puanim": "2,5/5",
+   "yapi": "Keban Barajı kıyısında küçük ve sakin ilçe.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "İlçe hastanesi bilgisi doğrulanmadı"
+    ],
+    [
+     "Eczane/market",
+     "az"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "yok (Y)"
+    ]
+   ],
+   "sosyal": "Çok sınırlı; Elazığ'a bağlantı daha kolay olabilir (Y).",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor.",
+   "mahalle": "İlçe merkezi (Y).",
+   "ulasim": "Tunceli'ye Pertek üzerinden (feribot, Y); Elazığ'a karayolu.",
+   "kis": "Karasal; soğuk kış, sıcak yaz (Y).",
+   "okul": "1 kadro, 3/6 (köy).",
+   "kadin": "Çok küçük ilçe (Y).",
+   "cevap": "İlçede okul aracılığıyla ev ara; ilan bulunamadı. Hafta sonu Elazığ büyük şehir imkânı sunar (Y).",
+   "senaryo": [
+    "İlçede kalıyorum.",
+    "Köy okulu, servis soruyorum.",
+    "Hafta sonu Elazığ.",
+    "Zorluk: izolasyon."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Veri yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     1,
+     "Sınırlı"
+    ],
+    [
+     2,
+     "Feribot/karayolu"
+    ],
+    [
+     2,
+     "Karasal"
+    ],
+    [
+     2,
+     "Y"
+    ],
+    [
+     1,
+     "3/6"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  }
+ ],
+ "kaynaklar": [
+  {
+   "metin": "Emlakjet Tunceli kiralık",
+   "url": "https://www.emlakjet.com/kiralik-daire/tunceli"
+  },
+  {
+   "metin": "Emlakkulisi: Tunceli kiralık ev (Ağu 2026)",
+   "url": "https://emlakkulisi.com/guncel/tunceli-kiralik-ev-fiyatlari/1883903"
+  },
+  {
+   "metin": "MGM Tunceli istatistikleri",
+   "url": "https://mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?k=A&m=TUNCELI"
+  }
+ ]
+}

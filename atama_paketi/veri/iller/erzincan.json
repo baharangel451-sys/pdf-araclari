@@ -1,0 +1,485 @@
+{
+ "excel_il": "ERZİNCAN",
+ "baslik": "Erzincan",
+ "renk": "#7c2d12",
+ "alt_baslik": "2. hizmet bölgesi (2/5 ve 2/6)",
+ "van_km": 563,
+ "sivas_km": 250,
+ "il_merkezi": {
+  "ad": "Erzincan merkez",
+  "lat": 39.75,
+  "lon": 39.49
+ },
+ "havalimani": {
+  "ad": "Erzincan Havalimanı",
+  "lat": 39.71,
+  "lon": 39.53,
+  "etiket_gercek": [
+   6,
+   -14
+  ]
+ },
+ "harita_noktalari": [
+  {
+   "ad": "Sivas ~250 km",
+   "lat": 39.75,
+   "lon": 37.02
+  },
+  {
+   "ad": "Erzurum ~190 km",
+   "lat": 39.9,
+   "lon": 41.27
+  }
+ ],
+ "kisaca": "Sivas'a en yakın il (~250 km, ~3,5–4 sa otobüs; Doğu Ekspresi treni). Sadece 2 kadro, ikisi de 2. hizmet bölgesi: İliç (2/5) ve Otlukbeli (2/6). Erzincan merkezde kira ilanları 10–27 bin TL (Kas 2026). İliç'te Şubat 2024'te maden faciası yaşandı.",
+ "kunye": [
+  [
+   "Şehir tipi",
+   "Büyükşehir değil · 9 ilçe"
+  ],
+  [
+   "Nüfus",
+   "2025 TÜİK değeri bulunamadı"
+  ],
+  [
+   "Havalimanı",
+   "Erzincan Yıldırım Akbulut"
+  ],
+  [
+   "Tren",
+   "Doğu Ekspresi (Kars–Ankara), Sivas'tan geçer"
+  ],
+  [
+   "Van / Sivas",
+   "~563 km, ~9 sa · ~250 km, ~3,5–4 sa"
+  ]
+ ],
+ "demografi": [
+  [
+   "Nüfus",
+   "2025 değeri bulunamadı",
+   "K"
+  ],
+  [
+   "Yapı",
+   "Türkçe ağırlıklı; bazı köylerde Kürtçe/Zazaca (Y)",
+   "Y"
+  ],
+  [
+   "Üniversite",
+   "Erzincan Binali Yıldırım Üniversitesi",
+   "K"
+  ]
+ ],
+ "ekonomi": [
+  [
+   "Geçim",
+   "Tarım, kamu, üniversite, madencilik",
+   "Y"
+  ],
+  [
+   "Kira (ortalama ilan)",
+   "Merkez daire ort. 18.601 TL; 42 ilan 10.000–27.000 TL (6 Kas 2026)",
+   "K"
+  ],
+  [
+   "İlçeler",
+   "İliç ve Otlukbeli'de ilan yok",
+   "K"
+  ]
+ ],
+ "kira": [
+  {
+   "ad": "Merkez (ilan)",
+   "min": 10,
+   "max": 27
+  }
+ ],
+ "butce": [
+  [
+   "Kira (1+1, merkez)",
+   "~10–15 bin TL",
+   "İlan aralığının alt kısmı (Kas 2026, Tahmin)"
+  ],
+  [
+   "Doğalgaz (kış)",
+   "~4–6 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "Elektrik + su",
+   "~1–1,5 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "İnternet + telefon",
+   "~1–1,5 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "Market",
+   "~10–12 bin TL",
+   "(Tahmin)"
+  ]
+ ],
+ "butce_notu": "<b>Tek başına yaşam gerçekçi mi?</b> Erzincan merkezde evet; kadrolu iki ilçede ilan bulunamadı.",
+ "iklim": {
+  "istasyon": "Erzincan (MGM 1981–2010: Oca/Tem/Ağu; diğer aylar ~)",
+  "yuksek": [
+   2.8,
+   5.0,
+   11.0,
+   18.0,
+   23.0,
+   28.5,
+   32.4,
+   33.0,
+   28.5,
+   20.5,
+   11.5,
+   4.5
+  ],
+  "dusuk": [
+   -5.7,
+   -4.3,
+   0.0,
+   5.0,
+   9.0,
+   13.0,
+   16.7,
+   16.8,
+   12.5,
+   7.0,
+   1.0,
+   -3.5
+  ],
+  "rekor": "rekor: 40,5 °C / −31,2 °C"
+ },
+ "iklim_notlari": [
+  [
+   "Kış",
+   "Soğuk; Ocak ort. en düşük −5,7 °C",
+   "K"
+  ],
+  [
+   "Yaz",
+   "Sıcak; Ağustos ort. en yüksek 33 °C",
+   "K"
+  ],
+  [
+   "Etkisi",
+   "Otlukbeli daha yüksek ve karlı (Y)",
+   "Y"
+  ]
+ ],
+ "ulasim": [
+  [
+   "Şehir içi",
+   "Belediye otobüsü, dolmuş",
+   "Y"
+  ],
+  [
+   "Havalimanı",
+   "Erzincan Yıldırım Akbulut",
+   "K"
+  ],
+  [
+   "Tren",
+   "Doğu Ekspresi",
+   "K"
+  ],
+  [
+   "İlçeler",
+   "Otobüs/minibüs",
+   "Y"
+  ]
+ ],
+ "memleket": [
+  [
+   "Van (Suden)",
+   "~563 km",
+   "~8 sa (Tahmin)",
+   "~9–9,5 sa · 1.200–1.300 TL (Kas 2026)",
+   "Doğrudan uçuş doğrulanmadı"
+  ],
+  [
+   "Sivas (sen)",
+   "~250 km",
+   "~3 sa (Tahmin)",
+   "3,5–4 sa · ~600 TL (2026)",
+   "Tren: Doğu Ekspresi"
+  ]
+ ],
+ "sosyal": [
+  [
+   "Şehir",
+   "Üniversite şehri; kafeler, AVM (Y)",
+   "Y"
+  ],
+  [
+   "Gezilecek",
+   "Kemaliye, Girlevik Şelalesi, Ergan Dağı kayak",
+   "Y"
+  ]
+ ],
+ "kultur": [
+  [
+   "Yemekler",
+   "Tulum peyniri, Erzincan dut pekmezi, kesme çorbası"
+  ],
+  [
+   "Toplum",
+   "Sakin, orta ölçekli şehir"
+  ],
+  [
+   "Dil",
+   "Türkçe; bazı köylerde Kürtçe/Zazaca"
+  ]
+ ],
+ "kadin": [
+  [
+   "Merkez",
+   "Üniversite şehri; tek yaşayan kadın memur ve öğrenci var (Y)",
+   "Y"
+  ],
+  [
+   "İlçeler",
+   "Çok küçük yerleşimler (Y)",
+   "Y"
+  ]
+ ],
+ "olaylar": [
+  {
+   "tarih": "13 Şubat 2024",
+   "yer": "İliç (Çöpler altın madeni)",
+   "ozet": "Liç yığınında toprak kayması; 9 işçi hayatını kaybetti. Mayıs 2024'te aynı sahada ikinci kayma (can kaybı yok). Bilirkişi raporu ve iddianame hazırlandı.",
+   "kaynak": "NTV, Medyascope"
+  }
+ ],
+ "suc_verisi": "Kadın öğretmenlere yönelik kamuoyuna yansımış güncel bir olay bulunamadı. İlçe bazlı resmî suç istatistiği yayımlanmıyor.",
+ "riskler": [
+  [
+   "Çevre",
+   "İliç",
+   "Maden sahası; güncel çevre durumu resmî kaynaklardan izlenmeli"
+  ],
+  [
+   "İzolasyon",
+   "Otlukbeli",
+   "Çok küçük ilçe"
+  ]
+ ],
+ "ogretmenlik": [
+  [
+   "Kontenjanlar",
+   "İliç 1 (2/5), Otlukbeli 1 (2/6)",
+   "K"
+  ],
+  [
+   "Lojman",
+   "Doğrulanmış güncel bilgi yok",
+   "K"
+  ]
+ ],
+ "ozet": [
+  [
+   "1",
+   "İliç (1)",
+   "Sivas'a yakın, 2/5"
+  ],
+  [
+   "2",
+   "Otlukbeli (1)",
+   "Küçük, soğuk"
+  ]
+ ],
+ "ilceler": [
+  {
+   "excel": "İLİÇ",
+   "ad": "İliç",
+   "lat": 39.53,
+   "lon": 38.47,
+   "km": "~115",
+   "nufus": "veri yok",
+   "puanim": "2,5/5",
+   "yapi": "Fırat vadisinde küçük ilçe; Çöpler altın madeni burada.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "İlçe hastanesi bilgisi doğrulanmadı"
+    ],
+    [
+     "Eczane/market",
+     "az"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "yok (Y)"
+    ]
+   ],
+   "sosyal": "Çok sınırlı; Erzincan ~1,5–2 sa (T).",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor.",
+   "mahalle": "İlçe merkezi (Y).",
+   "ulasim": "Erzincan ve Sivas yönüne otobüs; ilçede tren durağı var (Y).",
+   "kis": "Vadi; Erzincan'a göre ılıman (Y).",
+   "okul": "1 kadro, 2/5 (2. hizmet bölgesi).",
+   "kadin": "Küçük ilçe (Y).",
+   "cevap": "İlçe merkezinde okul aracılığıyla ev ara; ilan bulunamadı. Sivas'a görece yakın (~200 km, Tahmin).",
+   "senaryo": [
+    "İlçede oturuyorum.",
+    "Okula yürüyerek/servisle.",
+    "Hafta sonu Sivas'a (sana yakın).",
+    "Zorluk: çok küçük yer."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Veri yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     1,
+     "Sınırlı"
+    ],
+    [
+     3,
+     "Tren/otobüs (Y)"
+    ],
+    [
+     3,
+     "Vadi"
+    ],
+    [
+     2,
+     "Y"
+    ],
+    [
+     3,
+     "2/5"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ],
+   "sinir_ad": "Ilıç"
+  },
+  {
+   "excel": "OTLUKBELİ",
+   "ad": "Otlukbeli",
+   "lat": 40.0,
+   "lon": 40.04,
+   "km": "~70",
+   "nufus": "veri yok",
+   "puanim": "2,5/5",
+   "yapi": "İlin kuzeydoğusunda, Erzurum sınırına yakın çok küçük ilçe.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "yok (Y)"
+    ],
+    [
+     "Eczane/market",
+     "az"
+    ],
+    [
+     "Kafe",
+     "yok (Y)"
+    ],
+    [
+     "Spor salonu",
+     "yok (Y)"
+    ]
+   ],
+   "sosyal": "Çok sınırlı.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Çok zor.",
+   "mahalle": "Erzincan merkez veya Tercan (Y).",
+   "ulasim": "Minibüs (Y).",
+   "kis": "Yüksek; soğuk ve karlı kış (Y).",
+   "okul": "1 kadro, 2/6.",
+   "kadin": "Çok küçük ilçe (Y).",
+   "cevap": "Erzincan'da ev tutup gitmek uzun; okul ve İlçe MEM'den lojman/ev bilgisi iste.",
+   "senaryo": [
+    "Erzincan veya ilçede kalıyorum.",
+    "Kışın yol.",
+    "Hafta sonu Erzincan.",
+    "Zorluk: izolasyon."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Veri yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     1,
+     "Çok sınırlı"
+    ],
+    [
+     2,
+     "Minibüs"
+    ],
+    [
+     1,
+     "Soğuk"
+    ],
+    [
+     2,
+     "Y"
+    ],
+    [
+     2,
+     "2/6"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  }
+ ],
+ "kaynaklar": [
+  {
+   "metin": "Emlakjet Erzincan Merkez (Kas 2026)",
+   "url": "https://www.emlakjet.com/kiralik-daire/erzincan-merkez"
+  },
+  {
+   "metin": "Emlakjet Otlukbeli",
+   "url": "https://www.emlakjet.com/kiralik-daire/erzincan-otlukbeli"
+  },
+  {
+   "metin": "Enuygun Van–Erzincan (Kas 2026)",
+   "url": "https://www.enuygun.com/otobus-bileti/van-erzincan/"
+  },
+  {
+   "metin": "Obilet Erzincan–Sivas",
+   "url": "https://www.obilet.com/otobus-bileti/erzincan-sivas"
+  },
+  {
+   "metin": "MGM Erzincan (1981–2010)",
+   "url": "https://www.mgm.gov.tr/eng/forecast-cities.aspx?m=ERZINCAN"
+  },
+  {
+   "metin": "NTV: İliç maden faciası bilirkişi raporu",
+   "url": "https://www.ntv.com.tr/galeri/turkiye/erzincan-ilicteki-maden-faciasi-bilirkisi-raporu-tamamlandi-32-kisi-daha-kusurlu-bulundu,luMHLuGwqEalCjp3fr5oZQ"
+  },
+  {
+   "metin": "Medyascope: İliç'te ikinci kayma (27 May 2024)",
+   "url": "https://medyascope.tv/2024/05/27/ilicte-ayni-sahada-ikinci-kez-toprak-kaydi-can-kaybi-yok/"
+  }
+ ]
+}

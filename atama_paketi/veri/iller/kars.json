@@ -1,0 +1,480 @@
+{
+ "excel_il": "KARS",
+ "baslik": "Kars",
+ "renk": "#1e40af",
+ "alt_baslik": "tamamı 3. hizmet bölgesi (3/4)",
+ "van_km": 400,
+ "sivas_km": 645,
+ "il_merkezi": {
+  "ad": "Kars merkez",
+  "lat": 40.61,
+  "lon": 43.1
+ },
+ "havalimani": {
+  "ad": "Kars Harakani Havalimanı",
+  "lat": 40.56,
+  "lon": 43.12,
+  "etiket_gercek": [
+   6,
+   -14
+  ]
+ },
+ "harita_noktalari": [
+  {
+   "ad": "Iğdır ~150 km",
+   "lat": 39.92,
+   "lon": 44.04
+  },
+  {
+   "ad": "Erzurum ~205 km",
+   "lat": 39.9,
+   "lon": 41.27
+  }
+ ],
+ "ulke_etiketleri": [
+  {
+   "ad": "ERMENİSTAN",
+   "lat": 41.08,
+   "lon": 43.62
+  }
+ ],
+ "kisaca": "Çok soğuk ama düzenli bir şehir; üniversite ve tren var. Sadece 3 kadro, hepsi 3/4: Akyaka 2, Kağızman 1. Kars merkezde kira ortalaması ~13,2 bin TL (2026). Sivas'a Doğu Ekspresi ile tren bağlantısı. Van'a ~7 sa otobüs.",
+ "kunye": [
+  [
+   "Şehir tipi",
+   "Büyükşehir değil · 8 ilçe"
+  ],
+  [
+   "Nüfus",
+   "2025 TÜİK değeri bulunamadı"
+  ],
+  [
+   "Havalimanı",
+   "Kars Harakani"
+  ],
+  [
+   "Tren",
+   "Doğu Ekspresi (Kars–Ankara), Sivas'tan geçer"
+  ],
+  [
+   "Van / Sivas",
+   "~400 km (T), ~7 sa · ~645 km (T)"
+  ]
+ ],
+ "demografi": [
+  [
+   "Nüfus",
+   "2025 değeri bulunamadı",
+   "K"
+  ],
+  [
+   "Yapı",
+   "Türkçe, Kürtçe ve Azeri ağzı konuşan topluluklar (Y)",
+   "Y"
+  ],
+  [
+   "Üniversite",
+   "Kafkas Üniversitesi",
+   "K"
+  ]
+ ],
+ "ekonomi": [
+  [
+   "Geçim",
+   "Hayvancılık (peynir, bal), kamu, üniversite, turizm",
+   "Y"
+  ],
+  [
+   "Kira (ortalama ilan)",
+   "Merkez 13.195 TL; Sarıkamış 12.495 TL; il genelinde 63 ilan 8.000–27.500 TL (26 Ağu 2026)",
+   "K"
+  ],
+  [
+   "Kağızman",
+   "İlan yok",
+   "K"
+  ]
+ ],
+ "kira": [
+  {
+   "ad": "Kars (ilan)",
+   "min": 8,
+   "max": 27.5
+  }
+ ],
+ "butce": [
+  [
+   "Kira (1+1, merkez)",
+   "~9–13 bin TL",
+   "İlan aralığı (Ağu 2026)"
+  ],
+  [
+   "Doğalgaz (kış)",
+   "~5–8 bin TL",
+   "Çok uzun kış (Tahmin)"
+  ],
+  [
+   "Elektrik + su",
+   "~1–1,5 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "İnternet + telefon",
+   "~1–1,5 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "Market",
+   "~10–12 bin TL",
+   "(Tahmin)"
+  ]
+ ],
+ "butce_notu": "<b>Tek başına yaşam gerçekçi mi?</b> Kars merkezde evet; kira makul, ama kış faturası yüksek.",
+ "iklim": {
+  "istasyon": "Kars (MGM il istatistikleri)",
+  "yuksek": [
+   -4.7,
+   -2.6,
+   3.0,
+   11.5,
+   16.9,
+   21.3,
+   25.6,
+   26.5,
+   22.3,
+   15.1,
+   7.0,
+   -1.2
+  ],
+  "dusuk": [
+   -16.2,
+   -14.6,
+   -8.1,
+   -0.6,
+   3.9,
+   6.8,
+   10.0,
+   9.8,
+   5.4,
+   0.5,
+   -4.7,
+   -11.6
+  ],
+  "rekor": "rekor: 37,1 °C (Ağu)"
+ },
+ "iklim_notlari": [
+  [
+   "Kış",
+   "Çok soğuk ve uzun; Ocak ort. en düşük −16,2 °C",
+   "K"
+  ],
+  [
+   "Yaz",
+   "Serin; Ağustos ort. en yüksek 26,5 °C",
+   "K"
+  ],
+  [
+   "Etkisi",
+   "Kasım–Mart yollarda buz ve kar (Y)",
+   "Y"
+  ]
+ ],
+ "ulasim": [
+  [
+   "Şehir içi",
+   "Belediye otobüsü, dolmuş",
+   "Y"
+  ],
+  [
+   "Havalimanı",
+   "Kars Harakani",
+   "K"
+  ],
+  [
+   "Tren",
+   "Doğu Ekspresi ve Turistik Doğu Ekspresi",
+   "K"
+  ],
+  [
+   "İlçeler",
+   "Minibüs",
+   "Y"
+  ]
+ ],
+ "memleket": [
+  [
+   "Van (Suden)",
+   "~400 km (Tahmin)",
+   "~6 sa (Tahmin)",
+   "6 sa 50 dk–7 sa 15 dk · ~1.500 TL (Ağu 2026)",
+   "Uçak: doğrudan uçuş doğrulanmadı"
+  ],
+  [
+   "Sivas (sen)",
+   "~645 km (Tahmin)",
+   "~8–9 sa (Tahmin)",
+   "Doğrulanmadı",
+   "Tren: Doğu Ekspresi Kars → Sivas"
+  ]
+ ],
+ "sosyal": [
+  [
+   "Şehir",
+   "Kafeler, üniversite çevresi, sinema (Y)",
+   "Y"
+  ],
+  [
+   "Gezilecek",
+   "Ani Ören Yeri, Sarıkamış kayak, Çıldır Gölü",
+   "Y"
+  ]
+ ],
+ "kultur": [
+  [
+   "Yemekler",
+   "Kaz eti, kaşar ve gravyer peyniri, bal, hangel"
+  ],
+  [
+   "Toplum",
+   "Çok kültürlü sınır şehri"
+  ],
+  [
+   "Dil",
+   "Türkçe, Kürtçe, Azeri ağzı"
+  ]
+ ],
+ "kadin": [
+  [
+   "Merkez",
+   "Üniversite şehri; tek yaşayan kadın memur ve öğrenci var (Y)",
+   "Y"
+  ],
+  [
+   "İlçeler",
+   "Akyaka çok küçük (Y)",
+   "Y"
+  ]
+ ],
+ "olaylar": [],
+ "suc_verisi": "Aramalarda kadın öğretmenlere yönelik kamuoyuna yansımış güncel bir olay bulunamadı. İlçe bazlı resmî suç istatistiği yayımlanmıyor.",
+ "riskler": [
+  [
+   "Soğuk",
+   "Tüm il",
+   "Doğalgaz faturası, yolda buz"
+  ],
+  [
+   "Ev bulma",
+   "Akyaka, Kağızman",
+   "İlan yok"
+  ]
+ ],
+ "ogretmenlik": [
+  [
+   "Kontenjanlar",
+   "Akyaka 2, Kağızman 1; hepsi 3/4",
+   "K"
+  ],
+  [
+   "Lojman",
+   "Doğrulanmış güncel bilgi yok",
+   "K"
+  ]
+ ],
+ "ozet": [
+  [
+   "1",
+   "Akyaka (2)",
+   "Kars'tan gidip gelinebilir"
+  ],
+  [
+   "2",
+   "Kağızman (1)",
+   "Daha ılıman, ilçe merkezi"
+  ]
+ ],
+ "ilceler": [
+  {
+   "excel": "AKYAKA",
+   "ad": "Akyaka",
+   "lat": 40.8,
+   "lon": 43.62,
+   "km": "~50",
+   "nufus": "veri yok",
+   "puanim": "3/5",
+   "yapi": "Ermenistan sınırında küçük tarım ve hayvancılık ilçesi.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "İlçe hastanesi bilgisi doğrulanmadı"
+    ],
+    [
+     "Eczane/market",
+     "az"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "yok (Y)"
+    ]
+   ],
+   "sosyal": "Çok sınırlı; Kars ~45 dk (T).",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor; Kars'ta kolay.",
+   "mahalle": "Kars merkez (Y).",
+   "ulasim": "Kars–Akyaka minibüsü (Y).",
+   "kis": "Çok soğuk; Kars Ocak ort. en düşük −16,2 °C.",
+   "okul": "2 kadro, ikisi de 3/4.",
+   "kadin": "Kars'ta oturup gidip gelmek mümkün (Y).",
+   "cevap": "Kars merkezde ev tut (ort. ~13,2 bin TL, 2026) ve minibüsle git. Kışın yol ve kar durumunu hesaba kat.",
+   "senaryo": [
+    "Kars'ta oturuyorum, minibüsle Akyaka.",
+    "Kış sert.",
+    "Akşam Kars'ta.",
+    "Zorluk: soğuk."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Veri yok"
+    ],
+    [
+     3,
+     "Kars ilanları"
+    ],
+    [
+     2,
+     "Kars yakın"
+    ],
+    [
+     3,
+     "Minibüs"
+    ],
+    [
+     1,
+     "Çok soğuk"
+    ],
+    [
+     3,
+     "Y"
+    ],
+    [
+     3,
+     "3/4"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "KAĞIZMAN",
+   "ad": "Kağızman",
+   "lat": 40.16,
+   "lon": 43.16,
+   "km": "~75",
+   "nufus": "veri yok",
+   "puanim": "3/5",
+   "yapi": "Aras vadisinde, Kars'a göre alçak ve ılıman ilçe (Y).",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Kağızman Devlet Hastanesi (Y)"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "birkaç"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "Küçük ilçe imkânları.",
+   "kira1": "İlan yok (Ağu 2026)",
+   "kira2": "İlan yok",
+   "ev_bulma": "Orta (Y).",
+   "mahalle": "İlçe merkezi.",
+   "ulasim": "Kars–Kağızman otobüs/minibüs ~1–1,5 sa (T).",
+   "kis": "Kars'a göre daha ılıman (Y).",
+   "okul": "1 kadro, 3/4.",
+   "kadin": "İlçe merkezinde mümkün görünüyor (Y).",
+   "cevap": "İlçe merkezinde okul aracılığıyla ev ara; ilan bulunamadı. Iğdır ve Kars'a yakın.",
+   "senaryo": [
+    "İlçe merkezinde oturuyorum.",
+    "Okula yürüyerek/minibüsle.",
+    "Hafta sonu Kars veya Iğdır.",
+    "Zorluk: ilan yok."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Veri yok"
+    ],
+    [
+     2,
+     "İlan yok"
+    ],
+    [
+     2,
+     "Sınırlı"
+    ],
+    [
+     3,
+     "Otobüs"
+    ],
+    [
+     3,
+     "Vadi, daha ılıman"
+    ],
+    [
+     3,
+     "Y"
+    ],
+    [
+     3,
+     "3/4"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  }
+ ],
+ "kaynaklar": [
+  {
+   "metin": "Emlakjet Kars kiralık (Ağu 2026)",
+   "url": "https://www.emlakjet.com/kiralik-daire/kars"
+  },
+  {
+   "metin": "Emlakjet Kars Merkez",
+   "url": "https://www.emlakjet.com/kiralik-daire/kars-merkez"
+  },
+  {
+   "metin": "Emlakjet Kağızman",
+   "url": "https://www.emlakjet.com/kiralik-daire/kars-kagizman"
+  },
+  {
+   "metin": "Obilet Kars–Van",
+   "url": "https://www.obilet.com/otobus-bileti/kars-van"
+  },
+  {
+   "metin": "Enuygun Kars–Van (Ağu 2026)",
+   "url": "https://www.enuygun.com/otobus-bileti/kars-van/"
+  },
+  {
+   "metin": "MGM Kars istatistikleri",
+   "url": "https://mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=KARS"
+  }
+ ]
+}

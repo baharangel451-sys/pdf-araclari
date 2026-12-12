@@ -1,0 +1,379 @@
+{
+ "excel_il": "ADIYAMAN",
+ "baslik": "Adıyaman",
+ "renk": "#a16207",
+ "alt_baslik": "tamamı 3. hizmet bölgesi (3/6)",
+ "van_km": 620,
+ "sivas_km": 415,
+ "il_merkezi": {
+  "ad": "Adıyaman merkez",
+  "lat": 37.76,
+  "lon": 38.28
+ },
+ "havalimani": {
+  "ad": "Adıyaman Havalimanı",
+  "lat": 37.73,
+  "lon": 38.47,
+  "etiket_gercek": [
+   6,
+   -14
+  ]
+ },
+ "harita_noktalari": [
+  {
+   "ad": "Malatya ~175 km",
+   "lat": 38.35,
+   "lon": 38.31
+  }
+ ],
+ "kisaca": "Sadece 2 kadro: Gerger (ikisi 3/6, köy). Gerger çok küçük ve uzak bir ilçe; ilan yok. Adıyaman merkez 6 Şubat 2023 depremlerinden ağır etkilendi. Merkezde kira ortalaması ~14,8–16,4 bin TL (Ağu 2026). Sivas ~415 km (T), Van ~620 km (T).",
+ "kunye": [
+  [
+   "Şehir tipi",
+   "Büyükşehir değil · 9 ilçe"
+  ],
+  [
+   "Nüfus",
+   "2025 TÜİK değeri bulunamadı"
+  ],
+  [
+   "Havalimanı",
+   "Adıyaman Havalimanı"
+  ],
+  [
+   "Tren",
+   "Yok"
+  ],
+  [
+   "Van / Sivas",
+   "~620 km (T) · ~415 km (T)"
+  ]
+ ],
+ "demografi": [
+  [
+   "Nüfus",
+   "2025 değeri bulunamadı",
+   "K"
+  ],
+  [
+   "Gerger",
+   "Nüfus verisi bulunamadı",
+   "K"
+  ],
+  [
+   "Yapı",
+   "Türkçe ve Kürtçe konuşan öğrenciler (Y)",
+   "Y"
+  ]
+ ],
+ "ekonomi": [
+  [
+   "Geçim",
+   "Tarım, tekstil, petrol, kamu",
+   "Y"
+  ],
+  [
+   "Kira (ortalama ilan)",
+   "Merkez 14.842 TL; 71 ilan 11.000–41.000 TL (4 Ağu 2026); Besni ~11 bin, Gölbaşı ~12,9 bin TL (2026)",
+   "K"
+  ],
+  [
+   "Gerger",
+   "İlan yok",
+   "K"
+  ]
+ ],
+ "kira": [
+  {
+   "ad": "Merkez (ilan)",
+   "min": 11,
+   "max": 41
+  }
+ ],
+ "butce": [
+  [
+   "Kira (1+1, merkez)",
+   "~11–15 bin TL",
+   "İlan alt aralığı (Ağu 2026, Tahmin)"
+  ],
+  [
+   "Doğalgaz (kış)",
+   "~2–4 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "Elektrik + su",
+   "~1,5–3 bin TL",
+   "Yaz klima (Tahmin)"
+  ],
+  [
+   "İnternet + telefon",
+   "~1–1,5 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "Market",
+   "~10–12 bin TL",
+   "(Tahmin)"
+  ]
+ ],
+ "butce_notu": "<b>Tek başına yaşam gerçekçi mi?</b> Adıyaman merkezde evet; Gerger'de ilan bulunamadı, lojman sorulmalı.",
+ "iklim": {
+  "istasyon": "Adıyaman (MGM 1981–2010)",
+  "yuksek": [
+   9.2,
+   10.9,
+   15.7,
+   21.1,
+   27.4,
+   34.1,
+   38.7,
+   38.6,
+   33.6,
+   26.3,
+   17.4,
+   11.1
+  ],
+  "dusuk": [
+   1.8,
+   2.5,
+   5.9,
+   10.0,
+   14.7,
+   20.1,
+   24.1,
+   23.9,
+   19.4,
+   14.2,
+   7.6,
+   3.6
+  ],
+  "rekor": "veri yok"
+ },
+ "iklim_notlari": [
+  [
+   "Yaz",
+   "Çok sıcak; Temmuz ort. en yüksek 38,7 °C",
+   "K"
+  ],
+  [
+   "Kış",
+   "Ilıman; Ocak ort. en düşük 1,8 °C",
+   "K"
+  ],
+  [
+   "Gerger",
+   "Daha yüksek ve dağlık (Y)",
+   "Y"
+  ]
+ ],
+ "ulasim": [
+  [
+   "Şehir içi",
+   "Belediye otobüsü, dolmuş",
+   "Y"
+  ],
+  [
+   "Havalimanı",
+   "Adıyaman Havalimanı",
+   "K"
+  ],
+  [
+   "İlçeler",
+   "Minibüs",
+   "Y"
+  ]
+ ],
+ "memleket": [
+  [
+   "Van (Suden)",
+   "~620 km (Tahmin)",
+   "~9 sa (Tahmin)",
+   "Doğrulanmadı",
+   "Doğrudan uçuş doğrulanmadı"
+  ],
+  [
+   "Sivas (sen)",
+   "~415 km (Tahmin)",
+   "~6 sa (Tahmin)",
+   "Doğrulanmadı",
+   "Tren yok; Malatya üzerinden"
+  ]
+ ],
+ "sosyal": [
+  [
+   "Şehir",
+   "Deprem sonrası yeniden yapılanma; kafeler, AVM (Y)",
+   "Y"
+  ],
+  [
+   "Gezilecek",
+   "Nemrut Dağı, Cendere Köprüsü",
+   "Y"
+  ]
+ ],
+ "kultur": [
+  [
+   "Yemekler",
+   "Çiğ köfte, Besni üzümü, bulgur yemekleri"
+  ],
+  [
+   "Toplum",
+   "Muhafazakâr"
+  ],
+  [
+   "Dil",
+   "Türkçe, Kürtçe"
+  ]
+ ],
+ "kadin": [
+  [
+   "Merkez",
+   "Memur kadınların yaşadığı yeni konut alanları (Y)",
+   "Y"
+  ],
+  [
+   "Gerger",
+   "Çok küçük; akşam hayatı yok (Y)",
+   "Y"
+  ]
+ ],
+ "olaylar": [
+  {
+   "tarih": "6 Şubat 2023",
+   "yer": "Adıyaman merkez",
+   "ozet": "Kahramanmaraş merkezli depremlerde ağır yıkım; kalıcı konut yapımı sürdü.",
+   "kaynak": "Resmî açıklamalar, basın"
+  }
+ ],
+ "suc_verisi": "Kadın öğretmenlere yönelik kamuoyuna yansımış güncel bir olay bulunamadı. İlçe bazlı resmî suç istatistiği yayımlanmıyor.",
+ "riskler": [
+  [
+   "İzolasyon",
+   "Gerger",
+   "Uzak, küçük ilçe"
+  ],
+  [
+   "Ev bulma",
+   "Gerger",
+   "İlan yok"
+  ]
+ ],
+ "ogretmenlik": [
+  [
+   "Kontenjanlar",
+   "Gerger 2 (3/6)",
+   "K"
+  ],
+  [
+   "Lojman",
+   "Doğrulanmış güncel bilgi yok",
+   "K"
+  ]
+ ],
+ "ozet": [
+  [
+   "1",
+   "Gerger (2)",
+   "Tek seçenek; köy okulları"
+  ]
+ ],
+ "ilceler": [
+  {
+   "excel": "GERGER",
+   "ad": "Gerger",
+   "lat": 38.01,
+   "lon": 38.96,
+   "km": "~120",
+   "nufus": "veri yok",
+   "puanim": "2/5",
+   "yapi": "Atatürk Barajı kıyısında, dağlık ve dağınık köylü küçük ilçe.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "İlçe hastanesi bilgisi doğrulanmadı"
+    ],
+    [
+     "Eczane/market",
+     "az"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "yok (Y)"
+    ]
+   ],
+   "sosyal": "Çok sınırlı; Kahta ve Adıyaman'a bağımlı.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Çok zor.",
+   "mahalle": "İlçe merkezi (Y).",
+   "ulasim": "Adıyaman/Kahta minibüsü; yol uzun ve virajlı (Y).",
+   "kis": "Yaz sıcak; kış ilin merkezine göre sert (Y).",
+   "okul": "2 kadro, ikisi de 3/6 (köy).",
+   "kadin": "Çok küçük ilçe; tek yaşamak zor olabilir (Y).",
+   "cevap": "İlçede ilan yok. Atanırsan İlçe MEM'den lojman/ev bilgisi iste. Adıyaman'dan her gün gidip gelmek pratik değil (Y).",
+   "senaryo": [
+    "İlçede kalıyorum.",
+    "Köy okulu, servis soruyorum.",
+    "Hafta sonu Adıyaman/Malatya.",
+    "Zorluk: izolasyon."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Veri yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     1,
+     "Çok sınırlı"
+    ],
+    [
+     1,
+     "Uzak"
+    ],
+    [
+     2,
+     "Y"
+    ],
+    [
+     1,
+     "Y"
+    ],
+    [
+     1,
+     "3/6"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  }
+ ],
+ "kaynaklar": [
+  {
+   "metin": "Emlakjet Adıyaman Merkez (Ağu 2026)",
+   "url": "https://www.emlakjet.com/kiralik-daire/adiyaman-merkez"
+  },
+  {
+   "metin": "Emlakjet Gölbaşı piyasa (Haz 2026)",
+   "url": "https://www.emlakjet.com/emlak-piyasasi/kiralik-daire/adiyaman-golbasi"
+  },
+  {
+   "metin": "Emlakjet Besni",
+   "url": "https://www.emlakjet.com/kiralik-daire/adiyaman-besni"
+  },
+  {
+   "metin": "MGM Adıyaman (1981–2010)",
+   "url": "https://www.mgm.gov.tr/eng/forecast-cities.aspx?m=ADIYAMAN"
+  }
+ ]
+}

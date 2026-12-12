@@ -1,0 +1,551 @@
+{
+ "excel_il": "HAKKARİ",
+ "baslik": "Hakkari",
+ "renk": "#9f1239",
+ "alt_baslik": "tamamı 3. hizmet bölgesi",
+ "van_km": 200,
+ "sivas_km": 950,
+ "il_merkezi": {
+  "ad": "Hakkari merkez",
+  "lat": 37.58,
+  "lon": 43.74
+ },
+ "havalimani": {
+  "ad": "Yüksekova Havalimanı",
+  "lat": 37.55,
+  "lon": 44.23
+ },
+ "harita_noktalari": [
+  {
+   "ad": "Van ~200 km",
+   "lat": 38.5,
+   "lon": 43.38
+  }
+ ],
+ "ulke_etiketleri": [
+  {
+   "ad": "IRAK",
+   "lat": 37.05,
+   "lon": 43.9
+  },
+  {
+   "ad": "İRAN",
+   "lat": 37.5,
+   "lon": 44.75
+  }
+ ],
+ "kisaca": "Dağlık sınır ili; Van'a ~3 saat (Suden için yakın). 6 kadro: Derecik 4 (hepsi 3/6), Çukurca 1, Şemdinli 1. Kadrolu ilçelerde kira ilanı bulunamadı. Hakkari merkezde ortalama ~15,2 bin TL (Tem 2026). Kışlar uzun ve karlı. Sivas çok uzak.",
+ "kunye": [
+  [
+   "Şehir tipi",
+   "Büyükşehir değil · 5 ilçe"
+  ],
+  [
+   "Nüfus",
+   "275–288 bin (2023; kaynaklar farklı)"
+  ],
+  [
+   "Havalimanı",
+   "Yüksekova Selahaddin Eyyubi"
+  ],
+  [
+   "Tren",
+   "Yok"
+  ],
+  [
+   "Van / Sivas",
+   "~200 km, ~3 sa · ~950 km (T)"
+  ]
+ ],
+ "demografi": [
+  [
+   "Nüfus",
+   "2023: 287.625 veya 275.333 (citypopulation, iki sayfa); 2025 bulunamadı",
+   "K"
+  ],
+  [
+   "İlçeler",
+   "Şemdinli 44.742 · Derecik 25.907 · Çukurca 17.734 (2023)",
+   "K"
+  ],
+  [
+   "Yapı",
+   "Evde çoğunlukla Kürtçe konuşan öğrenciler (Y)",
+   "Y"
+  ]
+ ],
+ "ekonomi": [
+  [
+   "Geçim",
+   "Kamu, hayvancılık, sınır ticareti (Y)",
+   "Y"
+  ],
+  [
+   "Kira",
+   "Hakkari merkez ort. 15.219 TL (Tem 2026, son 12 ayda %20,5 düşüş); Yüksekova ilan yok",
+   "K"
+  ]
+ ],
+ "kira": [],
+ "butce": [
+  [
+   "Kira (1+1)",
+   "İlçelerde ilan yok",
+   "Merkez ort. 15,2 bin TL (Tem 2026)"
+  ],
+  [
+   "Doğalgaz/yakıt (kış)",
+   "~4–7 bin TL",
+   "Uzun kış (Tahmin)"
+  ],
+  [
+   "Elektrik + su",
+   "~1–1,5 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "İnternet + telefon",
+   "~1–1,5 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "Market",
+   "~11–13 bin TL",
+   "Uzak bölge (Tahmin)"
+  ]
+ ],
+ "butce_notu": "<b>Tek başına yaşam gerçekçi mi?</b> Kadrolu ilçelerde ilan bulunamadı; lojman/öğretmenevi durumu atanınca İlçe MEM'den sorulmalı.",
+ "iklim": {
+  "istasyon": "Hakkari (MGM 1981–2010)",
+  "yuksek": [
+   -0.5,
+   1.3,
+   7.0,
+   13.2,
+   19.6,
+   26.3,
+   31.1,
+   31.5,
+   26.7,
+   19.0,
+   10.0,
+   2.5
+  ],
+  "dusuk": [
+   -7.5,
+   -6.2,
+   -1.2,
+   4.2,
+   9.6,
+   14.7,
+   18.7,
+   18.8,
+   14.5,
+   8.3,
+   1.3,
+   -4.6
+  ],
+  "rekor": "Ocak en düşük: −23,4 °C"
+ },
+ "iklim_notlari": [
+  [
+   "Kış",
+   "Uzun, karlı; Ocak ort. en yüksek −0,5 °C",
+   "K"
+  ],
+  [
+   "Yaz",
+   "Ilık; Ağustos ort. en yüksek 31,5 °C",
+   "K"
+  ],
+  [
+   "Etkisi",
+   "Dağ yolları kışın zorlaşabilir (Y)",
+   "Y"
+  ]
+ ],
+ "ulasim": [
+  [
+   "Van bağlantısı",
+   "Günde ~39–42 otobüs; 450–500 TL; ~3 sa (Kas 2026)",
+   "K"
+  ],
+  [
+   "Havalimanı",
+   "Yüksekova",
+   "K"
+  ],
+  [
+   "İlçeler",
+   "Minibüs/otobüs",
+   "Y"
+  ]
+ ],
+ "memleket": [
+  [
+   "Van (Suden)",
+   "~200 km",
+   "~3 sa",
+   "~3 sa · 450–500 TL (Kas 2026)",
+   "Uçak: Yüksekova (Y)"
+  ],
+  [
+   "Sivas (sen)",
+   "~950 km (Tahmin)",
+   "~12–13 sa (Tahmin)",
+   "Doğrulanmadı",
+   "Van'dan uçak veya tren"
+  ]
+ ],
+ "sosyal": [
+  [
+   "Şehir",
+   "Küçük; merkezde kafeler (Y)",
+   "Y"
+  ],
+  [
+   "Gezilecek",
+   "Cilo-Sat dağları, Zap vadisi (Y)",
+   "Y"
+  ]
+ ],
+ "kultur": [
+  [
+   "Yemekler",
+   "Doğu mutfağı; otlu peynir, et yemekleri (Y)"
+  ],
+  [
+   "Toplum",
+   "Muhafazakâr, aile bağları güçlü"
+  ],
+  [
+   "Dil",
+   "Kürtçe, Türkçe"
+  ]
+ ],
+ "kadin": [
+  [
+   "Genel",
+   "Küçük yerleşimler; tek yaşayan kadın öğretmen sayısı hakkında veri yok",
+   "K"
+  ]
+ ],
+ "olaylar": [],
+ "suc_verisi": "Aramalarda kadın öğretmenlere yönelik kamuoyuna yansımış güncel bir olay bulunamadı. Bölge geçmişte güvenlik olaylarına sahne oldu; güncel durumu resmî kaynaklardan ve okul yönetiminden öğren. İlçe bazlı resmî suç istatistiği yayımlanmıyor.",
+ "riskler": [
+  [
+   "İzolasyon",
+   "Derecik",
+   "Uzak, küçük sınır ilçesi"
+  ],
+  [
+   "Kış",
+   "Tüm il",
+   "Uzun ve karlı"
+  ],
+  [
+   "Ev bulma",
+   "Tüm kadrolu ilçeler",
+   "İlan yok"
+  ]
+ ],
+ "ogretmenlik": [
+  [
+   "Kontenjanlar",
+   "Derecik 4 (3/6), Çukurca 1 (3/5), Şemdinli 1 (3/6)",
+   "K"
+  ],
+  [
+   "Lojman",
+   "Doğrulanmış güncel bilgi yok",
+   "K"
+  ]
+ ],
+ "ozet": [
+  [
+   "1",
+   "Çukurca (1)",
+   "Hakkari'ye en yakın"
+  ],
+  [
+   "2",
+   "Şemdinli (1)",
+   "Daha büyük ilçe"
+  ],
+  [
+   "3",
+   "Derecik (4)",
+   "En uzak, hepsi 3/6"
+  ]
+ ],
+ "ilceler": [
+  {
+   "excel": "DERECİK",
+   "ad": "Derecik",
+   "lat": 37.09,
+   "lon": 44.35,
+   "km": "~180",
+   "nufus": "25.907 (2023)",
+   "puanim": "2/5",
+   "yapi": "2018'de Şemdinli'den ayrılan sınır ilçesi; Irak sınırında, dağlık.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "İlçe hastanesi bilgisi doğrulanmadı"
+    ],
+    [
+     "Eczane/market",
+     "az"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "yok (Y)"
+    ]
+   ],
+   "sosyal": "Çok sınırlı; Şemdinli ve Yüksekova'ya bağımlı.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Çok zor.",
+   "mahalle": "Okul/kurum aracılığıyla ilçede ya da Şemdinli'de (Y).",
+   "ulasim": "Van–Derecik otobüsü var (firma sitesinde 800 TL, tarih belirsiz).",
+   "kis": "Dağlık; karlı ve uzun kış (Y).",
+   "okul": "4 kadro, hepsi 3/6 (köy).",
+   "kadin": "Çok küçük sınır ilçesi; tek yaşamak zor olabilir (Y).",
+   "cevap": "İlçede ilan yok; atanırsan İlçe MEM'den lojman/ev bilgisi iste. Şemdinli ~30 km (T).",
+   "senaryo": [
+    "Lojman veya okul çevresinde kalıyorum.",
+    "Kışın yol zor.",
+    "Hafta sonu Yüksekova/Van.",
+    "Zorluk: izolasyon."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Veri yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     1,
+     "Çok sınırlı"
+    ],
+    [
+     1,
+     "Uzak"
+    ],
+    [
+     1,
+     "Karlı"
+    ],
+    [
+     1,
+     "Y"
+    ],
+    [
+     1,
+     "Hepsi 3/6"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "ÇUKURCA",
+   "ad": "Çukurca",
+   "lat": 37.35,
+   "lon": 43.72,
+   "km": "~50",
+   "nufus": "17.734 (2023)",
+   "puanim": "2/5",
+   "yapi": "Irak sınırında dağlık küçük ilçe.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Çukurca Devlet Hastanesi (Y)"
+    ],
+    [
+     "Eczane/market",
+     "az"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "Çok sınırlı; Hakkari ~1 sa.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor.",
+   "mahalle": "İlçe merkezi veya Hakkari (Y).",
+   "ulasim": "Hakkari–Çukurca minibüsü (firma fiyatı 250 TL, tarih belirsiz).",
+   "kis": "Hakkari'ye göre alçak, yaz daha sıcak (Y).",
+   "okul": "1 kadro, 3/5.",
+   "kadin": "Küçük ilçe (Y).",
+   "cevap": "Okul aracılığıyla ilçede ev ara; Hakkari'den günlük gidip gelme ~1 sa (T).",
+   "senaryo": [
+    "İlçede kalıyorum.",
+    "Dar vadi.",
+    "Hafta sonu Hakkari/Van.",
+    "Zorluk: izolasyon."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Veri yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     1,
+     "Sınırlı"
+    ],
+    [
+     2,
+     "Vadi yolu"
+    ],
+    [
+     2,
+     "Y"
+    ],
+    [
+     1,
+     "Y"
+    ],
+    [
+     2,
+     "3/5"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "ŞEMDİNLİ",
+   "ad": "Şemdinli",
+   "lat": 37.3,
+   "lon": 44.51,
+   "km": "~150",
+   "nufus": "44.742 (2023)",
+   "puanim": "2/5",
+   "yapi": "İran ve Irak sınırına yakın ilçe; Yüksekova üzerinden ulaşılır.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Şemdinli Devlet Hastanesi (Y)"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "birkaç"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "Sınırlı; Yüksekova ~1 sa (T).",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor.",
+   "mahalle": "İlçe merkezi (Y).",
+   "ulasim": "Van–Şemdinli otobüsü (firma sitesinde 600 TL, tarih belirsiz).",
+   "kis": "Karlı kış (Y).",
+   "okul": "1 kadro, 3/6.",
+   "kadin": "Küçük ilçe (Y).",
+   "cevap": "İlçe merkezinde okul aracılığıyla ev ara. Yüksekova'da havalimanı var.",
+   "senaryo": [
+    "İlçede kalıyorum.",
+    "Köy okulu.",
+    "Hafta sonu Yüksekova/Van.",
+    "Zorluk: uzaklık."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Veri yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     2,
+     "Sınırlı"
+    ],
+    [
+     2,
+     "Yüksekova üzerinden"
+    ],
+    [
+     1,
+     "Karlı"
+    ],
+    [
+     1,
+     "Y"
+    ],
+    [
+     1,
+     "3/6"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  }
+ ],
+ "kaynaklar": [
+  {
+   "metin": "Emlakjet Hakkari Merkez kira (Tem 2026)",
+   "url": "https://www.emlakjet.com/emlak-piyasasi/kiralik-daire/hakkari-merkez"
+  },
+  {
+   "metin": "Emlakjet Yüksekova kiralık",
+   "url": "https://www.emlakjet.com/kiralik-daire/hakkari-yuksekova"
+  },
+  {
+   "metin": "Enuygun Hakkari–Van (Kas 2026)",
+   "url": "https://www.enuygun.com/otobus-bileti/hakkari-van/"
+  },
+  {
+   "metin": "Obilet Hakkari–Van",
+   "url": "https://www.obilet.com/otobus-bileti/hakkari-van"
+  },
+  {
+   "metin": "Best Hakkari sefer fiyatları",
+   "url": "https://www.enuygun.com/otobus-bileti/best-van-hakkari/"
+  },
+  {
+   "metin": "citypopulation Hakkari (2023)",
+   "url": "https://www.citypopulation.de/en/turkey/admin/TRB24__hakk%C3%A2ri/"
+  },
+  {
+   "metin": "Wikipedia Şemdinli District",
+   "url": "https://en.wikipedia.org/wiki/%C5%9Eemdinli_District"
+  },
+  {
+   "metin": "MGM Hakkari (1981–2010)",
+   "url": "https://www.mgm.gov.tr/eng/forecast-cities.aspx?m=HAKKARI"
+  }
+ ]
+}
