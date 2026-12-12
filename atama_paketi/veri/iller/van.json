@@ -1,289 +1,42 @@
 {
  "excel_il": "VAN",
  "baslik": "Van",
- "renk": "#1d4ed8",
- "alt_baslik": "tamamı 3. hizmet bölgesi · kadroların çoğu 3/5–3/6",
+ "renk": "#0e7490",
+ "alt_baslik": "3. hizmet bölgesi · Suden'in memleketi",
+ "van_km": 0,
+ "sivas_km": 813,
  "il_merkezi": {
   "ad": "Van merkez (İpekyolu/Tuşba)",
   "lat": 38.5,
-  "lon": 43.38
- },
- "kunye": [
-  [
-   "Nüfus",
-   "~1,1 milyon · bölgenin en büyük şehirlerinden"
-  ],
-  [
-   "Havalimanı",
-   "Van Ferit Melen · şehre ~6 km · İstanbul, Ankara, İzmir uçuşları"
-  ],
-  [
-   "Tren",
-   "Van Gölü Ekspresi Tatvan'dan kalkıyor · Van–Tatvan arası feribot/otobüs"
-  ],
-  [
-   "Yakın büyük şehir",
-   "Erzurum ~400 km · Diyarbakır ~380 km · Ağrı ~230 km"
-  ],
-  [
-   "İklim",
-   "Kış sert ve karlı · Ocak ort. en düşük −7,4 °C · göl yazı yumuşatıyor"
-  ],
-  [
-   "Ekonomi",
-   "Hayvancılık, ticaret, Yüzüncü Yıl Üniversitesi, sınır ticareti (İran)"
+  "lon": 43.38,
+  "etiket": [
+   -60,
+   12
   ]
- ],
- "ilceler": [
-  {
-   "excel": "ÖZALP",
-   "ad": "Özalp",
-   "lat": 38.66,
-   "lon": 43.99,
-   "km": "~65",
-   "puanim": "2,5/5 merkez · 2/5 köy",
-   "nufus": "~54.000",
-   "okullar": "23 okul, çoğu köy ortaokulu (16'sı 3/6)",
-   "saglik": "Devlet Hastanesi",
-   "kira": "ilan yok",
-   "arti": "Puan yüksek; Van'a 1 saat",
-   "eksi": "Kışın kar tatili sık; köy okulları dağınık",
-   "karne": [
-    3,
-    3,
-    1,
-    1,
-    1,
-    4
-   ],
-   "etiket": [
-    -30,
-    -30
-   ],
-   "km_konum": 0.63
-  },
-  {
-   "excel": "ÇALDIRAN",
-   "ad": "Çaldıran",
-   "lat": 39.14,
-   "lon": 43.91,
-   "km": "~95",
-   "puanim": "2/5",
-   "nufus": "~53.000",
-   "okullar": "20 okul, çoğu köy ortaokulu (14'ü 3/6)",
-   "saglik": "Devlet Hastanesi",
-   "kira": "ilan yok",
-   "arti": "Hizmet puanı yüksek",
-   "eksi": "Çok soğuk, yüksek rakım; yol kapanabiliyor",
-   "karne": [
-    2,
-    3,
-    1,
-    1,
-    1,
-    4
-   ],
-   "etiket": [
-    -70,
-    6
-   ]
-  },
-  {
-   "excel": "MURADİYE",
-   "ad": "Muradiye",
-   "lat": 38.99,
-   "lon": 43.76,
-   "km": "~75",
-   "puanim": "2,5/5",
-   "nufus": "~43.000",
-   "okullar": "13 okul: Anadolu Lisesi + köy ortaokulları",
-   "saglik": "Devlet Hastanesi",
-   "kira": "ilan yok",
-   "arti": "Muradiye Şelalesi; Erciş'e yakın",
-   "eksi": "Kış sert; sosyal hayat yok denecek kadar az",
-   "karne": [
-    3,
-    3,
-    1,
-    1,
-    1,
-    4
-   ],
-   "km_konum": 0.4,
-   "etiket": [
-    10,
-    -26
-   ]
-  },
-  {
-   "excel": "BAŞKALE",
-   "ad": "Başkale",
-   "lat": 38.05,
-   "lon": 44.02,
-   "km": "~115",
-   "puanim": "2/5",
-   "nufus": "~41.000",
-   "okullar": "10 okul (merkez ilkokulu + köyler, 7'si 3/6)",
-   "saglik": "Devlet Hastanesi",
-   "kira": "ilan yok",
-   "arti": "Puan yüksek",
-   "eksi": "Uzak, yüksek, çok soğuk; sınır ilçesi",
-   "karne": [
-    2,
-    3,
-    1,
-    1,
-    1,
-    4
-   ],
-   "km_konum": 0.7
-  },
-  {
-   "excel": "SARAY",
-   "ad": "Saray",
-   "lat": 38.65,
-   "lon": 44.16,
-   "km": "~75",
-   "puanim": "2/5",
-   "nufus": "veri yok",
-   "okullar": "9 köy ortaokulu",
-   "saglik": "Devlet Hastanesi",
-   "kira": "ilan yok",
-   "arti": "İran sınır kapısı yolu",
-   "eksi": "Kar ve sis nedeniyle okul tatili sık",
-   "karne": [
-    2,
-    2,
-    1,
-    1,
-    1,
-    4
-   ],
-   "km_konum": 0.3,
-   "etiket": [
-    8,
-    -4
-   ]
-  },
-  {
-   "excel": "ERCİŞ",
-   "ad": "Erciş",
-   "lat": 39.03,
-   "lon": 43.36,
-   "km": "~95",
-   "puanim": "3,5/5",
-   "nufus": "~173.000",
-   "okullar": "6 ortaokul (4'ü 3/5)",
-   "saglik": "Devlet Hastanesi",
-   "kira": "~14 bin TL (Tem 2026)",
-   "arti": "Büyük ilçe; ev, çarşı, hastane var",
-   "eksi": "Merkeze ~1,5 saat",
-   "karne": [
-    3,
-    4,
-    3,
-    4,
-    2,
-    4
-   ],
-   "etiket": [
-    -70,
-    -4
-   ]
-  },
-  {
-   "excel": "ÇATAK",
-   "ad": "Çatak",
-   "lat": 38.01,
-   "lon": 43.06,
-   "km": "~100",
-   "puanim": "2/5",
-   "nufus": "~32.500 (2023)",
-   "okullar": "5 okul (ilkokul, ortaokul)",
-   "saglik": "Devlet Hastanesi",
-   "kira": "ilan yok",
-   "arti": "Doğası güzel vadi",
-   "eksi": "Dağ yolu; kışın çığ ve yol kapanması",
-   "karne": [
-    1,
-    2,
-    1,
-    1,
-    1,
-    4
-   ],
-   "km_konum": 0.7
-  },
-  {
-   "excel": "GÜRPINAR",
-   "ad": "Gürpınar",
-   "lat": 38.33,
-   "lon": 43.41,
-   "km": "~25",
-   "puanim": "3/5",
-   "nufus": "~30.000",
-   "okullar": "4 köy ortaokulu (3/6)",
-   "saglik": "Sağlık merkezi düzeyi",
-   "kira": "ilan yok",
-   "arti": "Van'da oturup gidebilirsin; puan yüksek",
-   "eksi": "Köy okuluna servis teyit edilmeli",
-   "karne": [
-    4,
-    3,
-    3,
-    4,
-    2,
-    4
-   ],
-   "etiket": [
-    8,
-    -4
-   ],
-   "km_konum": 0.4
-  },
-  {
-   "excel": "GEVAŞ",
-   "ad": "Gevaş",
-   "lat": 38.3,
-   "lon": 43.1,
-   "km": "~40",
-   "puanim": "3/5",
-   "nufus": "~26.600",
-   "okullar": "2 köy ortaokulu (3/6)",
-   "saglik": "Devlet Hastanesi",
-   "kira": "ilan yok",
-   "arti": "Göl kıyısı; Akdamar Adası",
-   "eksi": "Çok az kadro; köy okulu",
-   "karne": [
-    4,
-    3,
-    2,
-    3,
-    2,
-    4
-   ],
-   "etiket": [
-    -75,
-    -26
-   ],
-   "km_konum": 0.63
-  }
- ],
+ },
+ "havalimani": {
+  "ad": "Ferit Melen Havalimanı",
+  "lat": 38.47,
+  "lon": 43.33,
+  "etiket_gercek": [
+   -10,
+   -12
+  ]
+ },
  "harita_noktalari": [
   {
    "ad": "Ağrı ~230 km",
-   "lat": 39.4,
-   "lon": 43.3
+   "lat": 39.72,
+   "lon": 43.05
   },
   {
    "ad": "Tatvan (tren) ~145 km",
    "lat": 38.5,
-   "lon": 42.28
-  },
-  {
-   "ad": "Kapıköy (İran)",
-   "lat": 38.45,
-   "lon": 44.4
+   "lon": 42.28,
+   "etiket": [
+    5,
+    22
+   ]
   },
   {
    "ad": "Hakkari ~200 km",
@@ -291,8 +44,172 @@
    "lon": 43.74
   }
  ],
+ "ulke_etiketleri": [
+  {
+   "ad": "İRAN",
+   "lat": 38.6,
+   "lon": 44.55
+  }
+ ],
+ "kisaca": "Suden'in memleketi. Büyükşehir; merkezde (İpekyolu, Tuşba, Edremit) ev, hastane, AVM ve kahvaltı kültürü var. Ancak 93 kadronun hepsi 3/5–3/6, yani köy okulu. Çoğu doğudaki sınır ilçelerinde (Özalp, Çaldıran, Muradiye, Başkale, Saray): küçük, kışı çok sert. Merkeze yakın Gürpınar ve Gevaş'ta Van'da oturup gidip gelmek mümkün olabilir.",
+ "kunye": [
+  [
+   "Şehir tipi",
+   "Büyükşehir (13 ilçe) · merkez: İpekyolu, Tuşba, Edremit"
+  ],
+  [
+   "Nüfus",
+   "1.132.279 (2023)"
+  ],
+  [
+   "Havalimanı",
+   "Ferit Melen, merkeze ~6 km"
+  ],
+  [
+   "Tren",
+   "Tatvan'dan Van Gölü Ekspresi; Van'dan tren feribotu yük ağırlıklı"
+  ],
+  [
+   "Sivas",
+   "~813 km · otobüs 11:45–13:30 sa"
+  ]
+ ],
+ "demografi": [
+  [
+   "Nüfus",
+   "1.132.279 (2023)",
+   "K"
+  ],
+  [
+   "Yüzölçümü / yoğunluk",
+   "19.069 km² · ~59 kişi/km² (hesap)",
+   "K"
+  ],
+  [
+   "Yaş yapısı",
+   "Genç nüfus; ortanca yaş Türkiye ortalamasının altında (kesin değer bulunamadı)",
+   "Y"
+  ],
+  [
+   "Aile yapısı",
+   "Kalabalık aileler yaygın (Y)",
+   "Y"
+  ],
+  [
+   "Dil",
+   "Evde Kürtçe yaygın; öğrencilerin bir kısmı Türkçeyi okulda öğreniyor (Y)",
+   "Y"
+  ],
+  [
+   "Şehir tipi",
+   "Büyükşehir; merkez dışı ilçeler kırsal",
+   "K"
+  ]
+ ],
+ "ekonomi": [
+  [
+   "Geçim",
+   "Ticaret, hayvancılık, kamu, sınır ticareti",
+   "K"
+  ],
+  [
+   "Kira (İpekyolu)",
+   "Ortalama ~16 bin TL, 213 TL/m², yıllık +%22,5 (Tem 2026)",
+   "K"
+  ],
+  [
+   "Kira (Tuşba)",
+   "Ortalama ~17,2 bin TL (Tem 2026)",
+   "K"
+  ],
+  [
+   "Kira (Edremit)",
+   "Ortalama ~16 bin TL, 139 TL/m² (Tem 2026)",
+   "K"
+  ],
+  [
+   "Kira (il geneli)",
+   "Ortalama ~18,3 bin TL (Ağu 2026)",
+   "K"
+  ],
+  [
+   "1+1 ilan örneği",
+   "16–17 bin TL (2026, ilçe belirsiz)",
+   "K"
+  ],
+  [
+   "Market",
+   "Türkiye ortalamasına yakın (Y)",
+   "Y"
+  ]
+ ],
+ "kira": [
+  {
+   "ad": "İpekyolu ort. (Tem 2026)",
+   "min": 15976,
+   "max": 15976
+  },
+  {
+   "ad": "Tuşba ort. (Tem 2026)",
+   "min": 17246,
+   "max": 17246
+  },
+  {
+   "ad": "Edremit ort. (Tem 2026)",
+   "min": 15967,
+   "max": 15967
+  },
+  {
+   "ad": "Erciş ort. (Tem 2026)",
+   "min": 13665,
+   "max": 14178
+  },
+  {
+   "ad": "Van geneli (Ağu 2026)",
+   "min": 18313,
+   "max": 18313
+  }
+ ],
+ "butce": [
+  [
+   "Kira (1+1, merkez)",
+   "~15–17 bin TL",
+   "Ortalamalardan (Tahmin)"
+  ],
+  [
+   "Aidat",
+   "~0–1.000 TL",
+   "(Tahmin)"
+  ],
+  [
+   "Doğalgaz (kış)",
+   "~3–6 bin TL",
+   "Uzun kış; kademeli tarife (Tahmin)"
+  ],
+  [
+   "Elektrik + su",
+   "~1–1,5 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "İnternet + telefon",
+   "~1–1,5 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "Market",
+   "~10–13 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "Ulaşım",
+   "~2–4 bin TL",
+   "İlçeye gidiş varsa (Tahmin)"
+  ]
+ ],
+ "butce_notu": "<b>Tek başına yaşam gerçekçi mi?</b> Evet, merkezde. Kira maaşın ~%20–25'i; kış doğalgaz faturası belirgin ek gider. İlçe okulları için günlük minibüs masrafı eklenir.",
  "iklim": {
-  "istasyon": "Van merkez",
+  "istasyon": "Van (MGM 1939–2025)",
   "yuksek": [
    2.1,
    2.7,
@@ -323,129 +240,934 @@
   ],
   "rekor": "rekor: −28,7 °C"
  },
- "kira": [
-  {
-   "ad": "İpekyolu (Tem 2026, ortalama)",
-   "min": 15976,
-   "max": 15976
-  },
-  {
-   "ad": "Tuşba (Tem 2026, ortalama)",
-   "min": 17246,
-   "max": 17246
-  },
-  {
-   "ad": "Erciş (Tem 2026, ortalama)",
-   "min": 13665,
-   "max": 14178
-  }
- ],
- "yasam": [
+ "iklim_notlari": [
   [
-   "Kira",
-   "İpekyolu ~16 bin · Tuşba ~17,2 bin · Erciş ~14 bin TL (Tem 2026)",
-   "Küçük ilçelerde ilan yok; ev tanıdıkla bulunuyor"
+   "Kış",
+   "Kasım–Mart soğuk; Ocak ortalama en düşük −7,4 °C, rekor −28,7 °C",
+   "K"
   ],
   [
-   "Kış faturası",
-   "Isınma Ekim–Nisan · doğalgaz şehirde var",
-   "Yalıtımlı, kombili ev seç; kömürlü sobalı evden kaçın"
+   "Yaz",
+   "Ilık ve kuru; Ağustos ort. en yüksek 28,6 °C",
+   "K"
   ],
   [
-   "Ulaşım",
-   "Şehir içi otobüs/minibüs · havalimanı şehre yakın",
-   "İlçe yolları kışın kar ve sisle kapanabiliyor"
+   "Kar",
+   "Doğu ilçelerinde (Çaldıran, Muradiye, Özalp, Saray) kar/buzlanma yüzünden okul tatilleri (2025–26)",
+   "K"
   ],
   [
-   "Sağlık",
-   "Bölge EAH, Yüzüncü Yıl Üni. Dursun Odabaş Tıp Merkezi · ilçelerde devlet hastanesi",
-   "İleri tedavi şehirde mümkün"
-  ],
-  [
-   "Sosyal hayat",
-   "AVM'ler, sinema, kafeler, sahil, kahvaltı salonları, üniversite etkinlikleri",
-   "Bölgedeki en canlı şehirlerden"
-  ],
-  [
-   "Doğa / gezi",
-   "Van Gölü · Akdamar · Van Kalesi · Muradiye Şelalesi · Erek Dağı",
-   "Göl kıyısı yazın çok keyifli"
-  ],
-  [
-   "Öğrenciler",
-   "Köylerde evde çoğunlukla Kürtçe konuşuluyor",
-   "Türkçe düzeyi düşük olabilir; görsel ve tekrar"
+   "Ulaşıma etkisi",
+   "Güzeldere ve yayla yolları kışın kapanabiliyor; Çatak'ta çığ (Oca 2026)",
+   "K"
   ]
  ],
- "guvenlik_notu": "<b>Eylül 2025 · Van:</b> Bir okulda 2 öğretmen bıçakla yaralandı; öğretmenler saldırıyı protesto etti. Eğitim Sen Van Şubesi okullardaki güvenlik açıklarına dikkat çekti. Ayrıca Muradiye, Çaldıran, Saray ve Özalp'te kar, buzlanma ve sis yüzünden okullar sık tatil ediliyor. Çatak'ta Ocak 2026'da çığ olayı yaşandı.",
+ "ulasim": [
+  [
+   "Şehir içi",
+   "Belediye otobüsü ve dolmuş",
+   "K"
+  ],
+  [
+   "Havalimanı",
+   "Ferit Melen ~6 km; İstanbul, Ankara direkt",
+   "K"
+  ],
+  [
+   "Tren",
+   "Tatvan'dan Van Gölü Ekspresi (Ankara yönü, Sivas'tan geçer)",
+   "K"
+  ],
+  [
+   "İlçelere",
+   "Minibüs; yayımlanmış tarife bulunamadı",
+   "K"
+  ]
+ ],
+ "memleket": [
+  [
+   "Van (Suden)",
+   "İl merkezi",
+   "Suden ailesinin yanında; ilçelerden ~25–115 km",
+   "İlçelerden minibüs",
+   "—"
+  ],
+  [
+   "Sivas (sen)",
+   "~813 km",
+   "~10–11 sa (Tahmin)",
+   "11:45–13:30 sa · 1.750–2.500 TL (Ağu 2026)",
+   "Tren: Tatvan'dan Van Gölü Ekspresi, toplam ~18 sa"
+  ]
+ ],
+ "sosyal": [
+  [
+   "AVM ve sinema",
+   "Van AVM, Metropol Van AVM, Aydın Periham AVM; Cineplus Yörük AVM (5 salon)",
+   "K"
+  ],
+  [
+   "Kafe ve kahvaltı",
+   "Kahvaltı salonları (25 çeşit kahvaltı) merkezde",
+   "K"
+  ],
+  [
+   "Gezilecek",
+   "Akdamar (Gevaş), Van Kalesi, Muradiye Şelalesi, göl kıyısı",
+   "K"
+  ],
+  [
+   "Spor",
+   "AVM ve özel spor salonları merkezde (Y)",
+   "Y"
+  ]
+ ],
+ "kultur": [
+  [
+   "Yemekler",
+   "Van kahvaltısı, otlu peynir, murtuğa, kavut, cacık"
+  ],
+  [
+   "Kahvaltı",
+   "Şehrin simgesi; kahvaltı salonları sosyal hayatın merkezi"
+  ],
+  [
+   "Misafirlik",
+   "Güçlü; Suden'in ailesi sosyal çevre için avantaj"
+  ],
+  [
+   "Dil",
+   "Kürtçe ve Türkçe birlikte"
+  ]
+ ],
+ "kadin": [
+  [
+   "Tek yaşayan kadın",
+   "Merkezde (İpekyolu, Edremit) öğretmen ve memur kadınlar var; ilçelerde nadir (Y)",
+   "Y"
+  ],
+  [
+   "Akşam",
+   "Merkezde AVM ve kafeler akşam açık; ilçelerde akşam sokak boşalıyor (Y)",
+   "Y"
+  ],
+  [
+   "Aile desteği",
+   "Suden için ailesi merkezde; Bahar için Suden'in çevresi destek olabilir",
+   "Y"
+  ]
+ ],
+ "olaylar": [
+  {
+   "tarih": "Eyl 2025",
+   "yer": "Van (okul)",
+   "ozet": "Bir okulda 2 öğretmen bıçakla yaralandı; Eğitim Sen Van şubesi açıklama yaptı.",
+   "kaynak": "haber7.com, rudaw.net"
+  }
+ ],
+ "suc_verisi": "İlçe bazlı resmî suç istatistiği yayımlanmıyor. Olay tekil; ilçe veya halk hakkında genelleme değildir.",
  "riskler": [
   [
    "Kış ulaşımı",
-   "Çaldıran, Başkale, Saray, Çatak",
-   "Okula yürüme mesafesinde otur ya da servisi kesinleştir"
+   "Çaldıran, Başkale, Saray, Özalp, Çatak",
+   "Kar günlerinde okul tatil; köy yolu kapanabilir"
   ],
   [
-   "Barınma",
-   "Köy okulları",
-   "İlk yıl ilçe merkezinde, öğretmenlerin oturduğu binada otur"
+   "Yalnızlık",
+   "Küçük sınır ilçeleri",
+   "Van merkezde oturma imkânını değerlendir"
   ],
   [
-   "Okul güvenliği",
-   "Şehir okulları (2025 bıçaklı saldırı)",
-   "Okul güvenlik planını ve nöbet düzenini öğren"
+   "Isınma",
+   "Tüm il",
+   "Doğalgazlı ve yalıtımlı ev seç"
+  ]
+ ],
+ "ogretmenlik": [
+  [
+   "Kontenjanlar",
+   "93 kadronun tamamı 3/5 veya 3/6 → hepsi köy ya da uzak okul; merkezde (3/4) kadro yok. 70 kadro doğudaki sınır ilçelerinde.",
+   "K"
   ],
   [
-   "Tek yaşamak (kadın)",
-   "Köyler, uzak ilçeler",
-   "Van merkez veya Erciş daha uygun; akşam yolculuğunu planla"
+   "Öğretmen sirkülasyonu",
+   "Van'da öğretmen devir hızı yüksek (YÖK tez çalışması)",
+   "K"
+  ],
+  [
+   "Okul koşulları",
+   "Bazı köylerde sınıf yetersizliği; Özalp'te taziye evi sınıf olarak kullanıldı (haber)",
+   "K"
+  ],
+  [
+   "Lojman/öğretmenevi",
+   "Doğrulanabilir güncel veri bulunamadı",
+   "K"
+  ],
+  [
+   "Dil",
+   "Kürtçe konuşan öğrenciler çok; İngilizce üçüncü dil",
+   "Y"
   ]
  ],
  "ozet": [
   [
    "1",
-   "Erciş (6) · Gürpınar (4) · Gevaş (2)",
-   "Büyük ilçe ya da merkeze yakın; yaşam rahat"
+   "Gürpınar (4) · Gevaş (2)",
+   "Van merkezde/Edremit'te oturulabilir"
   ],
   [
    "2",
-   "Özalp (23) · Muradiye (14)",
-   "Çok kadro, puan yüksek; Van'a 1 saat"
+   "Erciş (6)",
+   "Büyük ilçe, kira ~14 bin"
   ],
   [
    "3",
-   "Çaldıran (20) · Saray (9)",
-   "Puan yüksek ama kış çok zor"
+   "Muradiye (14) · Özalp (23) · Saray (9)",
+   "Van'dan gidip gelme mümkün ama kış zor"
   ],
   [
    "4",
-   "Başkale (10) · Çatak (5)",
-   "Uzak, dağlık; yol kapanması riski yüksek"
+   "Çaldıran (20) · Başkale (10) · Çatak (5)",
+   "Uzak ve çok sert kış"
   ]
  ],
- "kisaca": "Van şehri bölgenin en yaşanabilir merkezlerinden biri. Ama kadroların neredeyse hepsi köylerde ve kışı sert ilçelerde. Merkeze yakın Gürpınar, Gevaş ve büyük ilçe Erciş en rahat seçenekler.",
- "sivas": [
-  [
-   "Otobüs Van → Sivas",
-   "≈ 810 km · ≈ 12–13 saat · direkt sefer var"
-  ],
-  [
-   "Tren",
-   "Van'dan Tatvan'a geç, Van Gölü Ekspresi Sivas'tan geçiyor (toplam ~18 saat)"
-  ]
+ "ilceler": [
+  {
+   "excel": "ÖZALP",
+   "ad": "Özalp",
+   "lat": 38.66,
+   "lon": 43.99,
+   "km": "~65",
+   "nufus": "53.966 (tarihsiz, emlakjet)",
+   "puanim": "2,5/5",
+   "yapi": "İran sınırına yakın, kırsal ağırlıklı ilçe. Hayvancılık ve tarım. Köy sayısı fazla.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Özalp Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "ilçe merkezinde var"
+    ],
+    [
+     "Kafe",
+     "az, çay bahçesi ağırlıklı"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "İlçede sosyal imkân sınırlı; sinema, AVM ve kafeler için Van merkeze (~1 sa) gidilir.",
+   "kira1": "İlan yok (Ara 2026 itibarıyla bulunamadı)",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor; az ilan, çoğu kulaktan kulağa.",
+   "mahalle": "Okul ilçe merkezindeyse merkezde; köydeyse çoğu öğretmen ya ilçe merkezinde ya da Van merkezde oturup gidip geliyor (Y).",
+   "ulasim": "Van–Özalp minibüsü var; sıklık ve son sefer saati için yayımlanmış tarife bulunamadı.",
+   "kis": "Sert. Kar ve buzlanma nedeniyle okulların tatil edildiği günler var (ntv, 2025–26).",
+   "okul": "23 kadro: 16'sı 3/6, 7'si 3/5 → neredeyse tamamı köy okulu. Bazı köylerde yer darlığı (taziye evinin sınıf olarak kullanılması haberi). Lojman/servis verisi yok.",
+   "kadin": "İlçe küçük ve kapalı; tek yaşayan genç kadın az görülür (Y). Van merkezde oturmak daha rahat ama yol uzun ve kışın riskli.",
+   "cevap": "Okul ilçe merkezindeyse ilçede soru sorarak ev bul; köydeyse Van merkezde (İpekyolu/Edremit) 1+1 ~14–18 bin TL ve sabah minibüsü düşün. Kesin kira için ilan yok; okul müdürüne ve diğer öğretmenlere sor.",
+   "senaryo": [
+    "Van merkezde 1+1 tuttum, sabah erken minibüse biniyorum (~1 sa).",
+    "Kar günlerinde okul tatil olabiliyor, yol kapanabiliyor.",
+    "Akşam ve hafta sonu Suden'in ailesine/Van merkeze yakınım.",
+    "Zorluk: her gün 2 saate yakın yol ve kış."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "İlçe kira verisi yok"
+    ],
+    [
+     2,
+     "İlan çok az"
+    ],
+    [
+     2,
+     "İlçede az; Van 1 sa"
+    ],
+    [
+     2,
+     "Minibüs var, tarife yok"
+    ],
+    [
+     1,
+     "Sert kış, okul tatilleri"
+    ],
+    [
+     2,
+     "Kapalı yapı (Y)"
+    ],
+    [
+     2,
+     "Köy okulları, ulaşım"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    42
+   ]
+  },
+  {
+   "excel": "ÇALDIRAN",
+   "ad": "Çaldıran",
+   "lat": 39.14,
+   "lon": 43.91,
+   "km": "~95",
+   "nufus": "52.614 (tarihsiz, emlakjet)",
+   "puanim": "2/5",
+   "yapi": "İran sınırına yakın, yüksek rakımlı yayla ilçesi. Hayvancılık ağırlıklı.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Çaldıran Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "ilçe merkezinde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "Sosyal imkân çok sınırlı; Erciş (~46 dk) veya Van merkez (~1,5 sa) gerekir.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor; az ilan.",
+   "mahalle": "İlçe merkezi; daha geniş seçenek için Erciş (Y).",
+   "ulasim": "Çaldıran–Erciş ~46 dk, ~50 TL (rome2rio, 2026). Van'a direkt minibüs var; tarife yok.",
+   "kis": "Bölgenin en sert kışlarından biri; kar ve tipiyle okul tatilleri sık (ntv, timeturk).",
+   "okul": "20 kadro: 14'ü 3/6, 6'sı 3/5 → köy okulları. Köy yolları kışın kapanabiliyor. Lojman/servis verisi yok.",
+   "kadin": "Küçük ve kapalı ilçe; tek yaşamak zor (Y). Erciş'te oturup gidip gelmek mümkün ama kış yolu riskli.",
+   "cevap": "İlçe merkezinde ev için okul ve diğer öğretmenlerden yardım iste; ilan bulunamadı. Alternatif Erciş: 1+1 ortalama ~14 bin TL (Tem 2026), okula minibüsle ~46 dk.",
+   "senaryo": [
+    "Erciş'te ev tuttum, minibüsle Çaldıran'a gidiyorum.",
+    "Kışın tipi olunca yol kapanıyor; okul tatil.",
+    "Market ve hastane Erciş'te.",
+    "Zorluk: soğuk, yalnızlık, köy yolları."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Kira verisi yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     1,
+     "Çok sınırlı"
+    ],
+    [
+     2,
+     "Erciş'e minibüs"
+    ],
+    [
+     1,
+     "Çok sert kış"
+    ],
+    [
+     2,
+     "Kapalı yapı (Y)"
+    ],
+    [
+     2,
+     "Köy okulları"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "MURADİYE",
+   "ad": "Muradiye",
+   "lat": 38.99,
+   "lon": 43.76,
+   "km": "~75",
+   "nufus": "42.986 (tarihsiz, emlakjet)",
+   "puanim": "2,5/5",
+   "yapi": "Van–Doğubayazıt yolu üstünde ilçe. Muradiye Şelalesi ilçede.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Muradiye Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "Şelale ve göl kıyısı; ilçede sınırlı imkân. Erciş ve Van merkez ~1 sa.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor.",
+   "mahalle": "İlçe merkezi ya da Van merkez (Y).",
+   "ulasim": "Van–Muradiye ana yol üstünde minibüs; tarife bulunamadı.",
+   "kis": "Kar ve buzlanma nedeniyle okul tatilleri var (2025–26 haberleri).",
+   "okul": "14 kadro: 9'u 3/6, 5'i 3/5 → köy okulları ağırlıklı. Lojman/servis verisi yok.",
+   "kadin": "Küçük ilçe; tek yaşayan kadın öğretmen sayısı hakkında veri yok. Van merkezde oturmak seçenek (Y).",
+   "cevap": "Van merkezde (Tuşba, Muradiye yoluna yakın) 1+1 ~15–17 bin TL ayır; okul merkezdeyse ilçede ev ara. Ana yol üstünde olduğu için ulaşım köylere göre kolay.",
+   "senaryo": [
+    "Tuşba'da oturuyorum, ana yoldan minibüsle ~1 sa.",
+    "Hafta sonu Van merkezdeyim.",
+    "Kışın buzlanma var.",
+    "Zorluk: yol ve kış."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Kira verisi yok"
+    ],
+    [
+     2,
+     "İlan az"
+    ],
+    [
+     2,
+     "Sınırlı"
+    ],
+    [
+     3,
+     "Ana yol üstü"
+    ],
+    [
+     1,
+     "Sert kış"
+    ],
+    [
+     2,
+     "Veri yok, Y"
+    ],
+    [
+     3,
+     "Karışık okullar"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "BAŞKALE",
+   "ad": "Başkale",
+   "lat": 38.05,
+   "lon": 44.02,
+   "km": "~115",
+   "nufus": "41.159 (tarihsiz, emlakjet)",
+   "puanim": "2/5",
+   "yapi": "Türkiye'nin en yüksek ilçe merkezlerinden; İran sınırına yakın. Hayvancılık.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Başkale Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "çok az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "Çok sınırlı; Van merkez ~1,5–2 sa.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor.",
+   "mahalle": "İlçe merkezi (Y).",
+   "ulasim": "Van–Başkale minibüsü; Güzeldere geçidi kışta zor. Tarife bulunamadı.",
+   "kis": "Çok sert ve uzun kış; Güzeldere geçidinde kar ve tipi.",
+   "okul": "10 kadro: 7'si 3/6, 3'ü 3/5 → köy okulları. Lojman/servis verisi yok.",
+   "kadin": "Uzak ve küçük; tek yaşamak zor (Y). Her gün Van'a gidip gelmek pratik değil.",
+   "cevap": "İlçe merkezinde okul ve öğretmenler aracılığıyla ev ara; ilan yok. Van merkezden her gün gitmek (~2 sa) kışın gerçekçi değil.",
+   "senaryo": [
+    "İlçede küçük bir ev tuttum.",
+    "Kışın geçit kapanınca Van'a gidemiyorum.",
+    "Ayda birkaç kez Van merkez.",
+    "Zorluk: soğuk ve yalnızlık."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Kira verisi yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     1,
+     "Çok sınırlı"
+    ],
+    [
+     1,
+     "Uzak, geçit"
+    ],
+    [
+     1,
+     "Çok sert kış"
+    ],
+    [
+     2,
+     "Y"
+    ],
+    [
+     2,
+     "Uzak okullar"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "SARAY",
+   "ad": "Saray",
+   "lat": 38.65,
+   "lon": 44.16,
+   "km": "~75",
+   "nufus": "veri yok",
+   "puanim": "2/5",
+   "yapi": "Kapıköy sınır kapısı yolunda küçük ilçe.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Saray Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "Çok sınırlı; Van merkez ~1 sa.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor.",
+   "mahalle": "İlçe merkezi veya Van merkez (Y).",
+   "ulasim": "Van–Saray minibüsü; tarife bulunamadı.",
+   "kis": "Kar ve buzlanma nedeniyle okul tatilleri var (2025–26).",
+   "okul": "9 kadro: 5'i 3/6, 4'ü 3/5 → köy okulları. Lojman/servis verisi yok.",
+   "kadin": "Küçük ve sınır ilçesi; tek yaşamak zor (Y).",
+   "cevap": "Okul merkezdeyse ilçede soruşturarak ev bul; Van merkezde oturup minibüsle gitmek de seçenek (~1 sa, kış riskli).",
+   "senaryo": [
+    "Van'dan minibüsle gidip geliyorum.",
+    "Kar günlerinde yolda sorun.",
+    "Hafta sonu Van.",
+    "Zorluk: yol, kış."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Veri yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     1,
+     "Çok sınırlı"
+    ],
+    [
+     2,
+     "Minibüs"
+    ],
+    [
+     1,
+     "Sert kış"
+    ],
+    [
+     2,
+     "Y"
+    ],
+    [
+     2,
+     "Küçük okullar"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -12
+   ]
+  },
+  {
+   "excel": "ERCİŞ",
+   "ad": "Erciş",
+   "lat": 39.03,
+   "lon": 43.36,
+   "km": "~95",
+   "nufus": "~173 bin (tarihsiz)",
+   "puanim": "3,5/5",
+   "yapi": "Van'ın en büyük ilçesi; göl kıyısında, ticaret merkezi. 2011 depreminden sonra yeniden yapılaşma.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Erciş Şehit Rıdvan Çevik Devlet Hst."
+    ],
+    [
+     "Eczane/market",
+     "bol"
+    ],
+    [
+     "Kafe/restoran",
+     "var, sahil yolu"
+    ],
+    [
+     "Spor salonu",
+     "var (Y)"
+    ]
+   ],
+   "sosyal": "Sahil, kafeler, çarşı; sinema/AVM için Van merkez (~1,5 sa).",
+   "kira1": "Ortalama kira ~14,2 bin TL (Tem 2026, tüm tipler)",
+   "kira2": "~13,7–14,2 bin TL ortalama (2026)",
+   "ev_bulma": "Orta; ilan var.",
+   "mahalle": "Çarşıya yakın merkez mahalleler veya yeni TOKİ/konut bölgeleri (Y).",
+   "ulasim": "Van'a otobüs ~1 sa 25 dk, ~4 saatte bir (rome2rio). Çaldıran'a minibüs ~46 dk.",
+   "kis": "Soğuk ve karlı; göl kıyısı biraz daha ılıman (Y).",
+   "okul": "6 kadro: 4'ü 3/5, 2'si 3/6 → ilçe merkezinde değil, köy okulları. Merkezde oturup servis/minibüsle gidilir; servis verisi yok.",
+   "kadin": "Büyük ilçe; merkezde tek yaşayan memur/öğretmen kadınlar olduğu tahmin ediliyor (Y).",
+   "cevap": "Erciş merkezde 1+1 için ~12–15 bin TL ayır (ortalama ~14 bin, Tem 2026). Okullar köyde (3/5–3/6): servis veya minibüs olup olmadığını sor.",
+   "senaryo": [
+    "Merkezde 1+1 tuttum, köydeki okula minibüsle gidiyorum.",
+    "Akşam sahil yolunda yürüyüş, kafe.",
+    "Ayda bir Van merkeze gidiyorum.",
+    "Zorluk: kış ve sınırlı sosyal hayat."
+   ],
+   "degerlendirme": [
+    [
+     4,
+     "~14 bin TL"
+    ],
+    [
+     3,
+     "Orta"
+    ],
+    [
+     3,
+     "İlçeye göre iyi"
+    ],
+    [
+     3,
+     "Van'a düzenli otobüs"
+    ],
+    [
+     2,
+     "Soğuk kış"
+    ],
+    [
+     3,
+     "Büyük ilçe (Y)"
+    ],
+    [
+     2,
+     "Köy okulları"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "ÇATAK",
+   "ad": "Çatak",
+   "lat": 38.01,
+   "lon": 43.06,
+   "km": "~100",
+   "nufus": "32.550 (2023)",
+   "puanim": "2/5",
+   "yapi": "Dağlık, vadide küçük ilçe. Ulaşımı zor.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Çatak Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "çok az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "Doğa var, sosyal imkân yok denecek kadar az.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor.",
+   "mahalle": "İlçe merkezi (Y).",
+   "ulasim": "Van–Gevaş–Çatak yolu; minibüs var, tarife yok.",
+   "kis": "Çok karlı; Ocak 2026'da çığ olayı haberi var.",
+   "okul": "5 kadro: 3'ü 3/5, 2'si 3/6 → köy okulları; ulaşım zor.",
+   "kadin": "Uzak, küçük ilçe; tek yaşamak zor (Y).",
+   "cevap": "İlçe merkezinde okul aracılığıyla ev bul; Van'dan günlük gidiş gerçekçi değil.",
+   "senaryo": [
+    "İlçede kalıyorum.",
+    "Kışın yol kapanabiliyor.",
+    "Ayda birkaç kez Van.",
+    "Zorluk: izolasyon."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Veri yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     1,
+     "Çok az"
+    ],
+    [
+     1,
+     "Zor yol"
+    ],
+    [
+     1,
+     "Çığ riski"
+    ],
+    [
+     2,
+     "Y"
+    ],
+    [
+     2,
+     "Zor ulaşım"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "GÜRPINAR",
+   "ad": "Gürpınar",
+   "lat": 38.33,
+   "lon": 43.41,
+   "km": "~25",
+   "nufus": "29.982 (tarihsiz, emlakjet)",
+   "puanim": "3/5",
+   "yapi": "Van merkeze yakın, kırsal ilçe. Hoşap Kalesi ilçede.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Gürpınar Devlet Hastanesi (küçük)"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "Van merkezde"
+    ]
+   ],
+   "sosyal": "Van merkeze yakın olduğu için şehrin tüm imkânları kullanılabilir.",
+   "kira1": "İlçe için ilan yok · Van merkezde 1+1 ~15–17 bin TL (2026)",
+   "kira2": "Van ortalaması ~18,3 bin TL (Ağu 2026)",
+   "ev_bulma": "Van merkezde kolay.",
+   "mahalle": "Van merkez: İpekyolu veya Edremit (Gürpınar yoluna yakın) (Y).",
+   "ulasim": "Van–Gürpınar minibüsü ~30–40 dk (T).",
+   "kis": "Soğuk; kar.",
+   "okul": "4 kadro, hepsi 3/6 → uzak köy okulları. Gürpınar ilçesi geniş; okulun Van merkeze uzaklığını mutlaka öğren.",
+   "kadin": "Van merkezde oturmak mümkün; tek yaşamak için iyi seçenek.",
+   "cevap": "Van merkezde (Edremit/İpekyolu) 1+1 için ~15–17 bin TL ayır. Okul 3/6 köy okulu: Van'dan uzaklığı ve servis olup olmadığını tercihten önce sor; ilçe merkezi ~30–40 dk ama köy daha uzak olabilir.",
+   "senaryo": [
+    "Edremit'te oturuyorum, okula 35 dk.",
+    "Akşam Van'da kahvaltı salonları, AVM.",
+    "Suden'in ailesi yakında.",
+    "Zorluk: kışın yol."
+   ],
+   "degerlendirme": [
+    [
+     3,
+     "Van kirası"
+    ],
+    [
+     4,
+     "Van'da kolay"
+    ],
+    [
+     4,
+     "Van'a yakın"
+    ],
+    [
+     3,
+     "Minibüs"
+    ],
+    [
+     2,
+     "Soğuk"
+    ],
+    [
+     4,
+     "Van merkezde yaşam"
+    ],
+    [
+     2,
+     "Uzak köy okulları (3/6)"
+    ]
+   ],
+   "etiket_gercek": [
+    10,
+    0
+   ]
+  },
+  {
+   "excel": "GEVAŞ",
+   "ad": "Gevaş",
+   "lat": 38.3,
+   "lon": 43.1,
+   "km": "~40",
+   "nufus": "26.597 (tarihsiz, emlakjet)",
+   "puanim": "3,5/5",
+   "yapi": "Göl kıyısında ilçe; Akdamar Adası buradan.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Gevaş Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "göl kıyısında"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "Akdamar, göl kıyısı; Van merkez ~45 dk.",
+   "kira1": "İlan yok · Edremit ortalama ~16 bin TL (Tem 2026)",
+   "kira2": "İlan yok",
+   "ev_bulma": "Orta (Edremit'te kolay).",
+   "mahalle": "Edremit (Van merkezi ile Gevaş arasında) (Y).",
+   "ulasim": "Van–Gevaş–Tatvan yolu üstünde; minibüs sık (Y), tarife yok.",
+   "kis": "Göl kıyısı nispeten ılıman (Y).",
+   "okul": "2 kadro, ikisi de 3/6 → köy okulu.",
+   "kadin": "Edremit'te oturarak tek yaşam rahat.",
+   "cevap": "Edremit'te 1+1 için ~14–17 bin TL ayır (ortalama ~16 bin, Tem 2026); minibüsle Gevaş'a ~30 dk.",
+   "senaryo": [
+    "Edremit'te oturuyorum.",
+    "Göl kıyısında yürüyüş.",
+    "Van merkez yakın.",
+    "Zorluk: az."
+   ],
+   "degerlendirme": [
+    [
+     3,
+     "~16 bin"
+    ],
+    [
+     3,
+     "Edremit'te"
+    ],
+    [
+     3,
+     "Van'a yakın"
+    ],
+    [
+     4,
+     "Ana yol"
+    ],
+    [
+     3,
+     "Göl etkisi"
+    ],
+    [
+     4,
+     "Edremit"
+    ],
+    [
+     2,
+     "Köy okulu (3/6)"
+    ]
+   ],
+   "etiket_gercek": [
+    -6,
+    -9
+   ]
+  }
  ],
- "fotograflar": [],
  "kaynaklar": [
-  "Nüfus: emlakjet.com demografi (yıl belirtilmemiş, ~ ile) · habergazetesi.com.tr (2023) · city-facts.com (Erciş)",
-  "İklim: MGM Resmi İklim İstatistikleri — Van (1939–2025)",
-  "Kira: emlakjet.com (İpekyolu, Tuşba, Erciş — Tem 2026)",
-  "Ulaşım: obilet.com, enuygun.com, flixbus.com, rome2rio.com · mesafeler yaklaşık karayolu (~)",
-  "Kar tatilleri: ntv.com.tr, timeturk.com · Çatak çığ: haber derlemesi (Oca 2026)",
-  "Güvenlik: haber7.com (öğretmen yaralandı, 2025) · rudaw.net (Eğitim Sen Van)",
-  "Öğretmen deneyimleri: YÖK Açık Bilim (öğretmen sirkülasyonu, Van) · Marmara Üni. (Van'a sınıf öğretmeni olarak atanmak) · dha.com.tr (Özalp)"
- ],
- "havalimani": {
-  "ad": "Van Ferit Melen",
-  "lat": 38.47,
-  "lon": 43.33
- }
+  {
+   "metin": "MGM Van iklim normalleri",
+   "url": "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=VAN"
+  },
+  {
+   "metin": "İlçe nüfusları (emlakjet, tarihsiz)",
+   "url": "https://www.emlakjet.com/emlak-piyasasi/demografi/van"
+  },
+  {
+   "metin": "Kira ortalamaları (endeksa/emlakjet, Tem–Ağu 2026)",
+   "url": "https://www.endeksa.com/tr/analiz/turkiye/van/endeks/kiralik/konut"
+  },
+  {
+   "metin": "Van–Sivas otobüs",
+   "url": "https://www.obilet.com/otobus-bileti/van-sivas"
+  },
+  {
+   "metin": "Van–Erciş / Çaldıran ulaşım",
+   "url": "https://www.rome2rio.com/tr/s/Van/Erciş"
+  },
+  {
+   "metin": "Okulda öğretmenlere saldırı (Eyl 2025)",
+   "url": "https://www.haber7.com"
+  },
+  {
+   "metin": "Kar tatilleri (ntv, 2025–26)",
+   "url": "https://www.ntv.com.tr"
+  },
+  {
+   "metin": "Van'da öğretmen sirkülasyonu (YÖK Tez)",
+   "url": "https://tez.yok.gov.tr"
+  }
+ ]
 }
