@@ -1,0 +1,861 @@
+{
+ "excel_il": "MARDİN",
+ "baslik": "Mardin",
+ "renk": "#a16207",
+ "alt_baslik": "tamamı 3. hizmet bölgesi (çoğu 3/4)",
+ "van_km": 567,
+ "sivas_km": 580,
+ "il_merkezi": {
+  "ad": "Mardin (Artuklu)",
+  "lat": 37.31,
+  "lon": 40.73,
+  "etiket": [
+   -70,
+   -14
+  ]
+ },
+ "havalimani": {
+  "ad": "Mardin Havalimanı",
+  "lat": 37.22,
+  "lon": 40.64,
+  "etiket_gercek": [
+   8,
+   -4
+  ]
+ },
+ "harita_noktalari": [
+  {
+   "ad": "Midyat",
+   "lat": 37.42,
+   "lon": 41.34
+  },
+  {
+   "ad": "Diyarbakır ~95 km ✈",
+   "lat": 37.91,
+   "lon": 40.22
+  },
+  {
+   "ad": "Batman",
+   "lat": 37.88,
+   "lon": 41.13
+  }
+ ],
+ "ulke_etiketleri": [
+  {
+   "ad": "SURİYE",
+   "lat": 36.95,
+   "lon": 40.9
+  }
+ ],
+ "kisaca": "Büyükşehir; kadroların yarısı Kızıltepe'de (25) ve çoğu ilçe merkezi okulu (3/4). Kızıltepe havalimanına ve Mardin'e yakın, canlı bir ilçe ama kiralar yüksek (~20 bin TL ortalama). Yaz çok sıcak, kış ılık. Van'a 8,5–9 sa, Sivas'a 8,5–10,5 sa otobüs.",
+ "kunye": [
+  [
+   "Şehir tipi",
+   "Büyükşehir (10 ilçe) · merkez Artuklu"
+  ],
+  [
+   "Nüfus",
+   "~896 bin (emlakjet, yıl belirsiz) · 2022: 870.374"
+  ],
+  [
+   "Havalimanı",
+   "Mardin Havalimanı, Kızıltepe yakını"
+  ],
+  [
+   "Tren",
+   "Yok (yolcu)"
+  ],
+  [
+   "Van / Sivas",
+   "~567 km, 8,5–9 sa · ~580 km (T), 8,5–10,5 sa"
+  ]
+ ],
+ "demografi": [
+  [
+   "Nüfus",
+   "~896 bin (emlakjet, yıl belirsiz); 2022: 870.374",
+   "K"
+  ],
+  [
+   "Dağılım",
+   "Kızıltepe ~275 bin, ilin en kalabalığı",
+   "K"
+  ],
+  [
+   "Yaş",
+   "Genç nüfus; doğurganlık 2,23 (2025, Türkiye'nin en yükseklerinden)",
+   "K"
+  ],
+  [
+   "Dil",
+   "Kürtçe, Arapça, Türkçe; Midyat çevresinde Süryanice",
+   "Y"
+  ],
+  [
+   "Şehir tipi",
+   "Büyükşehir; Artuklu turistik, Kızıltepe ticari",
+   "K"
+  ]
+ ],
+ "ekonomi": [
+  [
+   "Geçim",
+   "Tarım (ova), ticaret, turizm, sınır ticareti",
+   "K"
+  ],
+  [
+   "Kira (Kızıltepe)",
+   "Ortalama ~20 bin TL, 103 TL/m²; ilanlar 19–27,5 bin TL (2026, 32 ilan)",
+   "K"
+  ],
+  [
+   "Kira (Artuklu)",
+   "Veri bulunamadı",
+   "K"
+  ],
+  [
+   "Küçük ilçeler",
+   "İlan yok",
+   "K"
+  ]
+ ],
+ "kira": [
+  {
+   "ad": "Kızıltepe ilanlar (2026, 32 ilan)",
+   "min": 19000,
+   "max": 27500
+  },
+  {
+   "ad": "Kızıltepe ortalama (2026)",
+   "min": 19992,
+   "max": 19992
+  },
+  {
+   "ad": "Tepebaşı 3+1 (May–Tem 2026)",
+   "min": 16000,
+   "max": 18000
+  }
+ ],
+ "butce": [
+  [
+   "Kira",
+   "~18–22 bin TL",
+   "Kızıltepe (Tahmin, ilan ortalamasından)"
+  ],
+  [
+   "Elektrik (yaz)",
+   "~2–4 bin TL",
+   "Klima (Tahmin)"
+  ],
+  [
+   "Doğalgaz (kış)",
+   "~1,5–3 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "İnternet + telefon",
+   "~1–1,5 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "Market",
+   "~10–13 bin TL",
+   "(Tahmin)"
+  ]
+ ],
+ "butce_notu": "<b>Tek başına yaşam gerçekçi mi?</b> Evet ama Kızıltepe'de kira maaşın ~%28–30'u; 1+1 ilanı az. Ev arkadaşı ya da küçük 2+1 düşünülebilir.",
+ "iklim": {
+  "istasyon": "Mardin merkez (MGM 1940–2025)",
+  "yuksek": [
+   5.9,
+   7.4,
+   11.7,
+   17.5,
+   24.0,
+   30.7,
+   35.1,
+   34.8,
+   30.2,
+   22.9,
+   14.6,
+   8.2
+  ],
+  "dusuk": [
+   0.7,
+   1.5,
+   4.7,
+   9.9,
+   15.1,
+   20.4,
+   24.6,
+   24.8,
+   20.9,
+   14.7,
+   8.2,
+   3.0
+  ],
+  "rekor": "rekor: 43,9 °C (25 Tem 2025)"
+ },
+ "iklim_notlari": [
+  [
+   "Yaz",
+   "Çok sıcak; Temmuz ort. en yüksek 35,1 °C, rekor 43,9 °C (2025). Ovada (Kızıltepe) daha sıcak (Y)",
+   "K"
+  ],
+  [
+   "Kış",
+   "Ilık; Ocak ort. en düşük 0,7 °C; kar nadir",
+   "K"
+  ],
+  [
+   "Etkisi",
+   "Klima şart; kışın ulaşım sorunu az",
+   "Y"
+  ]
+ ],
+ "ulasim": [
+  [
+   "Şehir içi",
+   "Otobüs/dolmuş",
+   "Y"
+  ],
+  [
+   "Havalimanı",
+   "Mardin Havalimanı (Kızıltepe yakını)",
+   "K"
+  ],
+  [
+   "Tren",
+   "Yolcu treni yok",
+   "K"
+  ],
+  [
+   "İlçeler",
+   "Minibüs; tarife yok",
+   "K"
+  ]
+ ],
+ "memleket": [
+  [
+   "Van (Suden)",
+   "~567 km",
+   "~7 sa (Tahmin)",
+   "8,5–9 sa · ~1.500 TL'den · günde ~1 direkt sefer (obilet)",
+   "Direkt uçuş yok"
+  ],
+  [
+   "Sivas (sen)",
+   "~580 km (Tahmin)",
+   "~7,5 sa (Tahmin)",
+   "8,5–10,5 sa · 2.100–2.200 TL (Eyl 2026)",
+   "Direkt uçuş yok"
+  ]
+ ],
+ "sosyal": [
+  [
+   "Eski şehir",
+   "Artuklu tarihî çarşı, kafe ve teraslar; turistik",
+   "K"
+  ],
+  [
+   "AVM ve sinema",
+   "Doğrulanmış güncel liste bulunamadı; yeni şehirde AVM var (Y)",
+   "Y"
+  ],
+  [
+   "Gezilecek",
+   "Midyat, Dara, Deyrulzafaran, Hasankeyf (Batman)",
+   "K"
+  ]
+ ],
+ "kultur": [
+  [
+   "Yemekler",
+   "Kaburga dolması, içli köfte, sembusek, ikbebet, kibe, Mardin kurabiyesi (kliçe)"
+  ],
+  [
+   "Kahve",
+   "Mırra"
+  ],
+  [
+   "Toplum",
+   "Çok dilli, çok kültürlü; geleneksel aile yapısı"
+  ]
+ ],
+ "kadin": [
+  [
+   "Tek yaşayan kadın",
+   "Artuklu ve Kızıltepe merkezde memur kadınlar var (Y)",
+   "Y"
+  ],
+  [
+   "Akşam",
+   "Eski şehir turistik, akşam kalabalık; ilçelerde sokak erken boşalıyor (Y)",
+   "Y"
+  ]
+ ],
+ "olaylar": [],
+ "suc_verisi": "Aramalarda kadın öğretmenlere yönelik kamuoyuna yansımış güncel bir olay bulunamadı. İlçe bazlı resmî suç istatistiği yayımlanmıyor.",
+ "riskler": [
+  [
+   "Sıcak",
+   "Tüm il · Haz–Eyl",
+   "Klimalı ev"
+  ],
+  [
+   "Kira",
+   "Kızıltepe",
+   "İlanlar 19 bin TL'den başlıyor; erken ara"
+  ],
+  [
+   "Uzak ilçe",
+   "Dargeçit, Savur",
+   "Mardin'e uzak; ilçede yaşamak gerekebilir"
+  ]
+ ],
+ "ogretmenlik": [
+  [
+   "Kontenjanlar",
+   "48 kadronun 30'u 3/4 (ilçe merkezi); 18'i 3/5–3/6 köy",
+   "K"
+  ],
+  [
+   "Kızıltepe",
+   "25 kadro, 18'i merkezde",
+   "K"
+  ],
+  [
+   "Lojman/öğretmenevi",
+   "Güncel doğrulanabilir veri bulunamadı",
+   "K"
+  ],
+  [
+   "Dil",
+   "Kürtçe ve Arapça konuşan öğrenciler; İngilizce 3. dil",
+   "Y"
+  ]
+ ],
+ "ozet": [
+  [
+   "1",
+   "Kızıltepe (25)",
+   "Büyük ilçe, merkez okulları, havalimanı"
+  ],
+  [
+   "2",
+   "Ömerli (2) · Mazıdağı (11)",
+   "Mardin'e yakın"
+  ],
+  [
+   "3",
+   "Derik (6)",
+   "Orta büyüklükte"
+  ],
+  [
+   "4",
+   "Savur (2) · Dargeçit (2)",
+   "Uzak ilçeler"
+  ]
+ ],
+ "ilceler": [
+  {
+   "excel": "KIZILTEPE",
+   "ad": "Kızıltepe",
+   "lat": 37.19,
+   "lon": 40.59,
+   "km": "~22",
+   "nufus": "~275 bin (emlakjet, yıl belirsiz)",
+   "puanim": "3,5/5",
+   "yapi": "Mardin'in en kalabalık ilçesi; ovada büyük ticaret ilçesi, havalimanına yakın.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Kızıltepe Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "bol"
+    ],
+    [
+     "Kafe",
+     "çok"
+    ],
+    [
+     "Spor salonu",
+     "var (Y)"
+    ]
+   ],
+   "sosyal": "Kafe ve çarşı canlı; Mardin eski şehir ~25 dk.",
+   "kira1": "Ayrı 1+1 verisi yok · daire ilanları 19–27,5 bin TL (2026, 32 ilan)",
+   "kira2": "Ortalama ~20 bin TL, 103 TL/m² (2026) · Tepebaşı 3+1 16–18 bin (May–Tem 2026)",
+   "ev_bulma": "Orta; ilan var.",
+   "mahalle": "Yenikent, Tepebaşı gibi yeni yerleşim mahalleleri (Y).",
+   "ulasim": "Mardin'e minibüs sık (Y); Mardin Havalimanı ~10 dk.",
+   "kis": "Yaz çok sıcak (ovada Mardin'den sıcak, Y); kış ılık.",
+   "okul": "25 kadro: 18'i 3/4 (ilçe merkezi), 4'ü 3/5, 3'ü 3/6.",
+   "kadin": "Büyük ilçe; merkezde memur kadınlar var (Y).",
+   "cevap": "Kızıltepe merkezde (Yenikent/Tepebaşı) ev ara: ilanlar 19–27,5 bin TL, ortalama ~20 bin (2026). 1+1 ilanı az; küçük 2+1'e hazırlıklı ol. Okulların çoğu merkezde.",
+   "senaryo": [
+    "Yenikent'te ev, okula minibüsle 10 dk.",
+    "Akşam kafe, çarşı.",
+    "Hafta sonu Mardin eski şehir, Midyat.",
+    "Zorluk: yaz sıcağı, kira yüksek."
+   ],
+   "degerlendirme": [
+    [
+     3,
+     "~20 bin"
+    ],
+    [
+     3,
+     "Orta"
+    ],
+    [
+     3,
+     "Canlı ilçe"
+    ],
+    [
+     4,
+     "Havalimanı yakın"
+    ],
+    [
+     2,
+     "Çok sıcak yaz"
+    ],
+    [
+     3,
+     "Büyük ilçe (Y)"
+    ],
+    [
+     4,
+     "Çoğu merkez okulu"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "MAZIDAĞI",
+   "ad": "Mazıdağı",
+   "lat": 37.48,
+   "lon": 40.48,
+   "km": "~35",
+   "nufus": "37.470 (emlakjet, yıl belirsiz)",
+   "puanim": "3/5",
+   "yapi": "Mardin'in kuzeybatısında, fosfat madeniyle bilinen ilçe.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Mazıdağı Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "İlçede sınırlı; Mardin/Kızıltepe'de kafe, AVM.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor.",
+   "mahalle": "İlçe merkezi ya da Mardin–Kızıltepe (Y).",
+   "ulasim": "Mardin'e minibüs; tarife bulunamadı.",
+   "kis": "Yaz çok sıcak; kış ılık, dağlık kesimde kar olabilir (Y).",
+   "okul": "11 kadro: 5'i 3/4, 5'i 3/5, 1'i 3/6. Fosfat madeni ilçede.",
+   "kadin": "Küçük ilçe; tek yaşayan genç kadın az (Y). Mardin'den gidip gelme seçenek.",
+   "cevap": "İlçede okul aracılığıyla ev ara ya da Mardin/Kızıltepe'de ev tutup minibüsle git (~35 km). Kızıltepe'de kira ilanları 19–27,5 bin TL (2026).",
+   "senaryo": [
+    "Kızıltepe/Mardin'de oturuyorum, minibüsle gidiyorum.",
+    "Haziran–Eylül çok sıcak.",
+    "Hafta sonu Mardin eski şehir.",
+    "Zorluk: yol ve sıcak."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "İlçe verisi yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     2,
+     "Sınırlı"
+    ],
+    [
+     3,
+     "Mardin yakın"
+    ],
+    [
+     2,
+     "Sıcak yaz"
+    ],
+    [
+     2,
+     "Y"
+    ],
+    [
+     3,
+     "Okul koduna bak"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "DERİK",
+   "ad": "Derik",
+   "lat": 37.36,
+   "lon": 40.27,
+   "km": "~60",
+   "nufus": "62.401 (emlakjet, yıl belirsiz)",
+   "puanim": "3/5",
+   "yapi": "Zeytinliğiyle bilinen orta büyüklükte ilçe.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Derik Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "İlçede sınırlı; Mardin/Kızıltepe'de kafe, AVM.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor.",
+   "mahalle": "İlçe merkezi ya da Mardin–Kızıltepe (Y).",
+   "ulasim": "Kızıltepe ve Mardin'e minibüs; tarife yok.",
+   "kis": "Yaz çok sıcak; kış ılık, dağlık kesimde kar olabilir (Y).",
+   "okul": "6 kadro: 3'ü 3/4, 2'si 3/6, 1'i 3/5.",
+   "kadin": "Küçük ilçe; tek yaşayan genç kadın az (Y). Mardin'den gidip gelme seçenek.",
+   "cevap": "İlçede okul aracılığıyla ev ara ya da Mardin/Kızıltepe'de ev tutup minibüsle git (~60 km). Kızıltepe'de kira ilanları 19–27,5 bin TL (2026).",
+   "senaryo": [
+    "Kızıltepe/Mardin'de oturuyorum, minibüsle gidiyorum.",
+    "Haziran–Eylül çok sıcak.",
+    "Hafta sonu Mardin eski şehir.",
+    "Zorluk: yol ve sıcak."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "İlçe verisi yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     2,
+     "Sınırlı"
+    ],
+    [
+     3,
+     "Mardin yakın"
+    ],
+    [
+     2,
+     "Sıcak yaz"
+    ],
+    [
+     2,
+     "Y"
+    ],
+    [
+     3,
+     "Okul koduna bak"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "ÖMERLİ",
+   "ad": "Ömerli",
+   "lat": 37.4,
+   "lon": 40.95,
+   "km": "~30",
+   "nufus": "14.066 (emlakjet, yıl belirsiz)",
+   "puanim": "3/5",
+   "yapi": "Mardin–Midyat yoluna yakın küçük ilçe.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Ömerli Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "İlçede sınırlı; Mardin/Kızıltepe'de kafe, AVM.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor.",
+   "mahalle": "İlçe merkezi ya da Mardin–Kızıltepe (Y).",
+   "ulasim": "Mardin'e minibüs; tarife bulunamadı.",
+   "kis": "Yaz çok sıcak; kış ılık, dağlık kesimde kar olabilir (Y).",
+   "okul": "2 kadro, ikisi de 3/4.",
+   "kadin": "Küçük ilçe; tek yaşayan genç kadın az (Y). Mardin'den gidip gelme seçenek.",
+   "cevap": "İlçede okul aracılığıyla ev ara ya da Mardin/Kızıltepe'de ev tutup minibüsle git (~30 km). Kızıltepe'de kira ilanları 19–27,5 bin TL (2026).",
+   "senaryo": [
+    "Kızıltepe/Mardin'de oturuyorum, minibüsle gidiyorum.",
+    "Haziran–Eylül çok sıcak.",
+    "Hafta sonu Mardin eski şehir.",
+    "Zorluk: yol ve sıcak."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "İlçe verisi yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     2,
+     "Sınırlı"
+    ],
+    [
+     3,
+     "Mardin yakın"
+    ],
+    [
+     2,
+     "Sıcak yaz"
+    ],
+    [
+     2,
+     "Y"
+    ],
+    [
+     3,
+     "Okul koduna bak"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "SAVUR",
+   "ad": "Savur",
+   "lat": 37.54,
+   "lon": 40.89,
+   "km": "~50",
+   "nufus": "24.294 (emlakjet, yıl belirsiz)",
+   "puanim": "2,5/5",
+   "yapi": "Tarihî dokulu küçük ilçe.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Savur Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "İlçede sınırlı; Mardin/Kızıltepe'de kafe, AVM.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor.",
+   "mahalle": "İlçe merkezi ya da Mardin–Kızıltepe (Y).",
+   "ulasim": "Mardin'e minibüs; tarife bulunamadı.",
+   "kis": "Yaz çok sıcak; kış ılık, dağlık kesimde kar olabilir (Y).",
+   "okul": "2 kadro: 1'i 3/6, 1'i 3/5.",
+   "kadin": "Küçük ilçe; tek yaşayan genç kadın az (Y). Mardin'den gidip gelme seçenek.",
+   "cevap": "İlçede okul aracılığıyla ev ara ya da Mardin/Kızıltepe'de ev tutup minibüsle git (~50 km). Kızıltepe'de kira ilanları 19–27,5 bin TL (2026).",
+   "senaryo": [
+    "Kızıltepe/Mardin'de oturuyorum, minibüsle gidiyorum.",
+    "Haziran–Eylül çok sıcak.",
+    "Hafta sonu Mardin eski şehir.",
+    "Zorluk: yol ve sıcak."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "İlçe verisi yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     2,
+     "Sınırlı"
+    ],
+    [
+     3,
+     "Mardin yakın"
+    ],
+    [
+     2,
+     "Sıcak yaz"
+    ],
+    [
+     2,
+     "Y"
+    ],
+    [
+     2,
+     "Okul koduna bak"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "DARGEÇİT",
+   "ad": "Dargeçit",
+   "lat": 37.55,
+   "lon": 41.72,
+   "km": "~110",
+   "nufus": "27.406 (emlakjet, yıl belirsiz)",
+   "puanim": "3/5",
+   "yapi": "Midyat'ın kuzeydoğusunda, Batman'a yakın ilçe.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Dargeçit Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "İlçede sınırlı; Mardin/Kızıltepe'de kafe, AVM.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor.",
+   "mahalle": "İlçe merkezi ya da Mardin–Kızıltepe (Y).",
+   "ulasim": "Midyat ve Batman'a minibüs; Mardin'e ~2 sa (T).",
+   "kis": "Yaz çok sıcak; kış ılık, dağlık kesimde kar olabilir (Y).",
+   "okul": "2 kadro, ikisi de 3/4.",
+   "kadin": "Küçük ilçe; tek yaşayan genç kadın az (Y). Mardin'den gidip gelme seçenek.",
+   "cevap": "İlçede okul aracılığıyla ev ara ya da Mardin/Kızıltepe'de ev tutup minibüsle git (~110 km). Kızıltepe'de kira ilanları 19–27,5 bin TL (2026).",
+   "senaryo": [
+    "Kızıltepe/Mardin'de oturuyorum, minibüsle gidiyorum.",
+    "Haziran–Eylül çok sıcak.",
+    "Hafta sonu Mardin eski şehir.",
+    "Zorluk: yol ve sıcak."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "İlçe verisi yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     2,
+     "Sınırlı"
+    ],
+    [
+     3,
+     "Mardin yakın"
+    ],
+    [
+     2,
+     "Sıcak yaz"
+    ],
+    [
+     2,
+     "Y"
+    ],
+    [
+     3,
+     "Okul koduna bak"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  }
+ ],
+ "kaynaklar": [
+  {
+   "metin": "Demografi (emlakjet)",
+   "url": "https://www.emlakjet.com/emlak-piyasasi/demografi/mardin"
+  },
+  {
+   "metin": "citypopulation Mardin",
+   "url": "https://www.citypopulation.de/en/turkey/admin/TRC31__mardin/"
+  },
+  {
+   "metin": "MGM Mardin (1940–2025)",
+   "url": "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=MARDIN"
+  },
+  {
+   "metin": "MGM 2025 iklim raporu (43,9 °C)",
+   "url": "https://www.mgm.gov.tr/FILES/iklim/yillikiklim/2025-iklim-raporu.pdf"
+  },
+  {
+   "metin": "Kira: emlakjet Kızıltepe (2026)",
+   "url": "https://www.emlakjet.com/kiralik-daire/mardin-kiziltepe"
+  },
+  {
+   "metin": "Mardin–Van otobüs (enuygun)",
+   "url": "https://www.enuygun.com/otobus-bileti/mardin-van/"
+  },
+  {
+   "metin": "Mardin–Sivas otobüs (enuygun)",
+   "url": "https://www.enuygun.com/otobus-bileti/mardin-sivas/"
+  }
+ ],
+ "kucuk_harita_konum": "sag_alt"
+}

@@ -1,0 +1,861 @@
+{
+ "excel_il": "SİİRT",
+ "baslik": "Siirt",
+ "renk": "#7c2d12",
+ "alt_baslik": "tamamı 3. hizmet bölgesi (3/4–3/6)",
+ "van_km": 265,
+ "sivas_km": 685,
+ "il_merkezi": {
+  "ad": "Siirt merkez",
+  "lat": 37.93,
+  "lon": 41.94,
+  "etiket": [
+   -55,
+   -34
+  ]
+ },
+ "havalimani": {
+  "ad": "Siirt Havalimanı",
+  "lat": 37.98,
+  "lon": 41.84,
+  "etiket_gercek": [
+   -40,
+   8
+  ]
+ },
+ "harita_noktalari": [
+  {
+   "ad": "Batman ~95 km ✈",
+   "lat": 37.88,
+   "lon": 41.13
+  },
+  {
+   "ad": "Bitlis ~95 km",
+   "lat": 38.4,
+   "lon": 42.11
+  },
+  {
+   "ad": "Van ~265 km",
+   "lat": 38.5,
+   "lon": 43.38
+  }
+ ],
+ "kisaca": "Küçük ve sıcak bir il merkezi. En çok kadro Pervari (15, dağlık köyler) ve Kurtalan'da (14, çoğu ilçe merkezi). Kurtalan'dan kalkan Güney Kurtalan Ekspresi Sivas'tan geçiyor: Bahar için tek trenle eve dönüş. Siirt merkezde AVM ve iki sinema var; ev ilanı az. Van'a ~4 sa, Sivas'a otobüsle ~12 sa.",
+ "kunye": [
+  [
+   "Şehir tipi",
+   "Büyükşehir değil · 7 ilçe"
+  ],
+  [
+   "Nüfus",
+   "İl toplamı için kaynaklar çelişkili (~336 bin, yıl belirsiz); merkez ~181 bin"
+  ],
+  [
+   "Havalimanı",
+   "Siirt Havalimanı (Kurtalan yolu)"
+  ],
+  [
+   "Tren",
+   "Kurtalan: Güney Kurtalan Ekspresi (Ankara yönü, Sivas'tan geçer)"
+  ],
+  [
+   "Van / Sivas",
+   "~265 km, ~4 sa · ~685 km (T), otobüs ~12 sa"
+  ]
+ ],
+ "demografi": [
+  [
+   "Nüfus",
+   "İl ~336 bin (yıl belirsiz); merkez 181.118, Kurtalan 61.004",
+   "K"
+  ],
+  [
+   "Yaş",
+   "Genç nüfus (Y)",
+   "Y"
+  ],
+  [
+   "Aile",
+   "Kalabalık aileler (Y)",
+   "Y"
+  ],
+  [
+   "Dil",
+   "Evde Kürtçe ve Arapça konuşulan haneler var (Y)",
+   "Y"
+  ],
+  [
+   "Şehir tipi",
+   "Küçük il; ilçeler kırsal",
+   "K"
+  ]
+ ],
+ "ekonomi": [
+  [
+   "Geçim",
+   "Tarım (fıstık), hayvancılık, kamu",
+   "K"
+  ],
+  [
+   "Kira (merkez)",
+   "Ortalama ~16,8 bin TL (emlakjet); Kas 2026'da 3 ilan, 18–25 bin TL",
+   "K"
+  ],
+  [
+   "Kira (Kurtalan)",
+   "Ortalama ~17,9 bin TL, 119 TL/m² (Haz 2026)",
+   "K"
+  ],
+  [
+   "Küçük ilçeler",
+   "İlan yok",
+   "K"
+  ]
+ ],
+ "kira": [
+  {
+   "ad": "Siirt merkez ilanlar (Kas 2026, 3 ilan)",
+   "min": 18000,
+   "max": 25000
+  },
+  {
+   "ad": "Siirt merkez ort. (emlakjet)",
+   "min": 16811,
+   "max": 16811
+  },
+  {
+   "ad": "Kurtalan ort. (Haz 2026)",
+   "min": 17920,
+   "max": 17920
+  }
+ ],
+ "butce": [
+  [
+   "Kira (1+1)",
+   "~15–18 bin TL",
+   "(Tahmin; ilan az)"
+  ],
+  [
+   "Elektrik (yaz)",
+   "~2–3,5 bin TL",
+   "Klima (Tahmin)"
+  ],
+  [
+   "Doğalgaz (kış)",
+   "~2–4 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "İnternet + telefon",
+   "~1–1,5 bin TL",
+   "(Tahmin)"
+  ],
+  [
+   "Market",
+   "~10–13 bin TL",
+   "(Tahmin)"
+  ]
+ ],
+ "butce_notu": "<b>Tek başına yaşam gerçekçi mi?</b> Evet ama ev bulmak zor; ilan az ve kiralar küçük şehre göre yüksek. Yaz klima gideri belirgin.",
+ "iklim": {
+  "istasyon": "Siirt merkez (MGM 1939–2025)",
+  "yuksek": [
+   6.8,
+   8.9,
+   13.4,
+   19.3,
+   25.4,
+   32.4,
+   37.2,
+   37.1,
+   32.3,
+   24.5,
+   15.6,
+   8.9
+  ],
+  "dusuk": [
+   -0.4,
+   0.7,
+   4.2,
+   9.1,
+   13.7,
+   19.2,
+   23.6,
+   23.4,
+   18.9,
+   12.9,
+   6.5,
+   1.8
+  ],
+  "rekor": "rekor: 46,0 °C / −19,3 °C"
+ },
+ "iklim_notlari": [
+  [
+   "Yaz",
+   "Çok sıcak; Temmuz ort. en yüksek 37,2 °C, rekor 46 °C",
+   "K"
+  ],
+  [
+   "Kış",
+   "Merkezde ılık (Ocak ort. en düşük −0,4 °C); Pervari, Baykan, Şirvan dağlık kesimlerde kar (Y)",
+   "K"
+  ],
+  [
+   "Etkisi",
+   "Klima şart; dağ köy yollarında kışın aksama (Y)",
+   "Y"
+  ]
+ ],
+ "ulasim": [
+  [
+   "Şehir içi",
+   "Dolmuş/otobüs",
+   "Y"
+  ],
+  [
+   "Havalimanı",
+   "Siirt Havalimanı; Batman havalimanı da ~1,5 sa",
+   "K"
+  ],
+  [
+   "Tren",
+   "Güney Kurtalan Ekspresi: Kurtalan'dan Ankara yönüne, ~27 sa; ekonomi 820 TL (Haz 2026)",
+   "K"
+  ],
+  [
+   "İlçeler",
+   "Minibüs; tarife yok",
+   "K"
+  ]
+ ],
+ "memleket": [
+  [
+   "Van (Suden)",
+   "~265 km",
+   "~3,5 sa",
+   "~4 sa (aktarmalı olabilir)",
+   "Direkt uçuş yok"
+  ],
+  [
+   "Sivas (sen)",
+   "~685 km (Tahmin)",
+   "~9 sa (Tahmin)",
+   "~12 sa · ~1.800 TL'den · günde ~3 sefer (obilet)",
+   "Tren: Güney Kurtalan Ekspresi Kurtalan'dan, Sivas'tan geçer"
+  ]
+ ],
+ "sosyal": [
+  [
+   "AVM ve sinema",
+   "Siirt Park AVM (cineBİG), Andera Park AVM (Cine Andera)",
+   "K"
+  ],
+  [
+   "Kafe",
+   "Merkezde kafeler (Y)",
+   "Y"
+  ],
+  [
+   "Gezilecek",
+   "Botan vadisi, Tillo, Veysel Karani (Baykan); Batman ve Hasankeyf yakın",
+   "Y"
+  ]
+ ],
+ "kultur": [
+  [
+   "Yemekler",
+   "Büryan kebabı (coğrafi işaretli), perde pilavı, kitel, Siirt fıstığı, Pervari balı"
+  ],
+  [
+   "Kahvaltı",
+   "Sabah erken büryan kültürü"
+  ],
+  [
+   "Toplum",
+   "Geleneksel, muhafazakâr"
+  ]
+ ],
+ "kadin": [
+  [
+   "Tek yaşayan kadın",
+   "Siirt merkez ve Kurtalan'da memur kadınlar var; dağ ilçelerinde nadir (Y)",
+   "Y"
+  ],
+  [
+   "Akşam",
+   "Merkezde AVM'ler akşam açık; ilçelerde sokak erken boşalıyor (Y)",
+   "Y"
+  ]
+ ],
+ "olaylar": [],
+ "suc_verisi": "Aramalarda kadın öğretmenlere yönelik kamuoyuna yansımış güncel bir olay bulunamadı. İlçe bazlı resmî suç istatistiği yayımlanmıyor.",
+ "riskler": [
+  [
+   "Ev bulma",
+   "Siirt merkez, tüm ilçeler",
+   "İlan çok az; okul ve öğretmen gruplarından iste"
+  ],
+  [
+   "Dağ yolu",
+   "Pervari, Eruh, Şirvan",
+   "Kışın köy yolu; servis sor"
+  ],
+  [
+   "Sıcak",
+   "Tüm il · Haz–Eyl",
+   "Klimalı ev"
+  ]
+ ],
+ "ogretmenlik": [
+  [
+   "Kontenjanlar",
+   "51 kadronun 17'si 3/4 (ilçe merkezi: Kurtalan 10, Baykan 6, Şirvan 1); 34'ü 3/5–3/6 köy okulu",
+   "K"
+  ],
+  [
+   "Pervari",
+   "15 kadronun hepsi köy (3/5–3/6)",
+   "K"
+  ],
+  [
+   "Lojman/öğretmenevi",
+   "Güncel doğrulanabilir veri bulunamadı",
+   "K"
+  ],
+  [
+   "Dil",
+   "Kürtçe/Arapça konuşan öğrenciler; İngilizce 3. dil",
+   "Y"
+  ]
+ ],
+ "ozet": [
+  [
+   "1",
+   "Kurtalan (14) · Tillo (1)",
+   "Merkez okulları, tren; Siirt'e yakın"
+  ],
+  [
+   "2",
+   "Baykan (10)",
+   "Ana yol, çoğu merkez okulu"
+  ],
+  [
+   "3",
+   "Şirvan (7) · Eruh (4)",
+   "Siirt'ten gidilebilir köy okulları"
+  ],
+  [
+   "4",
+   "Pervari (15)",
+   "Uzak, dağlık köy okulları"
+  ]
+ ],
+ "ilceler": [
+  {
+   "excel": "PERVARİ",
+   "ad": "Pervari",
+   "lat": 37.93,
+   "lon": 42.55,
+   "km": "~85",
+   "nufus": "27.407 (yıl belirsiz)",
+   "puanim": "2/5",
+   "yapi": "Dağlık, Botan vadisinde kırsal ilçe; Pervari balı ünlü.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Pervari Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "çok az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "Çok sınırlı; Siirt'e ~1,5 sa (T).",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor.",
+   "mahalle": "İlçe merkezi (Y).",
+   "ulasim": "Siirt–Pervari minibüsü; dağ yolu, tarife yok.",
+   "kis": "Dağlık; kışın kar ve yol sorunu (Y).",
+   "okul": "15 kadro: 9'u 3/6, 6'sı 3/5 → köy okulları.",
+   "kadin": "Küçük, kapalı ilçe; tek yaşamak zor (Y).",
+   "cevap": "İlçe merkezinde okul aracılığıyla ev ara; ilan yok. Siirt'ten günlük gidiş uzun ve dağ yolu.",
+   "senaryo": [
+    "İlçe merkezinde kalıyorum.",
+    "Köy okuluna servis/minibüsle.",
+    "Ayda birkaç kez Siirt.",
+    "Zorluk: izolasyon, kış yolu."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Veri yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     1,
+     "Çok sınırlı"
+    ],
+    [
+     1,
+     "Dağ yolu"
+    ],
+    [
+     2,
+     "Kışın kar"
+    ],
+    [
+     2,
+     "Y"
+    ],
+    [
+     1,
+     "Uzak köy (3/6)"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "KURTALAN",
+   "ad": "Kurtalan",
+   "lat": 37.93,
+   "lon": 41.7,
+   "km": "~30",
+   "nufus": "61.004 (yıl belirsiz)",
+   "puanim": "3,5/5",
+   "yapi": "Siirt'in en büyük ilçesi; demiryolunun son durağı, Batman'a yakın.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Kurtalan Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "bol"
+    ],
+    [
+     "Kafe",
+     "var"
+    ],
+    [
+     "Spor salonu",
+     "var (Y)"
+    ]
+   ],
+   "sosyal": "Çarşı, kafeler; AVM/sinema Siirt (~30 dk) ve Batman'da.",
+   "kira1": "Ayrı 1+1 verisi yok · ilçe ortalaması ~17,9 bin TL (Haz 2026, model)",
+   "kira2": "Ortalama ~17,9 bin TL, 119 TL/m² (Haz 2026)",
+   "ev_bulma": "Orta; ilan az.",
+   "mahalle": "İlçe merkezi veya Siirt merkez (Y).",
+   "ulasim": "Siirt'e ve Batman'a minibüs sık (Y). Güney Kurtalan Ekspresi buradan kalkar (Sivas'tan geçer).",
+   "kis": "Ilık kış, sıcak yaz.",
+   "okul": "14 kadro: 10'u 3/4 (ilçe merkezi), 3'ü 3/5, 1'i 3/6.",
+   "kadin": "Büyük ilçe; merkezde yaşamak mümkün (Y).",
+   "cevap": "Kurtalan merkezde 1+1 için ~15–18 bin TL ayır (ortalama ~17,9 bin, Haz 2026). Okulların çoğu ilçe merkezinde; yürüyerek ya da minibüsle.",
+   "senaryo": [
+    "Merkezde ev, okula yürüyorum.",
+    "Hafta sonu Batman'da AVM.",
+    "Sivas'a doğrudan trenle gidebiliyorum.",
+    "Zorluk: yaz sıcağı."
+   ],
+   "degerlendirme": [
+    [
+     3,
+     "~17,9 bin"
+    ],
+    [
+     3,
+     "İlan az"
+    ],
+    [
+     3,
+     "Batman/Siirt yakın"
+    ],
+    [
+     4,
+     "Tren + minibüs"
+    ],
+    [
+     2,
+     "Sıcak yaz"
+    ],
+    [
+     3,
+     "Büyük ilçe (Y)"
+    ],
+    [
+     4,
+     "Merkez okulları"
+    ]
+   ],
+   "etiket_gercek": [
+    -10,
+    -9
+   ]
+  },
+  {
+   "excel": "BAYKAN",
+   "ad": "Baykan",
+   "lat": 38.16,
+   "lon": 41.78,
+   "km": "~45",
+   "nufus": "24.168 (2025)",
+   "puanim": "3/5",
+   "yapi": "Siirt–Bitlis yolu üstünde ilçe.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Baykan Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "Sınırlı; Siirt ~45 dk.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor.",
+   "mahalle": "İlçe merkezi veya Siirt (Y).",
+   "ulasim": "Siirt–Bitlis yolundaki minibüsler.",
+   "kis": "Merkeze göre daha serin, kışın kar (Y).",
+   "okul": "10 kadro: 6'sı 3/4, 3'ü 3/5, 1'i 3/6.",
+   "kadin": "Küçük ilçe; Siirt'ten gidip gelmek seçenek (Y).",
+   "cevap": "Siirt merkezde ev tutup ana yoldan minibüsle gitmek (~45 dk) ya da ilçede okul aracılığıyla ev aramak. Siirt merkezde ilan az: Kas 2026'da 3 ilan, 18–25 bin TL.",
+   "senaryo": [
+    "Siirt'te oturuyorum, minibüsle gidiyorum.",
+    "Ana yol sayesinde ulaşım kolay.",
+    "Akşam Siirt'te AVM.",
+    "Zorluk: kışın yol."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Veri yok"
+    ],
+    [
+     2,
+     "Siirt'te az ilan"
+    ],
+    [
+     2,
+     "Sınırlı"
+    ],
+    [
+     3,
+     "Ana yol"
+    ],
+    [
+     2,
+     "Kar"
+    ],
+    [
+     3,
+     "Siirt'te yaşam"
+    ],
+    [
+     3,
+     "Çoğu merkez"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "ŞİRVAN",
+   "ad": "Şirvan",
+   "lat": 38.06,
+   "lon": 42.03,
+   "km": "~25",
+   "nufus": "19.563 (yıl belirsiz)",
+   "puanim": "2,5/5",
+   "yapi": "Küçük, dağlık ilçe; Siirt'e yakın.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Sağlık merkezi düzeyi (Y)"
+    ],
+    [
+     "Eczane/market",
+     "az"
+    ],
+    [
+     "Kafe",
+     "çok az"
+    ],
+    [
+     "Spor salonu",
+     "yok (Y)"
+    ]
+   ],
+   "sosyal": "Siirt merkezin imkânları ~30 dk.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor; Siirt'te az ilan.",
+   "mahalle": "Siirt merkez (Y).",
+   "ulasim": "Siirt–Şirvan minibüsü.",
+   "kis": "Dağlık; kışın kar (Y).",
+   "okul": "7 kadro: 4'ü 3/6, 2'si 3/5, 1'i 3/4 → çoğu köy.",
+   "kadin": "Siirt'te oturmak daha uygun (Y).",
+   "cevap": "Siirt merkezde ev ara (Siirt merkezde ilan az: Kas 2026'da 3 ilan, 18–25 bin TL); köy okuluna servis olup olmadığını sor.",
+   "senaryo": [
+    "Siirt'te oturuyorum.",
+    "Köy okuluna servis.",
+    "Akşam Siirt.",
+    "Zorluk: köy yolu."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Veri yok"
+    ],
+    [
+     2,
+     "Siirt'te az"
+    ],
+    [
+     3,
+     "Siirt yakın"
+    ],
+    [
+     2,
+     "Minibüs"
+    ],
+    [
+     2,
+     "Kar"
+    ],
+    [
+     3,
+     "Siirt'te yaşam"
+    ],
+    [
+     2,
+     "Köy okulları"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "ERUH",
+   "ad": "Eruh",
+   "lat": 37.75,
+   "lon": 42.18,
+   "km": "~45",
+   "nufus": "18.932 (2025)",
+   "puanim": "2,5/5",
+   "yapi": "Küçük, dağlık ilçe.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Eruh Devlet Hastanesi"
+    ],
+    [
+     "Eczane/market",
+     "merkezde"
+    ],
+    [
+     "Kafe",
+     "az"
+    ],
+    [
+     "Spor salonu",
+     "veri yok"
+    ]
+   ],
+   "sosyal": "Sınırlı.",
+   "kira1": "İlan yok",
+   "kira2": "İlan yok",
+   "ev_bulma": "Zor.",
+   "mahalle": "İlçe merkezi veya Siirt (Y).",
+   "ulasim": "Siirt–Eruh minibüsü.",
+   "kis": "Kışın kar (Y).",
+   "okul": "4 kadro: 2'si 3/6, 2'si 3/5 → köy okulları.",
+   "kadin": "Küçük ilçe (Y).",
+   "cevap": "İlçede okul aracılığıyla ev ara ya da Siirt'ten minibüsle git (~1 sa, T).",
+   "senaryo": [
+    "Siirt'ten gidip geliyorum.",
+    "Köy okuluna servis.",
+    "Hafta sonu Siirt/Batman.",
+    "Zorluk: yol."
+   ],
+   "degerlendirme": [
+    [
+     null,
+     "Veri yok"
+    ],
+    [
+     1,
+     "İlan yok"
+    ],
+    [
+     1,
+     "Sınırlı"
+    ],
+    [
+     2,
+     "Minibüs"
+    ],
+    [
+     2,
+     "Kar"
+    ],
+    [
+     2,
+     "Y"
+    ],
+    [
+     2,
+     "Köy okulları"
+    ]
+   ],
+   "etiket_gercek": [
+    0,
+    -9
+   ]
+  },
+  {
+   "excel": "TİLLO",
+   "ad": "Tillo",
+   "lat": 37.95,
+   "lon": 42.01,
+   "km": "~8",
+   "nufus": "4.261 (yıl belirsiz)",
+   "puanim": "3,5/5",
+   "yapi": "Siirt merkeze bitişik çok küçük ilçe; tarihî yapılar.",
+   "imkanlar": [
+    [
+     "Hastane",
+     "Siirt'te"
+    ],
+    [
+     "Eczane/market",
+     "Siirt'te"
+    ],
+    [
+     "Kafe",
+     "Siirt'te"
+    ],
+    [
+     "Spor salonu",
+     "Siirt'te"
+    ]
+   ],
+   "sosyal": "Siirt merkezin tüm imkânları ~10–15 dk.",
+   "kira1": "Siirt'te ilan az: 18–25 bin TL (Kas 2026, 3 ilan)",
+   "kira2": "Siirt merkez ortalama ~16,8 bin TL (emlakjet)",
+   "ev_bulma": "Siirt'te orta–zor.",
+   "mahalle": "Siirt merkez.",
+   "ulasim": "Siirt–Tillo minibüsü ~15 dk (T).",
+   "kis": "Ilık kış, sıcak yaz.",
+   "okul": "1 kadro, 3/6.",
+   "kadin": "Siirt'te oturarak tek yaşam mümkün (Y).",
+   "cevap": "Siirt merkezde ev tut (Siirt merkezde ilan az: Kas 2026'da 3 ilan, 18–25 bin TL; ortalama ~16,8 bin); minibüsle ~15 dk.",
+   "senaryo": [
+    "Siirt'te oturuyorum, okula 15 dk.",
+    "Akşam AVM, sinema.",
+    "Hafta sonu Batman/Diyarbakır.",
+    "Zorluk: az."
+   ],
+   "degerlendirme": [
+    [
+     3,
+     "Siirt kirası"
+    ],
+    [
+     2,
+     "İlan az"
+    ],
+    [
+     3,
+     "Siirt yakın"
+    ],
+    [
+     4,
+     "Çok yakın"
+    ],
+    [
+     2,
+     "Sıcak yaz"
+    ],
+    [
+     3,
+     "Siirt'te yaşam"
+    ],
+    [
+     3,
+     "Tek kadro"
+    ]
+   ],
+   "etiket_gercek": [
+    16,
+    -9
+   ]
+  }
+ ],
+ "kaynaklar": [
+  {
+   "metin": "İlçe nüfusları (habergazetesi / Küre)",
+   "url": "https://www.habergazetesi.com.tr/siirt-ilceleri"
+  },
+  {
+   "metin": "MGM Siirt istatistikleri (1939–2025)",
+   "url": "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=SIIRT"
+  },
+  {
+   "metin": "Kira: emlakjet Kurtalan (Haz 2026)",
+   "url": "https://www.emlakjet.com/emlak-piyasasi/kiralik-konut/siirt-kurtalan"
+  },
+  {
+   "metin": "Kira: emlakjet Siirt merkez (Kas 2026)",
+   "url": "https://www.emlakjet.com/kiralik-daire/siirt-merkez"
+  },
+  {
+   "metin": "Siirt–Sivas otobüs (obilet)",
+   "url": "https://www.obilet.com/otobus-bileti/siirt-sivas"
+  },
+  {
+   "metin": "Siirt–Van (rome2rio)",
+   "url": "https://www.rome2rio.com/s/Siirt/Van"
+  },
+  {
+   "metin": "Güney Kurtalan Ekspresi (e-yaşamrehberi, Haz 2026)",
+   "url": "https://e-yasamrehberi.com/tren-saatleri/anahat-trenleri/guney-kurtalan-ekspresi.htm"
+  },
+  {
+   "metin": "Güzergâh (railturkey)",
+   "url": "https://railturkey.org/travel/trains/mainline/kurtalan/"
+  },
+  {
+   "metin": "Sinemalar (sinemalar.com)",
+   "url": "https://www.sinemalar.com/sinemasalonlari/169/siirt"
+  }
+ ]
+}
