@@ -245,6 +245,19 @@ button:focus-visible{outline:4px solid #fff;outline-offset:4px;border-radius:14p
 .yolAdim{position:absolute;top:4%;left:50%;transform:translateX(-50%);display:flex;gap:8px}
 .yolAdim i{width:18px;height:18px;border-radius:50%;background:#fffaf0;border:3px solid var(--ink);opacity:.5}
 .yolAdim i.on{opacity:1;background:#f5c542}
+.tepsi>img.gfoto{height:92%;border:7px solid #fffaf0;border-radius:16px;box-shadow:0 0 0 4px var(--ink)}
+.hafiza{display:grid;grid-template-columns:repeat(6,auto);gap:clamp(8px,1.2vw,18px);justify-content:center}
+.hkart{width:clamp(110px,12.5vw,210px);aspect-ratio:4/3;perspective:800px;transition:transform .15s}
+.hkart:hover:not(:disabled){transform:translateY(-4px)}
+.hkart .hic{position:relative;display:block;width:100%;height:100%;transition:transform .45s;transform-style:preserve-3d}
+.hkart.acik .hic,.hkart.tamam .hic{transform:rotateY(180deg)}
+.hkart .yuz,.hkart .arka{position:absolute;inset:0;backface-visibility:hidden;border-radius:14px;box-shadow:0 0 0 4px var(--ink),0 6px 0 4px rgba(40,25,10,.3);overflow:hidden}
+.hkart .arka{background:url(varlik:dugme_tahta.webp) center/100% 100%;display:grid;place-items:center;font-size:clamp(34px,5vh,60px)}
+.hkart .yuz{transform:rotateY(180deg);background:#fffaf0;display:grid;place-items:center}
+.hkart .yuz img{width:100%;height:100%;object-fit:cover}
+.hkart .yuz span{font:400 clamp(16px,2.3vh,26px)/1.15 'Lilita One',sans-serif;color:var(--ink);padding:6px;text-align:center}
+.hkart.tamam .yuz{box-shadow:0 0 0 4px #5f9e1d,0 0 22px 6px #fff6a8}
+.hkart.tamam{animation:kazandi .6s}
 .cikisRozet{display:inline-flex;align-items:center;gap:.3em;vertical-align:middle}
 .cikisRozet img{height:1.3em}
 .ikili{display:flex;gap:8px}
@@ -276,7 +289,7 @@ button:focus-visible{outline:4px solid #fff;outline-offset:4px;border-radius:14p
   .baslik{margin-top:70px}.baslik img{max-width:calc(100vw - 32px)}
   .kasifler{grid-template-columns:repeat(2,1fr);flex:none;padding-top:34px;row-gap:44px}.sira{font-size:22px}.kart .kres{height:140px}.kalem{right:-12px;width:48px}
   .alt{height:auto;width:min(70vw,300px)}
-  .kapilar{flex:none}.kapi .kres2{height:24vh}.soruMetin{font-size:20px}.soruPano .devam{height:56px;width:137px;bottom:-62px;right:-20px}.soruPano .devam img{height:26px}.e-bolum .skor{flex-wrap:nowrap;gap:4px}.e-bolum .skor .cad{display:none}.e-bolum .cip{border-width:6px 8px 8px}.e-bolum .cip>img{height:30px}.e-bolum .cip .cy{font-size:16px}.b2Alan{flex:none;padding-top:30px}.hedef.kutu .icinde{width:42vw;height:15vh}.hedef.kutu.sira .icinde{width:40vw}.yolSahne{aspect-ratio:4/5;max-height:none}.oyunKart.foto img{max-width:70vw}.bolumUst{margin-top:70px}.bolumUst>img{max-width:calc(100vw - 120px);height:auto}.tepsi{height:15vh}.hedef .hres{height:14vh}.hedef.sahne .hres{height:22vh}.hedefler.dort{display:grid;grid-template-columns:repeat(2,auto);gap:8px 14px}
+  .kapilar{flex:none}.kapi .kres2{height:24vh}.soruMetin{font-size:20px}.soruPano .devam{height:56px;width:137px;bottom:-62px;right:-20px}.soruPano .devam img{height:26px}.e-bolum .skor{flex-wrap:nowrap;gap:4px}.e-bolum .skor .cad{display:none}.e-bolum .cip{border-width:6px 8px 8px}.e-bolum .cip>img{height:30px}.e-bolum .cip .cy{font-size:16px}.b2Alan{flex:none;padding-top:30px}.hedef.kutu .icinde{width:42vw;height:15vh}.hafiza{grid-template-columns:repeat(3,auto)}.hkart{width:28vw}.hedef.kutu.sira .icinde{width:40vw}.yolSahne{aspect-ratio:4/5;max-height:none}.oyunKart.foto img{max-width:70vw}.bolumUst{margin-top:70px}.bolumUst>img{max-width:calc(100vw - 120px);height:auto}.tepsi{height:15vh}.hedef .hres{height:14vh}.hedef.sahne .hres{height:22vh}.hedefler.dort{display:grid;grid-template-columns:repeat(2,auto);gap:8px 14px}
   .tsira{gap:4px}.tuslar{gap:4px}.tus{border-width:8px 6px 10px;font-size:18px;height:44px}
 }
 </style>
@@ -680,7 +693,7 @@ const BOLUMLER = [
   { no: 1, x: 17, y: 58, hazir: true },
   { no: 2, x: 12, y: 84, hazir: true },
   { no: 3, x: 33, y: 38, hazir: true },
-  { no: 4, x: 53, y: 17 },
+  { no: 4, x: 53, y: 17, hazir: true },
   { no: 5, x: 73, y: 56 },
   { no: 6, x: 52, y: 43 },
   { no: 7, x: 91, y: 64 },
@@ -700,7 +713,7 @@ function haritaHazirla() {
   $('harita').querySelectorAll('.durak').forEach(d => d.onclick = () => {
     const b = BOLUMLER[d.dataset.no - 1];
     if (!b.hazir) { cal('tik'); goster('Bu bölüm çok yakında hazır olacak!'); return; }
-    cal('dogru'); (b.no === 1 ? bolum1Baslat : b.no === 2 ? bolum2Baslat : bolum3Baslat)();
+    cal('dogru'); ({ 1: bolum1Baslat, 2: bolum2Baslat, 3: bolum3Baslat, 4: bolum4Baslat })[b.no]();
   });
   skorCiz($('haritaSkor'), -1, 'toplam');
   requestAnimationFrame(() => { const e = $('e-harita'); e.scrollLeft = 0; });
@@ -913,15 +926,16 @@ function b2Adimlar() {
 const b2 = {};
 function bolum2Baslat() { aktiviteBaslat(2, b2Adimlar()); }
 function bolum3Baslat() { aktiviteBaslat(3, b3Adimlar()); }
+function bolum4Baslat() { aktiviteBaslat(4, b4Adimlar()); }
 function aktiviteBaslat(no, adimlar) {
-  Object.assign(b2, { no, adimlar, i: -1, ilkDogru: 0, asama: null, yerlesen: {}, yol: YOL_KOK, yolSira: 0 });
+  Object.assign(b2, { no, adimlar, i: -1, ilkDogru: 0, ekToplam: 0, asama: null, yerlesen: {}, yol: YOL_KOK, yolSira: 0 });
   oyun.takimlar.forEach(t => t.puan = 0);
   git('bolum2');
   b2Sonraki();
 }
 function b2Sonraki() {
   b2.i++;
-  if (b2.i >= b2.adimlar.length) { $('devam2').hidden = true; return bolumBitir(b2.no, b2.ilkDogru, b2.adimlar.length); }
+  if (b2.i >= b2.adimlar.length) { $('devam2').hidden = true; return bolumBitir(b2.no, b2.ilkDogru, b2.adimlar.length + b2.ekToplam); }
   const q = b2.adimlar[b2.i];
   if (q.yol) yolHazirla(q);
   b2.aktif = b2.i % oyun.takimlar.length; b2.bitti = false; b2.yanlis = 0; b2.secili = false;
@@ -936,9 +950,10 @@ function b2Sonraki() {
   // Tepsi: sürüklenecek kart ya da gösterilen grup
   const tepsi = $('tepsi');
   tepsi.innerHTML = q.kart ? `<div class="oyunKart${q.foto ? ' foto' : ''}" id="oyunKart" tabindex="0" role="button" aria-label="${q.ad} kartı"><img src="${q.kart}" alt="${q.ad}">${q.foto ? `<span class="kartAd">${q.ad}</span>` : ''}</div>`
-    : q.goster ? q.goster.map(g => `<img src="${g}" alt="">`).join('') : '';
+    : q.goster ? q.goster.map(g => `<img src="${g}"${q.foto ? ' class="gfoto"' : ''} alt="">`).join('') : '';
   // Hedefler
   const h = $('hedefler');
+  if (q.hafiza) { $('yolSahne').hidden = true; $('b2Alan').append(h); hafizaHazirla(q, h); b2SiraCiz('Sıra: '); return; }
   h.className = 'hedefler' + (q.hedefler.length === 4 ? ' dort' : '');
   $('yolSahne').hidden = !q.yol;
   (q.yol ? $('yolSahne') : $('b2Alan')).append(h);
@@ -1169,6 +1184,104 @@ function yolSec(id, el, etiket) {
   if (dogru) { const c = $('b2Skor').querySelector(`[data-i="${b2.aktif}"]`); c && c.classList.add('kazandi'); }
   $('b2Sira').innerHTML = etiket + (dogru ? '+1 puan!' : '0 puan');
   b2Bitir();
+}
+// ---------- Bölüm 4: Kayıp Türler (ders kitabı s.108-111) ----------
+const TR_TUKENDI = [
+  { kart: 'varlik:f_asyafili.webp', ad: 'Asya fili', a: 'Asya filinin nesli ülkemizde tükendi. Asya’da hâlâ yaşıyor.' },
+  { kart: 'varlik:f_cita.webp', ad: 'Çita', a: 'Çitanın nesli ülkemizde tükendi. Afrika’da hâlâ yaşıyor.' },
+  { kart: 'varlik:f_kunduz.webp', ad: 'Kunduz', a: 'Kunduzun nesli ülkemizde tamamen tükendi.' },
+  { kart: 'varlik:f_asyakaplani.webp', ad: 'Asya kaplanı', a: 'Asya kaplanının nesli ülkemizde tamamen tükendi.' },
+  { kart: 'varlik:f_bizon.webp', ad: 'Kafkas bizonu', a: 'Kafkas bizonunun nesli ülkemizde tamamen tükendi.' },
+  { kart: 'varlik:f_yilanboyun.webp', ad: 'Yılanboyun kuşu', a: 'Yılanboyun kuşunun nesli ülkemizde tamamen tükendi.' },
+];
+const TR_TEHLIKE = [
+  { kart: 'varlik:f_kaplumbaga.webp', ad: 'Deniz kaplumbağası' }, { kart: 'varlik:f_flamingo.webp', ad: 'Flamingo' },
+  { kart: 'varlik:f_fok.webp', ad: 'Akdeniz foku' }, { kart: 'varlik:f_kelaynak.webp', ad: 'Kelaynak' },
+  { kart: 'varlik:f_alageyik.webp', ad: 'Alageyik' }, { kart: 'varlik:f_sulun.webp', ad: 'Sülün' },
+  { kart: 'varlik:f_mersin.webp', ad: 'Mersin balığı' }, { kart: 'varlik:f_bozayi.webp', ad: 'Boz ayı' },
+];
+const DN_TUKENDI = [
+  { kart: 'varlik:f_dinozor.webp', ad: 'Dinozor' }, { kart: 'varlik:f_dodo.webp', ad: 'Dodo kuşu' },
+  { kart: 'varlik:f_moa.webp', ad: 'Moa kuşu' }, { kart: 'varlik:f_mamut.webp', ad: 'Mamut' },
+];
+const DN_TEHLIKE = [
+  { kart: 'varlik:f_gergedan.webp', ad: 'Gergedan' }, { kart: 'varlik:f_orangutan.webp', ad: 'Orangutan' },
+  { kart: 'varlik:f_afrikafili.webp', ad: 'Afrika fili' }, { kart: 'varlik:f_kutupayisi.webp', ad: 'Kutup ayısı' },
+];
+const NESIL_KUTU = [
+  { id: 'tukendi', kutu: true, yazi: 'varlik:y_tukendi.webp', ad: 'Tükendi' },
+  { id: 'tehlike', kutu: true, yazi: 'varlik:y_tehlike.webp', ad: 'Tehlikede' },
+];
+// Kitapta yetiştiği yer verilen tehlike altındaki bitkiler (s.110-111)
+const NADIR = [
+  { foto: 'varlik:f_eber.webp', ad: 'Eber sarısı', d: 'Akşehir Gölü çevresi' },
+  { foto: 'varlik:f_yanardoner.webp', ad: 'Yanar döner çiçeği', d: 'Ankara, Gölbaşı' },
+  { foto: 'varlik:f_acicigdem.webp', ad: 'Acı çiğdem', d: 'İstanbul' },
+  { foto: 'varlik:f_cakalnergisi.webp', ad: 'Beyaz çiçekli çakal nergisi', d: 'Muğla, Fethiye çevresi' },
+  { foto: 'varlik:f_nazende.webp', ad: 'İstanbul nazendesi', d: 'Türkiye’nin kuzeybatısı' },
+  { foto: 'varlik:f_cancicegi.webp', ad: 'Çan çiçeği', d: 'Çoruh Vadisi' },
+];
+Object.assign(ASAMA_YAZI, { c1: 'varlik:a_ulke.webp', c2: 'varlik:a_dunya.webp', c3: 'varlik:a_nadir.webp', c4: 'varlik:a_hafiza.webp' });
+Object.assign(ASAMA_AD, { c1: 'Ülkemizde', c2: 'Dünyada', c3: 'Nadir çiçekler', c4: 'Hafıza kartları' });
+
+function b4Adimlar() {
+  const ad = [], nesil = (k, d, yer) => ({ ...k, foto: true, d, hedefler: NESIL_KUTU,
+    s: `${k.ad}: ${yer} nesli tükendi mi, tehlikede mi?`,
+    i: d === 'tukendi' ? `Bu canlı artık ${yer} doğada yaşamıyor.` : 'Bu canlı hâlâ yaşıyor ama sayısı çok azaldı.',
+    a: k.a || (d === 'tukendi' ? `${k.ad}: nesli ${yer} tükendi.` : `${k.ad}, ${yer} nesli tükenme tehlikesi altında.`) });
+  // 1. Ülkemizde: 3 tükenen + 2 tehlikede
+  karistir([...karistir(TR_TUKENDI).slice(0, 3).map(k => nesil(k, 'tukendi', 'ülkemizde')),
+    ...karistir(TR_TEHLIKE).slice(0, 2).map(k => nesil(k, 'tehlike', 'ülkemizde'))]).forEach(k => ad.push({ asama: 'c1', ...k }));
+  // 2. Dünyada: 2 tükenen + 2 tehlikede
+  karistir([...karistir(DN_TUKENDI).slice(0, 2).map(k => nesil(k, 'tukendi', 'dünyada')),
+    ...karistir(DN_TEHLIKE).slice(0, 2).map(k => nesil(k, 'tehlike', 'dünyada'))]).forEach(k => ad.push({ asama: 'c2', ...k }));
+  // 3. Nadir çiçekler: 4 bitki, yetiştiği yer
+  karistir(NADIR).slice(0, 4).forEach(b => {
+    const yanlis = karistir(NADIR.filter(x => x !== b)).slice(0, 2).map(x => x.d);
+    ad.push({ asama: 'c3', foto: true, goster: [b.foto], s: `${b.ad} dünyada sadece nerede yetişir?`, d: b.d,
+      i: `Bu yerin adı “${b.d[0]}” harfiyle başlıyor.`, a: `${b.ad} yalnızca burada yetişir: ${b.d}. Koruma altındadır.`,
+      hedefler: metinHedef(karistir([b.d, ...yanlis])) });
+  });
+  // 4. Hafıza kartları: tehlikedeki 6 tür
+  ad.push({ asama: 'c4', hafiza: true, s: 'Tehlikedeki türleri bul! İki kart aç: fotoğrafı adıyla eşleştir.',
+    ciftler: karistir([...TR_TEHLIKE, ...DN_TEHLIKE]).slice(0, 6) });
+  return ad;
+}
+function hafizaHazirla(q, h) {
+  const kartlar = karistir(q.ciftler.flatMap((c, n) => [{ n, foto: c.kart, ad: c.ad }, { n, ad: c.ad }]));
+  Object.assign(b2, { hAcik: [], hBulunan: 0, hKilit: false });
+  b2.ekToplam = q.ciftler.length - 1;
+  h.className = 'hedefler hafiza';
+  h.innerHTML = kartlar.map(k => `<button class="hkart" data-n="${k.n}" aria-label="Kapalı kart"><span class="hic">
+      <span class="arka yazi">?</span><span class="yuz">${k.foto ? `<img src="${k.foto}" alt="${k.ad}">` : `<span>${k.ad}</span>`}</span></span></button>`).join('');
+  h.querySelectorAll('.hkart').forEach(el => el.onclick = () => hafizaAc(el, q));
+}
+function hafizaAc(el, q) {
+  if (b2.bitti || b2.hKilit || el.classList.contains('acik') || el.classList.contains('tamam')) return;
+  cal('tik'); el.classList.add('acik'); b2.hAcik.push(el);
+  if (b2.hAcik.length < 2) return;
+  const [a, b] = b2.hAcik; b2.hAcik = [];
+  const t = oyun.takimlar[b2.aktif], takimli = oyun.takimlar.length > 1;
+  const etiket = takimli ? `<b class="yazi" style="background:${t.renk}">${t.ad}</b> ` : '';
+  if (a.dataset.n === b.dataset.n) {
+    a.classList.replace('acik', 'tamam'); b.classList.replace('acik', 'tamam'); a.disabled = b.disabled = true;
+    t.puan += 1; b2.ilkDogru++; b2.hBulunan++; cal('dogru');
+    const ad = q.ciftler[a.dataset.n].ad;
+    b2SiraCiz();
+    const c = $('b2Skor').querySelector(`[data-i="${b2.aktif}"]`); c && c.classList.add('kazandi');
+    if (b2.hBulunan === q.ciftler.length) {
+      $('b2Metin').textContent = 'Tebrikler! Bu canlıların hepsinin nesli tükenme tehlikesinde. Onları korumak hepimizin görevi.';
+      $('b2Metin').classList.add('dogru'); $('b2Sira').innerHTML = etiket + '+1 puan!';
+      b2Bitir();
+    } else $('b2Sira').innerHTML = etiket + `+1 puan! ${ad} bulundu. Bir daha oyna!`;
+  } else {
+    b2.hKilit = true; cal('yanlis');
+    $('b2Sira').innerHTML = etiket + 'Eşleşmedi!';
+    setTimeout(() => {
+      a.classList.remove('acik'); b.classList.remove('acik'); b2.hKilit = false;
+      b2.aktif = (b2.aktif + 1) % oyun.takimlar.length; b2SiraCiz('Sıra: ');
+    }, 1100);
+  }
 }
 $('devam2').onclick = () => { cal('tik'); b2Sonraki(); };
 $('sonucDevam').onclick = () => { cal('tik'); $('sonuc').hidden = true; haritaHazirla(); git('harita'); };
