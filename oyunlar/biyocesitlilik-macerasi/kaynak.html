@@ -220,6 +220,33 @@ button:focus-visible{outline:4px solid #fff;outline-offset:4px;border-radius:14p
 .hedef.secenek:hover:not(:disabled) .metinBtn{transform:translateY(-4px)}
 .hedef.dogru .metinBtn{box-shadow:inset 0 -8px 0 #8cc43c;border-radius:14px}
 .secimSatir{flex-wrap:wrap}
+/* Bölüm 3: fotoğraf kartları, kutular, Doğru-Yanlış yolu */
+.oyunKart.foto{display:flex;flex-direction:column;align-items:center;background:#fffaf0;border-radius:16px;padding:6px 6px 2px;box-shadow:0 0 0 4px var(--ink)}
+.oyunKart.foto img{height:auto;flex:1;min-height:0;max-width:min(46vw,420px);object-fit:cover;border-radius:10px;aspect-ratio:16/10}
+.kartAd{font-size:clamp(17px,2.5vh,28px);line-height:1.25;padding:2px 4px;white-space:nowrap}
+.tepsi .kartAd{color:var(--ink);-webkit-text-stroke:0;text-shadow:none;font-family:'Lilita One',sans-serif}
+.hedef.kutu{gap:0}
+.hedef.kutu .icinde{position:static;transform:none;width:clamp(190px,22vw,380px);height:clamp(100px,19vh,230px);display:flex;flex-wrap:wrap;align-content:center;justify-content:center;gap:6px;padding:8px;background:rgba(255,248,226,.86);border:5px dashed rgba(74,46,20,.55);border-radius:22px;box-shadow:0 8px 0 rgba(40,25,10,.3);transition:filter .2s,background .2s}
+.hedef.kutu .icinde img{height:clamp(38px,6.5vh,74px);width:auto;border-radius:8px;border:3px solid #fff;box-shadow:0 2px 0 rgba(40,25,10,.3)}
+.hedef.kutu.sira .icinde{width:clamp(150px,19vw,300px)}
+.hedef.kutu.sira .icinde img{height:calc(100% - 4px);max-width:100%;object-fit:cover}
+.hedef.kutu .plaka{margin-top:-14px}
+.hedef.kutu .numara{font-size:clamp(26px,4vh,44px);padding:0 .5em;line-height:1.1}
+.hedef.kutu.uzerinde .icinde,.hedef.kutu.dogru .icinde{background:rgba(236,255,200,.95);border-color:#5f9e1d;filter:drop-shadow(0 0 16px #fff6a8)}
+.yolSahne{position:relative;width:min(1100px,96vw);aspect-ratio:16/8;max-height:52vh;border-radius:24px;overflow:hidden;box-shadow:0 0 0 6px #fffaf0,0 0 0 10px var(--ink),0 12px 0 10px rgba(40,25,10,.3);background:url(varlik:f_yol.jpg) center 70%/cover}
+.yolSahne .hedefler{position:absolute;inset:auto 0 4% 0;justify-content:space-between;padding:0 6%}
+.yolSahne .hedef.secenek .metinBtn{display:none}
+.yolSahne .tabelaBtn{display:block;border-style:solid;border-width:12px 16px 16px;border-image:url(varlik:dugme_tahta.webp) 52 60 64 fill/12px 16px 16px stretch;padding:4px 14px;filter:drop-shadow(0 6px 0 rgba(40,25,10,.4))}
+.yolSahne .tabelaBtn img{height:clamp(30px,5.5vh,58px);width:auto}
+.yolSahne .hedef:hover:not(:disabled){transform:translateY(-6px) rotate(-2deg)}
+.yolKasif{position:absolute;left:50%;bottom:4%;height:32%;transform:translateX(-50%);filter:drop-shadow(0 6px 4px rgba(0,0,0,.4));transition:transform .9s cubic-bezier(.5,0,.5,1);animation:hopla 1.6s ease-in-out infinite}
+.soruPano{z-index:5}.yolKasif.sol,.yolKasif.sag{animation:none}
+.yolKasif.sol{transform:translate(-210%,-55%) scale(.55)}.yolKasif.sag{transform:translate(110%,-55%) scale(.55)}
+.yolAdim{position:absolute;top:4%;left:50%;transform:translateX(-50%);display:flex;gap:8px}
+.yolAdim i{width:18px;height:18px;border-radius:50%;background:#fffaf0;border:3px solid var(--ink);opacity:.5}
+.yolAdim i.on{opacity:1;background:#f5c542}
+.cikisRozet{display:inline-flex;align-items:center;gap:.3em;vertical-align:middle}
+.cikisRozet img{height:1.3em}
 .ikili{display:flex;gap:8px}
 .ikiliBtn{border-style:solid;border-width:10px 12px;border-image:url(varlik:dugme_tas.webp) 46 fill/10px 12px stretch;padding:2px 4px;opacity:.5;transition:opacity .2s,transform .15s}
 .ikiliBtn img{height:clamp(20px,2.8vh,28px);width:auto}
@@ -249,7 +276,7 @@ button:focus-visible{outline:4px solid #fff;outline-offset:4px;border-radius:14p
   .baslik{margin-top:70px}.baslik img{max-width:calc(100vw - 32px)}
   .kasifler{grid-template-columns:repeat(2,1fr);flex:none;padding-top:34px;row-gap:44px}.sira{font-size:22px}.kart .kres{height:140px}.kalem{right:-12px;width:48px}
   .alt{height:auto;width:min(70vw,300px)}
-  .kapilar{flex:none}.kapi .kres2{height:24vh}.soruMetin{font-size:20px}.soruPano .devam{height:56px;width:137px;bottom:-62px;right:-20px}.soruPano .devam img{height:26px}.e-bolum .skor{flex-wrap:nowrap;gap:4px}.e-bolum .skor .cad{display:none}.e-bolum .cip{border-width:6px 8px 8px}.e-bolum .cip>img{height:30px}.e-bolum .cip .cy{font-size:16px}.b2Alan{flex:none;padding-top:30px}.bolumUst{margin-top:70px}.bolumUst>img{max-width:calc(100vw - 120px);height:auto}.tepsi{height:15vh}.hedef .hres{height:14vh}.hedef.sahne .hres{height:22vh}.hedefler.dort{display:grid;grid-template-columns:repeat(2,auto);gap:8px 14px}
+  .kapilar{flex:none}.kapi .kres2{height:24vh}.soruMetin{font-size:20px}.soruPano .devam{height:56px;width:137px;bottom:-62px;right:-20px}.soruPano .devam img{height:26px}.e-bolum .skor{flex-wrap:nowrap;gap:4px}.e-bolum .skor .cad{display:none}.e-bolum .cip{border-width:6px 8px 8px}.e-bolum .cip>img{height:30px}.e-bolum .cip .cy{font-size:16px}.b2Alan{flex:none;padding-top:30px}.hedef.kutu .icinde{width:42vw;height:15vh}.hedef.kutu.sira .icinde{width:40vw}.yolSahne{aspect-ratio:4/5;max-height:none}.oyunKart.foto img{max-width:70vw}.bolumUst{margin-top:70px}.bolumUst>img{max-width:calc(100vw - 120px);height:auto}.tepsi{height:15vh}.hedef .hres{height:14vh}.hedef.sahne .hres{height:22vh}.hedefler.dort{display:grid;grid-template-columns:repeat(2,auto);gap:8px 14px}
   .tsira{gap:4px}.tuslar{gap:4px}.tus{border-width:8px 6px 10px;font-size:18px;height:44px}
 }
 </style>
@@ -326,8 +353,9 @@ button:focus-visible{outline:4px solid #fff;outline-offset:4px;border-radius:14p
     <div class="soruMetin" id="b2Metin" aria-live="polite"></div>
     <button class="tahta devam" id="devam2" hidden><img src="varlik:yazi_devam.webp" alt="Devam"></button>
   </div>
-  <div class="b2Alan">
+  <div class="b2Alan" id="b2Alan">
     <div class="tepsi" id="tepsi"></div>
+    <div class="yolSahne" id="yolSahne" hidden><div class="yolAdim" id="yolAdim"></div><img class="yolKasif" id="yolKasif" alt=""></div>
     <div class="hedefler" id="hedefler"></div>
   </div>
   <div class="skor" id="b2Skor"></div>
@@ -651,7 +679,7 @@ function skorCiz(kap, aktif = -1, alan = 'puan') {
 const BOLUMLER = [
   { no: 1, x: 17, y: 58, hazir: true },
   { no: 2, x: 12, y: 84, hazir: true },
-  { no: 3, x: 33, y: 38 },
+  { no: 3, x: 33, y: 38, hazir: true },
   { no: 4, x: 53, y: 17 },
   { no: 5, x: 73, y: 56 },
   { no: 6, x: 52, y: 43 },
@@ -672,7 +700,7 @@ function haritaHazirla() {
   $('harita').querySelectorAll('.durak').forEach(d => d.onclick = () => {
     const b = BOLUMLER[d.dataset.no - 1];
     if (!b.hazir) { cal('tik'); goster('Bu bölüm çok yakında hazır olacak!'); return; }
-    cal('dogru'); (b.no === 1 ? bolum1Baslat : bolum2Baslat)();
+    cal('dogru'); (b.no === 1 ? bolum1Baslat : b.no === 2 ? bolum2Baslat : bolum3Baslat)();
   });
   skorCiz($('haritaSkor'), -1, 'toplam');
   requestAnimationFrame(() => { const e = $('e-harita'); e.scrollLeft = 0; });
@@ -883,16 +911,19 @@ function b2Adimlar() {
 }
 
 const b2 = {};
-function bolum2Baslat() {
-  Object.assign(b2, { adimlar: b2Adimlar(), i: -1, ilkDogru: 0, asama: null, yerlesen: {} });
+function bolum2Baslat() { aktiviteBaslat(2, b2Adimlar()); }
+function bolum3Baslat() { aktiviteBaslat(3, b3Adimlar()); }
+function aktiviteBaslat(no, adimlar) {
+  Object.assign(b2, { no, adimlar, i: -1, ilkDogru: 0, asama: null, yerlesen: {}, yol: YOL_KOK, yolSira: 0 });
   oyun.takimlar.forEach(t => t.puan = 0);
   git('bolum2');
   b2Sonraki();
 }
 function b2Sonraki() {
   b2.i++;
-  if (b2.i >= b2.adimlar.length) { $('devam2').hidden = true; return bolumBitir(2, b2.ilkDogru, b2.adimlar.length); }
+  if (b2.i >= b2.adimlar.length) { $('devam2').hidden = true; return bolumBitir(b2.no, b2.ilkDogru, b2.adimlar.length); }
   const q = b2.adimlar[b2.i];
+  if (q.yol) yolHazirla(q);
   b2.aktif = b2.i % oyun.takimlar.length; b2.bitti = false; b2.yanlis = 0; b2.secili = false;
   if (q.asama !== b2.asama) {
     b2.asama = q.asama; b2.yerlesen = {};
@@ -904,12 +935,20 @@ function b2Sonraki() {
   $('devam2').hidden = true;
   // Tepsi: sürüklenecek kart ya da gösterilen grup
   const tepsi = $('tepsi');
-  tepsi.innerHTML = q.kart ? `<div class="oyunKart" id="oyunKart" tabindex="0" role="button" aria-label="${q.ad} kartı"><img src="${q.kart}" alt="${q.ad}"></div>`
+  tepsi.innerHTML = q.kart ? `<div class="oyunKart${q.foto ? ' foto' : ''}" id="oyunKart" tabindex="0" role="button" aria-label="${q.ad} kartı"><img src="${q.kart}" alt="${q.ad}">${q.foto ? `<span class="kartAd">${q.ad}</span>` : ''}</div>`
     : q.goster ? q.goster.map(g => `<img src="${g}" alt="">`).join('') : '';
   // Hedefler
   const h = $('hedefler');
   h.className = 'hedefler' + (q.hedefler.length === 4 ? ' dort' : '');
-  h.innerHTML = q.hedefler.map(x => x.metin
+  $('yolSahne').hidden = !q.yol;
+  (q.yol ? $('yolSahne') : $('b2Alan')).append(h);
+  h.innerHTML = q.hedefler.map(x => x.tabela
+    ? `<button class="hedef secenek" data-id="${x.id}" aria-label="${x.ad}"><span class="tabelaBtn"><img src="${x.tabela}" alt=""></span></button>`
+    : x.kutu
+    ? `<button class="hedef kutu${x.numara ? ' sira' : ''}" data-id="${x.id}" aria-label="${x.ad}">
+        <span class="icinde">${(b2.yerlesen[x.id] || []).map(k => `<img src="${k}" alt="">`).join('')}</span>
+        <span class="plaka">${x.yazi ? `<img src="${x.yazi}" alt="">` : `<span class="numara yazi">${x.numara}</span>`}</span></button>`
+    : x.metin
     ? `<button class="hedef secenek" data-id="${x.id}"><span class="metinBtn yazi">${x.metin}</span></button>`
     : `<button class="hedef${x.sahne ? ' sahne' : ''}" data-id="${x.id}" aria-label="${x.ad}">
         <img class="hres" src="${x.resim}" alt="">${x.yazi ? `<span class="plaka"><img src="${x.yazi}" alt=""></span>` : ''}
@@ -972,7 +1011,7 @@ function kartGeri() {
 function kartGotur(id, sonra) {
   const k = $('oyunKart'), h = $('hedefler').querySelector(`[data-id="${id}"]`);
   if (!k || !h) return sonra();
-  const kr = k.getBoundingClientRect(), hr = (h.querySelector('.hres') || h).getBoundingClientRect();
+  const kr = k.getBoundingClientRect(), hr = (h.querySelector('.hres') || h.querySelector('.icinde') || h).getBoundingClientRect();
   const dx = (+k.dataset.dx || 0) + hr.left + hr.width / 2 - (kr.left + kr.width / 2);
   const dy = (+k.dataset.dy || 0) + hr.top + hr.height / 2 - (kr.top + kr.height / 2);
   k.classList.remove('geri', 'secili'); k.classList.add('gidiyor');
@@ -987,6 +1026,7 @@ function b2Sec(id) {
   const yerlestir = () => { if (q.kart) { (b2.yerlesen[q.d] = b2.yerlesen[q.d] || []).push(q.kart);
     const ic = $('hedefler').querySelector(`[data-id="${q.d}"] .icinde`); ic && ic.insertAdjacentHTML('beforeend', `<img src="${q.kart}" alt="">`); } };
   kartSecili(false);
+  if (q.yol) return yolSec(id, el, etiket);
   if (id === q.d) {
     t.puan += 1; if (!b2.yanlis) b2.ilkDogru++;
     cal('dogru'); el.classList.add('dogru');
@@ -1016,6 +1056,119 @@ function b2Bitir() {
   b2.bitti = true;
   $('hedefler').querySelectorAll('.hedef').forEach(x => x.disabled = true);
   setTimeout(() => { $('devam2').hidden = false; $('devam2').focus(); }, 900);
+}
+// ---------- Bölüm 3: Türkiye'nin Hazineleri (ders kitabı s.102-103, 113) ----------
+const ENDEMIK = [
+  { kart: 'varlik:f_vankedisi.webp', ad: 'Van kedisi' }, { kart: 'varlik:f_ankarakecisi.webp', ad: 'Ankara keçisi' },
+  { kart: 'varlik:f_kangal.webp', ad: 'Kangal köpeği' }, { kart: 'varlik:f_incikefali.webp', ad: 'İnci kefali' },
+  { kart: 'varlik:f_denizlihorozu.webp', ad: 'Denizli horozu' }, { kart: 'varlik:f_tazi.webp', ad: 'Türk tazısı' },
+  { kart: 'varlik:f_sirtlan.webp', ad: 'Çizgili sırtlan' }, { kart: 'varlik:f_turna.webp', ad: 'Turna' },
+  { kart: 'varlik:f_kardelen.webp', ad: 'Kardelen' }, { kart: 'varlik:f_terslale.webp', ad: 'Ters lale' },
+  { kart: 'varlik:f_sigla.webp', ad: 'Sığla ağacı' }, { kart: 'varlik:f_goknar.webp', ad: 'Kazdağı göknarı' },
+  { kart: 'varlik:f_datcahurmasi.webp', ad: 'Datça hurması' },
+];
+const YABANCI = [
+  { kart: 'varlik:f_panda.webp', ad: 'Dev panda', yer: 'Çin' },
+  { kart: 'varlik:f_kanguru.webp', ad: 'Kanguru', yer: 'Avustralya' },
+];
+const SANDIK = [
+  { id: 'tr', kutu: true, yazi: 'varlik:y_turkiye.webp', ad: 'Türkiye’nin hazinesi' },
+  { id: 'baska', kutu: true, yazi: 'varlik:y_baska.webp', ad: 'Başka ülke' },
+];
+const YARARLAR = {
+  beslenme: [
+    { kart: 'varlik:f_bal.webp', ad: 'Bal', a: 'Bal bir besindir. Biyoçeşitlilik beslenmemizi sağlar.' },
+    { kart: 'varlik:f_mantar.webp', ad: 'Mantar', a: 'Ormandan toplanan mantar bir besindir.' },
+    { kart: 'varlik:f_visne.webp', ad: 'Vişne', a: 'Vişne gibi meyveler beslenmemizi sağlar.' },
+    { kart: 'varlik:f_ceviz.webp', ad: 'Ceviz', a: 'Ceviz gibi kabuklu yemişler besindir.' }],
+  meslek: [
+    { kart: 'varlik:f_mobilya.webp', ad: 'Mobilyacılık', a: 'Ağaçların odunu mobilyacılıkta kullanılır.' },
+    { kart: 'varlik:f_sifali.webp', ad: 'İlaç yapımı', a: 'Şifalı bitkiler ilaç yapımında kullanılır.' }],
+  denge: [
+    { kart: 'varlik:f_yamac.webp', ad: 'Sel ve heyelanı önler', a: 'Ormanlar sel ve heyelanı önlemeye yardımcı olur.' },
+    { kart: 'varlik:f_hava.webp', ad: 'Havayı temizler', a: 'Ormanlar havanın temizlenmesinde önemli rol oynar.' }],
+};
+const YARAR_KUTU = [
+  { id: 'beslenme', kutu: true, yazi: 'varlik:y_beslenme.webp', ad: 'Beslenme' },
+  { id: 'meslek', kutu: true, yazi: 'varlik:y_meslek.webp', ad: 'Meslekler' },
+  { id: 'denge', kutu: true, yazi: 'varlik:y_denge.webp', ad: 'Doğal denge' },
+];
+const YARAR_IPUCU = { beslenme: 'Bunu yiyebilir miyiz?', meslek: 'Bunu kullanarak bir iş yapan meslekleri düşün.', denge: 'Ormanın doğaya ve afetlere etkisini düşün.' };
+// Kitaptaki Yeşil Vadi köyü örnek olayı (s.103): olayların sırası
+const ARI_ZINCIRI = [
+  { kart: 'varlik:f_kovan.webp', ad: 'Arılar hastalanıp azaldı.' },
+  { kart: 'varlik:f_cicek.webp', ad: 'Çiçek açan ağaçlar azaldı.' },
+  { kart: 'varlik:f_meyve.webp', ad: 'Bahçelerde meyve azaldı.' },
+  { kart: 'varlik:f_bal.webp', ad: 'Bal üretimi durdu.' },
+];
+const ARI_IPUCU = [
+  'Her şey arıların başına gelenle başladı.',
+  'Arılar çiçekleri dolaşır. Arılar azalınca önce çiçekler etkilendi.',
+  'Çiçekler azalınca ağaçlar daha az meyve verir.',
+  'Hikâyenin sonunda köylüler bal bulamadı.',
+];
+// Doğru-Yanlış Yolu (kitaptaki pekiştirme, s.113): her cümlenin doğru ve yanlış yolu ayrı bir cümleye çıkar
+const YOL_KOK = { s: 'Endemik canlılar yeryüzünde sadece belirli bir bölgede yaşar.', d: 'dogru',
+  D: { s: 'Kanuni Sultan Süleyman, 1539’da Edirne’de çevreyi koruma kanunu yayımlamıştır.', d: 'dogru',
+    D: { s: 'Arılar azalınca bahçelerde daha çok meyve olur.', d: 'yanlis', D: 1, Y: 2 },
+    Y: { s: 'Kardelen, Türkiye’nin endemik bitkilerindendir.', d: 'dogru', D: 3, Y: 4 } },
+  Y: { s: 'Bir canlının doğal yaşam alanına ekosistem denir.', d: 'yanlis',
+    D: { s: 'Hamsinin habitatı Karadeniz’dir.', d: 'dogru', D: 5, Y: 6 },
+    Y: { s: 'Ormanlar sel ve heyelanı önlemeye yardımcı olur.', d: 'dogru', D: 7, Y: 8 } } };
+const YOL_DOGRU_CIKIS = 2;
+const TABELALAR = [
+  { id: 'dogru', tabela: 'varlik:y_dogru.webp', ad: 'Doğru' },
+  { id: 'yanlis', tabela: 'varlik:y_yanlis.webp', ad: 'Yanlış' },
+];
+Object.assign(ASAMA_YAZI, { b1: 'varlik:a_hazine.webp', b2: 'varlik:a_yarar.webp', b3: 'varlik:a_arilar.webp', b4: 'varlik:a_dyyol.webp' });
+Object.assign(ASAMA_AD, { b1: 'Hazine mi?', b2: 'Ne işe yarar?', b3: 'Arılar kaybolursa', b4: 'Doğru yanlış yolu' });
+
+function b3Adimlar() {
+  const ad = [];
+  // 1. Endemik türler: 3 hazine + 2 başka ülke kartı
+  karistir([...karistir(ENDEMIK).slice(0, 3).map(k => ({ ...k, d: 'tr', i: `${k.ad}, yeryüzünde yalnızca ülkemizde yaşar.`,
+      a: `${k.ad}, Türkiye’nin endemik türlerindendir.` })),
+    ...YABANCI.map(k => ({ ...k, d: 'baska', i: `${k.ad}, ülkemizin doğasında kendiliğinden yaşamaz.`,
+      a: `${k.ad} ${k.yer}’ya özgüdür. O da endemiktir ama ${k.yer}’nın hazinesidir.` }))])
+    .forEach(k => ad.push({ asama: 'b1', foto: true, s: `${k.ad}: Türkiye’nin hazinesi mi, başka ülkenin mi?`, ...k, hedefler: SANDIK }));
+  // 2. Biyoçeşitlilik ne işe yarar? 2 beslenme, 1 meslek, 1 doğal denge
+  karistir([...karistir(YARARLAR.beslenme).slice(0, 2).map(k => ({ ...k, d: 'beslenme' })),
+    { ...sec1(YARARLAR.meslek), d: 'meslek' }, { ...sec1(YARARLAR.denge), d: 'denge' }])
+    .forEach(k => ad.push({ asama: 'b2', foto: true, s: `${k.ad}: biyoçeşitliliğin hangi yararı?`, ...k, i: YARAR_IPUCU[k.d], hedefler: YARAR_KUTU }));
+  // 3. Arılar kaybolursa: olayları sıraya diz (kartlar karışık gelir)
+  const yuvalar = [1, 2, 3, 4].map(n => ({ id: String(n), kutu: true, numara: n + '.', ad: n + '. olay' }));
+  karistir(ARI_ZINCIRI.map((k, n) => ({ ...k, d: String(n + 1), i: ARI_IPUCU[n], a: `${n + 1}. olay: ${k.ad}` })))
+    .forEach(k => ad.push({ asama: 'b3', foto: true, s: 'Yeşil Vadi köyünde arılar azaldı. Bu olay kaçıncı sırada oldu?', ...k, hedefler: yuvalar }));
+  // 4. Doğru-Yanlış Yolu: 3 çatal
+  [0, 1, 2].forEach(() => ad.push({ asama: 'b4', yol: true, hedefler: TABELALAR }));
+  return ad;
+}
+function yolHazirla(q) {
+  if (b2.yolSira === 0) b2.yol = YOL_KOK;
+  q.s = b2.yol.s; q.d = b2.yol.d;
+  const k = $('yolKasif'); k.className = 'yolKasif'; k.src = kasifResim(oyun.takimlar[b2.i % oyun.takimlar.length].kasif);
+  $('yolAdim').innerHTML = [0, 1, 2].map(n => `<i class="${n <= b2.yolSira ? 'on' : ''}"></i>`).join('');
+}
+function yolSec(id, el, etiket) {
+  const q = b2.adimlar[b2.i], t = oyun.takimlar[b2.aktif], dogru = id === q.d;
+  if (dogru) { t.puan += 1; b2.ilkDogru++; cal('dogru'); } else cal('yanlis');
+  el.classList.add(dogru ? 'dogru' : 'kapali');
+  $('yolKasif').classList.add(id === 'dogru' ? 'sol' : 'sag');
+  const sonraki = b2.yol[id === 'dogru' ? 'D' : 'Y'];
+  const aciklama = dogru ? 'Doğru! ' : `Bu cümle ${q.d === 'dogru' ? 'doğruydu' : 'yanlıştı'}. `;
+  if (typeof sonraki === 'number') {
+    const tamam = sonraki === YOL_DOGRU_CIKIS;
+    $('b2Metin').innerHTML = `${aciklama}<br><span class="cikisRozet"><img src="varlik:y_cikis.webp" alt="Çıkış"> ${sonraki}</span> ${tamam ? 'Hatasız yolu buldunuz!' : `Hatasız yol ${YOL_DOGRU_CIKIS}. çıkışa gider.`}`;
+  } else {
+    b2.yol = sonraki;
+    $('b2Metin').textContent = aciklama + 'Kâşif yola devam ediyor…';
+  }
+  b2.yolSira++;
+  $('b2Metin').classList.toggle('dogru', dogru);
+  b2SiraCiz();
+  if (dogru) { const c = $('b2Skor').querySelector(`[data-i="${b2.aktif}"]`); c && c.classList.add('kazandi'); }
+  $('b2Sira').innerHTML = etiket + (dogru ? '+1 puan!' : '0 puan');
+  b2Bitir();
 }
 $('devam2').onclick = () => { cal('tik'); b2Sonraki(); };
 $('sonucDevam').onclick = () => { cal('tik'); $('sonuc').hidden = true; haritaHazirla(); git('harita'); };
