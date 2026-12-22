@@ -258,6 +258,15 @@ button:focus-visible{outline:4px solid #fff;outline-offset:4px;border-radius:14p
 .hkart .yuz span{font:400 clamp(16px,2.3vh,26px)/1.15 'Lilita One',sans-serif;color:var(--ink);padding:6px;text-align:center}
 .hkart.tamam .yuz{box-shadow:0 0 0 4px #5f9e1d,0 0 22px 6px #fff6a8}
 .hkart.tamam{animation:kazandi .6s}
+.tSahne{position:relative;width:min(1150px,96vw,calc(50vh*16/9));aspect-ratio:16/9;border-radius:22px;overflow:hidden;box-shadow:0 0 0 6px #fffaf0,0 0 0 10px var(--ink),0 12px 0 10px rgba(40,25,10,.3);cursor:crosshair}
+.tSahne>img{width:100%;height:100%;object-fit:cover;display:block}
+.tNokta{position:absolute;transform:translate(-50%,-50%);border-radius:50%;background:transparent;border:0;cursor:crosshair}
+.tNokta.bulundu{border:6px solid #ffe14d;box-shadow:0 0 0 3px var(--ink),0 0 24px 6px #fff6a8;animation:kazandi .6s}
+.tNokta.goster{border:6px dashed #fff}
+.tNokta span{position:absolute;left:50%;top:100%;transform:translateX(-50%);white-space:nowrap;font:400 clamp(14px,2vh,22px)/1.1 'Lilita One',sans-serif;color:#fff;background:var(--ink);padding:3px 10px;border-radius:10px;margin-top:4px;display:none}
+.tNokta.bulundu span,.tNokta.goster span{display:block}
+.tIska{position:absolute;transform:translate(-50%,-50%);font:400 54px/1 'Lilita One',sans-serif;color:#e8322b;text-shadow:0 0 4px #fff,0 3px 0 var(--ink);pointer-events:none;animation:iskaSol 1.1s forwards}
+@keyframes iskaSol{0%{opacity:0;transform:translate(-50%,-50%) scale(.4)}20%{opacity:1;transform:translate(-50%,-50%) scale(1.1)}70%{opacity:1}100%{opacity:0}}
 .cikisRozet{display:inline-flex;align-items:center;gap:.3em;vertical-align:middle}
 .cikisRozet img{height:1.3em}
 .ikili{display:flex;gap:8px}
@@ -289,7 +298,7 @@ button:focus-visible{outline:4px solid #fff;outline-offset:4px;border-radius:14p
   .baslik{margin-top:70px}.baslik img{max-width:calc(100vw - 32px)}
   .kasifler{grid-template-columns:repeat(2,1fr);flex:none;padding-top:34px;row-gap:44px}.sira{font-size:22px}.kart .kres{height:140px}.kalem{right:-12px;width:48px}
   .alt{height:auto;width:min(70vw,300px)}
-  .kapilar{flex:none}.kapi .kres2{height:24vh}.soruMetin{font-size:20px}.soruPano .devam{height:56px;width:137px;bottom:-62px;right:-20px}.soruPano .devam img{height:26px}.e-bolum .skor{flex-wrap:nowrap;gap:4px}.e-bolum .skor .cad{display:none}.e-bolum .cip{border-width:6px 8px 8px}.e-bolum .cip>img{height:30px}.e-bolum .cip .cy{font-size:16px}.b2Alan{flex:none;padding-top:30px}.hedef.kutu .icinde{width:42vw;height:15vh}.hafiza{grid-template-columns:repeat(3,auto)}.hkart{width:28vw}.hedef.kutu.sira .icinde{width:40vw}.yolSahne{aspect-ratio:4/5;max-height:none}.oyunKart.foto img{max-width:70vw}.bolumUst{margin-top:70px}.bolumUst>img{max-width:calc(100vw - 120px);height:auto}.tepsi{height:15vh}.hedef .hres{height:14vh}.hedef.sahne .hres{height:22vh}.hedefler.dort{display:grid;grid-template-columns:repeat(2,auto);gap:8px 14px}
+  .kapilar{flex:none}.kapi .kres2{height:24vh}.soruMetin{font-size:20px}.soruPano .devam{height:56px;width:137px;bottom:-62px;right:-20px}.soruPano .devam img{height:26px}.e-bolum .skor{flex-wrap:nowrap;gap:4px}.e-bolum .skor .cad{display:none}.e-bolum .cip{border-width:6px 8px 8px}.e-bolum .cip>img{height:30px}.e-bolum .cip .cy{font-size:16px}.b2Alan{flex:none;padding-top:30px}.hedef.kutu .icinde{width:42vw;height:15vh}.hafiza{grid-template-columns:repeat(3,auto)}.hkart{width:28vw}.tNokta span{font-size:11px;padding:1px 5px}.tNokta.bulundu,.tNokta.goster{border-width:3px}.hedef.kutu.sira .icinde{width:40vw}.yolSahne{aspect-ratio:4/5;max-height:none}.oyunKart.foto img{max-width:70vw}.bolumUst{margin-top:70px}.bolumUst>img{max-width:calc(100vw - 120px);height:auto}.tepsi{height:15vh}.hedef .hres{height:14vh}.hedef.sahne .hres{height:22vh}.hedefler.dort{display:grid;grid-template-columns:repeat(2,auto);gap:8px 14px}
   .tsira{gap:4px}.tuslar{gap:4px}.tus{border-width:8px 6px 10px;font-size:18px;height:44px}
 }
 </style>
@@ -694,7 +703,7 @@ const BOLUMLER = [
   { no: 2, x: 12, y: 84, hazir: true },
   { no: 3, x: 33, y: 38, hazir: true },
   { no: 4, x: 53, y: 17, hazir: true },
-  { no: 5, x: 73, y: 56 },
+  { no: 5, x: 73, y: 56, hazir: true },
   { no: 6, x: 52, y: 43 },
   { no: 7, x: 91, y: 64 },
 ];
@@ -713,7 +722,7 @@ function haritaHazirla() {
   $('harita').querySelectorAll('.durak').forEach(d => d.onclick = () => {
     const b = BOLUMLER[d.dataset.no - 1];
     if (!b.hazir) { cal('tik'); goster('Bu bölüm çok yakında hazır olacak!'); return; }
-    cal('dogru'); ({ 1: bolum1Baslat, 2: bolum2Baslat, 3: bolum3Baslat, 4: bolum4Baslat })[b.no]();
+    cal('dogru'); ({ 1: bolum1Baslat, 2: bolum2Baslat, 3: bolum3Baslat, 4: bolum4Baslat, 5: bolum5Baslat })[b.no]();
   });
   skorCiz($('haritaSkor'), -1, 'toplam');
   requestAnimationFrame(() => { const e = $('e-harita'); e.scrollLeft = 0; });
@@ -927,6 +936,7 @@ const b2 = {};
 function bolum2Baslat() { aktiviteBaslat(2, b2Adimlar()); }
 function bolum3Baslat() { aktiviteBaslat(3, b3Adimlar()); }
 function bolum4Baslat() { aktiviteBaslat(4, b4Adimlar()); }
+function bolum5Baslat() { aktiviteBaslat(5, b5Adimlar()); }
 function aktiviteBaslat(no, adimlar) {
   Object.assign(b2, { no, adimlar, i: -1, ilkDogru: 0, ekToplam: 0, asama: null, yerlesen: {}, yol: YOL_KOK, yolSira: 0 });
   oyun.takimlar.forEach(t => t.puan = 0);
@@ -948,11 +958,12 @@ function b2Sonraki() {
   $('b2Metin').textContent = q.s; $('b2Metin').classList.remove('dogru');
   $('devam2').hidden = true;
   // Tepsi: sürüklenecek kart ya da gösterilen grup
-  const tepsi = $('tepsi');
+  const tepsi = $('tepsi'); tepsi.hidden = !!(q.avci || q.hafiza);
   tepsi.innerHTML = q.kart ? `<div class="oyunKart${q.foto ? ' foto' : ''}" id="oyunKart" tabindex="0" role="button" aria-label="${q.ad} kartı"><img src="${q.kart}" alt="${q.ad}">${q.foto ? `<span class="kartAd">${q.ad}</span>` : ''}</div>`
     : q.goster ? q.goster.map(g => `<img src="${g}"${q.foto ? ' class="gfoto"' : ''} alt="">`).join('') : '';
   // Hedefler
   const h = $('hedefler');
+  if (q.avci) { $('yolSahne').hidden = true; $('b2Alan').append(h); avciHazirla(q, h); b2SiraCiz('Sıra: '); return; }
   if (q.hafiza) { $('yolSahne').hidden = true; $('b2Alan').append(h); hafizaHazirla(q, h); b2SiraCiz('Sıra: '); return; }
   h.className = 'hedefler' + (q.hedefler.length === 4 ? ' dort' : '');
   $('yolSahne').hidden = !q.yol;
@@ -1282,6 +1293,104 @@ function hafizaAc(el, q) {
       b2.aktif = (b2.aktif + 1) % oyun.takimlar.length; b2SiraCiz('Sıra: ');
     }, 1100);
   }
+}
+// ---------- Bölüm 5: Tehdit Avcısı (ders kitabı s.107-108, 112) ----------
+const TEHDITLER = [
+  { kart: 'varlik:f_yangin.webp', ad: 'Orman yangını', c: 'Ormanda ateş yakmamak' },
+  { kart: 'varlik:f_avlanma.webp', ad: 'Aşırı avlanma', c: 'Av yasaklarına uymak' },
+  { kart: 'varlik:f_cop.webp', ad: 'Çevre kirliliği', c: 'Çöpleri geri dönüşüm kutusuna atmak' },
+  { kart: 'varlik:f_baca.webp', ad: 'Hava kirliliği', c: 'Fabrika bacalarına filtre takmak' },
+  { kart: 'varlik:f_kesim.webp', ad: 'Ormanların tahrip edilmesi', c: 'Kesilen ağaçların yerine fidan dikmek' },
+  { kart: 'varlik:f_sehir.webp', ad: 'Şehirleşme', c: 'Doğal alanlara bina yapmamak' },
+  { kart: 'varlik:f_aniz.webp', ad: 'Anız yakılması', c: 'Tarladaki anızı yakmamak' },
+  { kart: 'varlik:f_ilac.webp', ad: 'Aşırı tarım ilacı', c: 'Tarım ilacını az ve doğru kullanmak' },
+  { kart: 'varlik:f_maden.webp', ad: 'Madencilik', c: 'Maden alanını yeniden ağaçlandırmak' },
+];
+const KORUMALAR = [
+  { kart: 'varlik:f_fidan.webp', ad: 'Ağaçlandırma' },
+  { kart: 'varlik:f_kurtarma.webp', ad: 'Yaralı hayvanı kurtarma' },
+  { kart: 'varlik:f_geridonusum.webp', ad: 'Geri dönüşüm' },
+  { kart: 'varlik:f_sulakalan.webp', ad: 'Doğal alanı koruma' },
+  { kart: 'varlik:f_balikci.webp', ad: 'Küçük balığı denize bırakma' },
+  { kart: 'varlik:f_organik.webp', ad: 'Sürdürülebilir tarım' },
+];
+const TK_KUTU = [
+  { id: 'tehdit', kutu: true, yazi: 'varlik:y_tehdit.webp', ad: 'Tehdit' },
+  { id: 'koruma', kutu: true, yazi: 'varlik:y_koruma.webp', ad: 'Koruma' },
+];
+// Büyük sahnedeki saklı tehditler (x, y, çap: resim genişliğinin yüzdesi)
+const SAHNE_TEHDIT = [
+  { x: 14, y: 15, r: 13, ad: 'Orman yangını' },
+  { x: 85, y: 20, r: 13, ad: 'Hava kirliliği' },
+  { x: 48, y: 78, r: 14, ad: 'Çöp kirliliği' },
+  { x: 17, y: 72, r: 14, ad: 'Aşırı tarım ilacı' },
+  { x: 80, y: 53, r: 15, ad: 'Ağaç kesimi' },
+  { x: 78, y: 84, r: 15, ad: 'Aşırı avlanma' },
+];
+const DY5 = [
+  { s: 'Orman yangınları biyoçeşitliliği tehdit eder.', d: 'dogru', a: 'Yangında pek çok canlı ve yaşam alanı yok olur.' },
+  { s: 'Ağaçlandırma biyoçeşitliliği olumsuz etkiler.', d: 'yanlis', a: 'Ağaçlandırma biyoçeşitliliği olumlu etkiler.' },
+  { s: 'Dünya Biyolojik Çeşitlilik Günü 22 Mayıs’tır.', d: 'dogru', a: '22 Mayıs, Dünya Biyolojik Çeşitlilik Günü’dür.' },
+  { s: 'Fosil yakıtların kullanımı ekosistemleri olumsuz etkiler.', d: 'dogru', a: 'Kömür ve petrol kullanımı ekosistemlere zarar verir.' },
+  { s: 'İnsan faaliyetlerinin tamamı biyoçeşitliliği olumsuz etkiler.', d: 'yanlis', a: 'Fidan dikmek gibi bilinçli faaliyetler biyoçeşitliliği olumlu etkiler.' },
+  { s: 'Aşırı avlanma canlı türlerini tehlikeye sokar.', d: 'dogru', a: 'Aşırı avlanma türlerin sayısını hızla azaltır.' },
+  { s: 'Şehirleşme canlıların doğal yaşam alanlarını büyütür.', d: 'yanlis', a: 'Şehirleşme doğal yaşam alanlarını küçültür.' },
+];
+Object.assign(ASAMA_YAZI, { e1: 'varlik:a_tehditmi.webp', e2: 'varlik:a_tehdidibul.webp', e3: 'varlik:a_cozum.webp', e4: 'varlik:a_dogrumu.webp' });
+Object.assign(ASAMA_AD, { e1: 'Tehdit mi koruma mı', e2: 'Tehdidi bul', e3: 'Çözüm bul', e4: 'Doğru mu yanlış mı' });
+
+function b5Adimlar() {
+  const ad = [];
+  karistir([...karistir(TEHDITLER).slice(0, 2).map(k => ({ ...k, d: 'tehdit', i: 'Bu olay canlılara ve yaşam alanlarına zarar veriyor mu?', a: `${k.ad} biyoçeşitliliği tehdit eder.` })),
+    ...karistir(KORUMALAR).slice(0, 2).map(k => ({ ...k, d: 'koruma', i: 'Bu davranış doğaya yardım ediyor mu?', a: `${k.ad} biyoçeşitliliği korur.` }))])
+    .forEach(k => ad.push({ asama: 'e1', foto: true, s: `${k.ad}: tehdit mi, koruma mı?`, hedefler: TK_KUTU, ...k }));
+  ad.push({ asama: 'e2', avci: true, s: 'Resimde biyoçeşitliliği tehdit eden 6 şey saklı. Bulup dokun!', noktalar: SAHNE_TEHDIT });
+  karistir(TEHDITLER).slice(0, 3).forEach(t => {
+    const yanlis = karistir(TEHDITLER.filter(x => x !== t)).slice(0, 2).map(x => x.c);
+    ad.push({ asama: 'e3', foto: true, goster: [t.kart], s: `${t.ad}: en uygun çözüm hangisi?`, d: t.c,
+      i: `Hangisi doğrudan ${t.ad.toLocaleLowerCase('tr')} sorununu azaltır?`, a: `${t.ad} için: ${t.c}.`, hedefler: metinHedef(karistir([t.c, ...yanlis])) });
+  });
+  karistir(DY5).slice(0, 3).forEach(o => ad.push({ asama: 'e4', ...o, i: 'Cümledeki her kelimeyi dikkatle oku.', hedefler: TABELALAR }));
+  return ad;
+}
+function avciHazirla(q, h) {
+  Object.assign(b2, { aBulunan: 0, aKilit: false });
+  b2.ekToplam += q.noktalar.length - 1;
+  h.className = 'hedefler';
+  h.innerHTML = `<div class="tSahne"><img src="varlik:f_sahne5.webp" alt="Bir vadi manzarası">${q.noktalar.map((n, i) =>
+    `<button class="tNokta" data-i="${i}" aria-label="Saklı tehdit" style="left:${n.x}%;top:${n.y}%;width:${n.r}%;aspect-ratio:1"><span>${n.ad}</span></button>`).join('')}</div>`;
+  const sahne = h.querySelector('.tSahne');
+  sahne.onclick = e => {
+    if (b2.bitti || b2.aKilit) return;
+    const n = e.target.closest('.tNokta');
+    if (n && !n.classList.contains('bulundu')) return avciBul(n, q);
+    if (n) return;
+    const r = sahne.getBoundingClientRect();
+    avciIska(sahne, (e.clientX - r.left) / r.width * 100, (e.clientY - r.top) / r.height * 100);
+  };
+}
+function avciBul(n, q) {
+  const t = oyun.takimlar[b2.aktif], takimli = oyun.takimlar.length > 1;
+  const etiket = takimli ? `<b class="yazi" style="background:${t.renk}">${t.ad}</b> ` : '';
+  n.classList.add('bulundu'); n.disabled = true;
+  t.puan += 1; b2.ilkDogru++; b2.aBulunan++; cal('dogru');
+  b2SiraCiz();
+  const c = $('b2Skor').querySelector(`[data-i="${b2.aktif}"]`); c && c.classList.add('kazandi');
+  if (b2.aBulunan === q.noktalar.length) {
+    $('b2Metin').textContent = 'Harika! Altı tehdidin hepsini buldunuz. Bunları azaltmak hepimizin elinde.';
+    $('b2Metin').classList.add('dogru'); $('b2Sira').innerHTML = etiket + '+1 puan!';
+    b2Bitir();
+  } else $('b2Sira').innerHTML = etiket + `+1 puan! ${q.noktalar[n.dataset.i].ad} bulundu. Bir daha ara!`;
+}
+function avciIska(sahne, x, y) {
+  const t = oyun.takimlar[b2.aktif], takimli = oyun.takimlar.length > 1;
+  b2.aKilit = true; cal('yanlis');
+  sahne.insertAdjacentHTML('beforeend', `<span class="tIska" style="left:${x}%;top:${y}%">✕</span>`);
+  $('b2Sira').innerHTML = (takimli ? `<b class="yazi" style="background:${t.renk}">${t.ad}</b> ` : '') + 'Burada tehdit yok!';
+  setTimeout(() => {
+    sahne.querySelectorAll('.tIska').forEach(x => x.remove()); b2.aKilit = false;
+    b2.aktif = (b2.aktif + 1) % oyun.takimlar.length; b2SiraCiz('Sıra: ');
+  }, 1100);
 }
 $('devam2').onclick = () => { cal('tik'); b2Sonraki(); };
 $('sonucDevam').onclick = () => { cal('tik'); $('sonuc').hidden = true; haritaHazirla(); git('harita'); };
