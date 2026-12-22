@@ -161,7 +161,7 @@ button:focus-visible{outline:4px solid #fff;outline-offset:4px;border-radius:14p
 .e-bolum{justify-content:flex-start;gap:clamp(6px,1.4vh,18px);padding-bottom:max(12px,env(safe-area-inset-bottom,0px))}
 .bolumUst{display:flex;align-items:center;gap:18px;margin-top:4px}
 .bolumUst>img{height:clamp(34px,6vh,64px);width:auto;max-width:calc(100vw - 420px)}
-.sayacRozet{font-size:clamp(22px,3.4vh,38px);border-style:solid;border-width:8px 12px 10px;border-image:url(varlik:dugme_tas.webp) 46 fill/8px 12px 10px stretch;padding:0 6px}
+.sayacRozet{white-space:nowrap;flex:none;font-size:clamp(22px,3.4vh,38px);border-style:solid;border-width:8px 12px 10px;border-image:url(varlik:dugme_tas.webp) 46 fill/8px 12px 10px stretch;padding:0 6px}
 .soruPano{position:relative;width:min(1400px,92vw);border-style:solid;border-width:30px 36px 36px;border-image:url(varlik:dugme_tahta.webp) 52 60 64 fill/30px 36px 36px stretch;padding:0 10px;text-align:center;filter:drop-shadow(0 8px 0 rgba(40,25,10,.35))}
 .siraSatir{font-size:clamp(20px,3vh,32px);margin-bottom:4px;min-height:1.2em}
 .siraSatir b{font-weight:400;padding:0 .35em;border-radius:.4em;color:#fff}
@@ -182,8 +182,48 @@ button:focus-visible{outline:4px solid #fff;outline-offset:4px;border-radius:14p
 .kapi.yanlis{filter:grayscale(1) brightness(.75);opacity:.6;animation:salla .45s}
 .kapi:disabled{cursor:default}
 @keyframes salla{20%,60%{transform:translateX(-14px) rotate(-2deg)}40%,80%{transform:translateX(14px) rotate(2deg)}}
-#devamBtn{position:absolute;right:-10px;bottom:calc(-36px - min(10vh,90px));height:min(11vh,96px);aspect-ratio:459/187;z-index:4;animation:ekranGir .4s cubic-bezier(.3,1.5,.5,1),davet 2.6s ease-in-out .4s infinite}
+.devam{position:absolute;right:-10px;bottom:calc(-36px - min(10vh,90px));height:min(11vh,96px);aspect-ratio:459/187;z-index:4;animation:ekranGir .4s cubic-bezier(.3,1.5,.5,1),davet 2.6s ease-in-out .4s infinite}
 .e-bolum .skor{position:static;transform:none;max-width:100%}
+/* Bölüm 2: Doğa Gözlemcisi */
+.b2Alan{flex:1;width:min(1600px,100%);display:flex;flex-direction:column;align-items:center;justify-content:space-around;gap:clamp(4px,1vh,14px);min-height:0}
+.tepsi{height:clamp(110px,21vh,240px);display:flex;align-items:center;justify-content:center;gap:12px;position:relative}
+.tepsi:empty{display:none}
+.tepsi>img{height:80%;width:auto;filter:drop-shadow(0 6px 0 rgba(40,25,10,.3));animation:kartGel .5s cubic-bezier(.3,1.6,.5,1) both}
+.tepsi>img:nth-child(2){animation-delay:.12s}.tepsi>img:nth-child(3){animation-delay:.24s}
+.oyunKart{height:100%;touch-action:none;cursor:grab;position:relative;z-index:6;filter:drop-shadow(0 8px 0 rgba(40,25,10,.35));animation:kartGel .5s cubic-bezier(.3,1.6,.5,1)}
+.oyunKart img{height:100%;width:auto;pointer-events:none;display:block}
+.oyunKart.tutuluyor{cursor:grabbing;filter:drop-shadow(0 22px 12px rgba(40,25,10,.45));z-index:30}
+.oyunKart.geri{transition:transform .35s cubic-bezier(.3,1.5,.5,1)}
+.oyunKart.gidiyor{transition:transform .45s cubic-bezier(.5,0,.6,1),opacity .45s;opacity:0}
+.oyunKart.secili{animation:secKart 1s ease-in-out infinite;filter:drop-shadow(0 0 0 #fff) drop-shadow(0 0 18px #fff6a8)}
+.oyunKart.salla img{animation:salla .45s}
+.oyunKart:focus-visible{outline:5px solid #fff6a8;outline-offset:6px;border-radius:20px}
+@keyframes kartGel{from{transform:scale(0) rotate(-20deg)}}
+@keyframes secKart{50%{transform:scale(1.08)}}
+.hedefler{display:flex;justify-content:center;align-items:flex-end;gap:clamp(10px,2.2vw,40px);width:100%;flex-wrap:wrap}
+.hedef{position:relative;display:flex;flex-direction:column;align-items:center;gap:4px;transition:transform .15s,filter .25s,opacity .25s}
+.hedef .hres{height:clamp(100px,21vh,250px);width:auto;max-width:100%;filter:drop-shadow(0 8px 0 rgba(40,25,10,.35));transition:filter .2s}
+.hedef.sahne .hres{height:clamp(150px,36vh,420px)}
+.hedef .plaka{border-style:solid;border-width:10px 14px;border-image:url(varlik:dugme_tas.webp) 46 fill/10px 14px stretch;padding:2px 6px;margin-top:-18px;position:relative;filter:drop-shadow(0 5px 0 rgba(40,25,10,.35))}
+.hedef .plaka img{height:clamp(20px,3.4vh,38px);width:auto}
+.hedef .icinde{position:absolute;left:50%;top:30%;transform:translateX(-50%);display:flex;gap:2px;justify-content:center;width:96%;pointer-events:none}
+.hedef .icinde img{height:clamp(34px,6.5vh,72px);width:auto;animation:kartGel .4s cubic-bezier(.3,1.6,.5,1)}
+.hedef.uzerinde{transform:translateY(-8px) scale(1.05)}
+.hedef.uzerinde .hres,.hedef.dogru .hres{filter:drop-shadow(0 0 0 #fff) drop-shadow(0 0 20px #fff6a8)}
+.hedefler.bekliyor .hedef:not(.kapali){animation:bekle 1.2s ease-in-out infinite}
+@keyframes bekle{50%{transform:translateY(-6px)}}
+.hedef.kapali{filter:grayscale(1) brightness(.8);opacity:.55;cursor:default}
+.hedef.titre{animation:salla .45s}
+.hedef.dogru{transform:scale(1.06)}
+.hedef:disabled{cursor:default}
+.metinBtn{display:block;border-style:solid;border-width:14px 20px 18px;border-image:url(varlik:dugme_tas.webp) 46 fill/14px 20px 18px stretch;padding:4px 14px;font-size:clamp(24px,4vh,44px);min-width:6em;filter:drop-shadow(0 6px 0 rgba(40,25,10,.35))}
+.hedef.secenek:hover:not(:disabled) .metinBtn{transform:translateY(-4px)}
+.hedef.dogru .metinBtn{box-shadow:inset 0 -8px 0 #8cc43c;border-radius:14px}
+.secimSatir{flex-wrap:wrap}
+.ikili{display:flex;gap:8px}
+.ikiliBtn{border-style:solid;border-width:10px 12px;border-image:url(varlik:dugme_tas.webp) 46 fill/10px 12px stretch;padding:2px 4px;opacity:.5;transition:opacity .2s,transform .15s}
+.ikiliBtn img{height:clamp(20px,2.8vh,28px);width:auto}
+.ikiliBtn[aria-checked=true]{opacity:1;transform:translateY(-3px);filter:drop-shadow(0 4px 0 #8cc43c)}
 /* Sonuç */
 .sonucPano{width:min(760px,100%);text-align:center}
 .sonucPano h2 img{height:clamp(50px,8vh,80px)}
@@ -198,7 +238,7 @@ button:focus-visible{outline:4px solid #fff;outline-offset:4px;border-radius:14p
 .siralama .cip .sira{font-size:clamp(22px,3vh,32px);width:1.6em}
 .siralama .cip .cad{flex:1;text-align:left;max-width:none}
 .sonucPano .tahta{height:min(12vh,90px);aspect-ratio:459/187;margin:0 auto}
-@media (max-aspect-ratio:1/1){.e-harita{overflow-x:auto;overflow-y:hidden;align-items:flex-start}.e-harita .cip .cad{display:none}.e-harita .skor{flex-wrap:nowrap;gap:4px}.harita{position:relative;left:0;top:0;transform:none;width:auto;height:100%}.e-harita .skor{position:fixed;max-width:calc(100vw - 32px);bottom:90px}}
+@media (max-aspect-ratio:1/1){.e-harita{overflow-x:auto;overflow-y:hidden;align-items:flex-start}.e-harita .cip .cad{display:none}.e-harita .skor{flex-wrap:nowrap;gap:4px}.harita{position:relative;left:0;top:0;transform:none;width:auto;height:100%}.e-harita .skor{display:none}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media (max-aspect-ratio:4/3){.kasifler{grid-template-columns:repeat(3,1fr);row-gap:44px}.kart .kres{height:clamp(110px,20vh,260px)}}
 @media (max-width:600px){
@@ -209,7 +249,7 @@ button:focus-visible{outline:4px solid #fff;outline-offset:4px;border-radius:14p
   .baslik{margin-top:70px}.baslik img{max-width:calc(100vw - 32px)}
   .kasifler{grid-template-columns:repeat(2,1fr);flex:none;padding-top:34px;row-gap:44px}.sira{font-size:22px}.kart .kres{height:140px}.kalem{right:-12px;width:48px}
   .alt{height:auto;width:min(70vw,300px)}
-  .kapilar{flex:none}.kapi .kres2{height:24vh}.soruMetin{font-size:20px}#devamBtn{height:56px;bottom:-70px}
+  .kapilar{flex:none}.kapi .kres2{height:24vh}.soruMetin{font-size:20px}.soruPano .devam{height:56px;width:137px;bottom:-62px;right:-20px}.soruPano .devam img{height:26px}.e-bolum .skor{flex-wrap:nowrap;gap:4px}.e-bolum .skor .cad{display:none}.e-bolum .cip{border-width:6px 8px 8px}.e-bolum .cip>img{height:30px}.e-bolum .cip .cy{font-size:16px}.b2Alan{flex:none;padding-top:30px}.bolumUst{margin-top:70px}.bolumUst>img{max-width:calc(100vw - 120px);height:auto}.tepsi{height:15vh}.hedef .hres{height:14vh}.hedef.sahne .hres{height:22vh}.hedefler.dort{display:grid;grid-template-columns:repeat(2,auto);gap:8px 14px}
   .tsira{gap:4px}.tuslar{gap:4px}.tus{border-width:8px 6px 10px;font-size:18px;height:44px}
 }
 </style>
@@ -272,10 +312,25 @@ button:focus-visible{outline:4px solid #fff;outline-offset:4px;border-radius:14p
   <div class="soruPano">
     <div class="siraSatir yazi" id="siraSatir"></div>
     <div class="soruMetin" id="soruMetin" aria-live="polite"></div>
-    <button class="tahta" id="devamBtn" hidden><img src="varlik:yazi_devam.webp" alt="Devam"></button>
+    <button class="tahta devam" id="devamBtn" hidden><img src="varlik:yazi_devam.webp" alt="Devam"></button>
   </div>
   <div class="kapilar" id="kapilar"></div>
   <div class="skor" id="bolumSkor"></div>
+</section>
+
+<!-- 6. Bölüm 2: Doğa Gözlemcisi -->
+<section class="ekran e-bolum" id="e-bolum2" data-ad="bolum2" hidden>
+  <div class="bolumUst"><img id="b2Baslik" src="varlik:a_habitat.webp" alt=""><span class="sayacRozet yazi" id="b2Sayac"></span></div>
+  <div class="soruPano">
+    <div class="siraSatir yazi" id="b2Sira"></div>
+    <div class="soruMetin" id="b2Metin" aria-live="polite"></div>
+    <button class="tahta devam" id="devam2" hidden><img src="varlik:yazi_devam.webp" alt="Devam"></button>
+  </div>
+  <div class="b2Alan">
+    <div class="tepsi" id="tepsi"></div>
+    <div class="hedefler" id="hedefler"></div>
+  </div>
+  <div class="skor" id="b2Skor"></div>
 </section>
 
 <div class="ortu" id="sonuc" hidden>
@@ -304,6 +359,11 @@ button:focus-visible{outline:4px solid #fff;outline-offset:4px;border-radius:14p
     <h2><img src="varlik:yazi_ayarlar.webp" alt="Ayarlar"></h2>
     <div class="satir"><img src="varlik:yazi_efekt.webp" alt="Ses efektleri"><button class="anahtar" id="efektAnahtar" role="switch" aria-checked="true" aria-label="Ses efektleri"></button></div>
     <div class="satir"><img src="varlik:yazi_doga.webp" alt="Doğa sesleri"><button class="anahtar" id="dogaAnahtar" role="switch" aria-checked="true" aria-label="Doğa sesleri"></button></div>
+    <div class="satir secimSatir"><img src="varlik:y_kartyer.webp" alt="Kart yerleştirme">
+      <div class="ikili" role="radiogroup" aria-label="Kart yerleştirme">
+        <button class="ikiliBtn" role="radio" data-y="surukle"><img src="varlik:y_surukle.webp" alt="Sürükle-bırak"></button>
+        <button class="ikiliBtn" role="radio" data-y="dokun"><img src="varlik:y_dokun.webp" alt="Dokun-seç"></button>
+      </div></div>
     <button class="satirBtn" data-yakinda="Rozetlerim"><img class="ik" src="varlik:ikon_madalya.webp" alt=""><img class="yz" src="varlik:yazi_rozet.webp" alt="Rozetlerim"></button>
     <button class="satirBtn" data-yakinda="Öğretmen Köşesi"><img class="ik" src="varlik:ikon_kitap.webp" alt=""><img class="yz" src="varlik:yazi_ogretmen.webp" alt="Öğretmen Köşesi"></button>
   </div>
@@ -352,7 +412,7 @@ function kare(t) {
 requestAnimationFrame(kare);
 
 // Ayarlar (bu cihazda hatırlanır)
-const ayar = { efekt: true, doga: true, ses: true, takimSayisi: 4, adlar: {} };
+const ayar = { efekt: true, doga: true, ses: true, takimSayisi: 4, adlar: {}, yerlestir: 'surukle' };
 try { Object.assign(ayar, JSON.parse(localStorage.getItem('bm-ayar') || '{}')); } catch (e) {}
 const kaydet = () => { try { localStorage.setItem('bm-ayar', JSON.stringify(ayar)); } catch (e) {} };
 
@@ -403,6 +463,9 @@ $('kapatBtn').onclick = ayarKapat;
 ayarlar.onclick = e => { if (e.target === ayarlar) ayarKapat(); };
 $('efektAnahtar').onclick = () => { ayar.efekt = !ayar.efekt; kaydet(); sesGuncelle(); cal('tik'); };
 $('dogaAnahtar').onclick = () => { ayar.doga = !ayar.doga; kaydet(); sesGuncelle(); cal('tik'); };
+const yerlestirCiz = () => document.querySelectorAll('.ikiliBtn').forEach(b => b.setAttribute('aria-checked', b.dataset.y === ayar.yerlestir));
+document.querySelectorAll('.ikiliBtn').forEach(b => b.onclick = () => { ayar.yerlestir = b.dataset.y; kaydet(); yerlestirCiz(); cal('tik'); });
+yerlestirCiz();
 
 const bilgi = $('bilgi');
 let bilgiZaman;
@@ -418,7 +481,7 @@ $('tamBtn').onclick = async () => {
 };
 
 // ---------- Ekran akışı: Başlık → Mod → Kâşif → (Harita) ----------
-const GERI = { mod: 'baslik', kasif: 'mod', harita: 'kasif', bolum1: 'harita' };
+const GERI = { mod: 'baslik', kasif: 'mod', harita: 'kasif', bolum1: 'harita', bolum2: 'harita' };
 let ekran = 'baslik';
 function git(ad) {
   document.querySelectorAll('.ekran').forEach(e => e.hidden = e.dataset.ad !== ad);
@@ -587,7 +650,7 @@ function skorCiz(kap, aktif = -1, alan = 'puan') {
 // ---------- Harita ----------
 const BOLUMLER = [
   { no: 1, x: 17, y: 58, hazir: true },
-  { no: 2, x: 12, y: 84 },
+  { no: 2, x: 12, y: 84, hazir: true },
   { no: 3, x: 33, y: 38 },
   { no: 4, x: 53, y: 17 },
   { no: 5, x: 73, y: 56 },
@@ -609,7 +672,7 @@ function haritaHazirla() {
   $('harita').querySelectorAll('.durak').forEach(d => d.onclick = () => {
     const b = BOLUMLER[d.dataset.no - 1];
     if (!b.hazir) { cal('tik'); goster('Bu bölüm çok yakında hazır olacak!'); return; }
-    cal('dogru'); bolum1Baslat();
+    cal('dogru'); (b.no === 1 ? bolum1Baslat : bolum2Baslat)();
   });
   skorCiz($('haritaSkor'), -1, 'toplam');
   requestAnimationFrame(() => { const e = $('e-harita'); e.scrollLeft = 0; });
@@ -671,7 +734,7 @@ function sonrakiSoru() {
 function siraCiz(ek = '') {
   const t = oyun.takimlar[b1.aktif];
   $('siraSatir').innerHTML = oyun.takimlar.length > 1
-    ? `${ek}<b class="yazi" style="background:${t.renk}">${t.ad}</b>` : ek;
+    ? `${ek}<b class="yazi" style="background:${t.renk}">${t.ad}</b>` : (ek === 'Sıra: ' ? '' : ek);
   skorCiz($('bolumSkor'), oyun.takimlar.length > 1 ? b1.aktif : -1);
 }
 function kapiSec(k) {
@@ -717,11 +780,11 @@ function bitir() {
   setTimeout(() => { $('devamBtn').hidden = false; $('devamBtn').focus(); }, 900);
 }
 $('devamBtn').onclick = () => { cal('tik'); sonrakiSoru(); };
-function bolum1Bitir() {
+function bolum1Bitir() { $('devamBtn').hidden = true; bolumBitir(1, b1.ilkDogru, b1.sorular.length); }
+function bolumBitir(no, ilkDogru, toplam) {
   oyun.takimlar.forEach(t => t.toplam = (t.toplam || 0) + t.puan);
-  $('devamBtn').hidden = true;
-  const oran = b1.ilkDogru / b1.sorular.length, yildiz = oran >= .85 ? 3 : oran >= .6 ? 2 : 1;
-  oyun.bolumYildiz[1] = Math.max(oyun.bolumYildiz[1] || 0, yildiz);
+  const oran = ilkDogru / toplam, yildiz = oran >= .85 ? 3 : oran >= .6 ? 2 : 1;
+  oyun.bolumYildiz[no] = Math.max(oyun.bolumYildiz[no] || 0, yildiz);
   const ic = $('sonucIcerik');
   if (oyun.takimlar.length > 1) {
     const sira = oyun.takimlar.map((t, i) => ({ ...t, i })).sort((a, b) => b.puan - a.puan);
@@ -729,11 +792,232 @@ function bolum1Bitir() {
       <span class="sira yazi">${n + 1}.</span><img src="${kasifResim(t.kasif)}" alt=""><span class="cad yazi">${t.ad}</span>
       <span class="cy yazi">${t.puan} puan</span></div>`).join('')}</div>`;
   } else {
+    const p = oyun.takimlar[0].puan;
     ic.innerHTML = `<div class="sonucYildiz">${[1, 2, 3].map(i => `<img src="${i <= yildiz ? YILDIZ : YILDIZ_BOS}" alt="">`).join('')}</div>
-      <div class="sonucMetin">${b1.sorular.length} sorudan ${b1.ilkDogru} doğru: ${b1.ilkDogru} puan!${yildiz < 3 ? '<br>Tekrar oynayıp daha çok puan toplayabilirsin.' : ''}</div>`;
+      <div class="sonucMetin">${toplam} sorudan ${p} puan topladın!${p > ilkDogru ? `<br>${ilkDogru} tanesini ilk denemede bildin.` : ''}${yildiz < 3 ? '<br>Tekrar oynayıp yıldızlarını artırabilirsin.' : ''}</div>`;
   }
   cal('rozet'); $('sonuc').hidden = false; $('sonucDevam').focus();
 }
+// ---------- Bölüm 2: Doğa Gözlemcisi (ders kitabı s.100-102, 105) ----------
+const sec1 = a => a[Math.random() * a.length | 0];
+const HABITATLAR = [
+  { id: 'deniz', resim: 'varlik:h_deniz.webp', yazi: 'varlik:y_deniz.webp', ad: 'Deniz' },
+  { id: 'gol', resim: 'varlik:h_gol.webp', yazi: 'varlik:y_gol.webp', ad: 'Göl kıyısı' },
+  { id: 'orman', resim: 'varlik:h_orman.webp', yazi: 'varlik:y_orman.webp', ad: 'Orman' },
+  { id: 'dag', resim: 'varlik:h_dag.webp', yazi: 'varlik:y_dag.webp', ad: 'Dağ' },
+];
+const HABITAT_KART = {
+  deniz: [
+    { kart: 'varlik:k_hamsi.webp', ad: 'Hamsi', i: 'Hamsi bir balıktır, tuzlu suda yaşar.', a: 'Hamsinin habitatı denizdir. Örneğin Karadeniz.' },
+    { kart: 'varlik:k_yunus.webp', ad: 'Yunus', i: 'Yunus geniş ve tuzlu sularda yüzer.', a: 'Yunusun habitatı denizdir.' }],
+  gol: [{ kart: 'varlik:k_kurbaga.webp', ad: 'Kurbağa', i: 'Kurbağa hem suda hem karada yaşar.', a: 'Kurbağanın habitatı göl kıyısıdır.' }],
+  orman: [
+    { kart: 'varlik:k_sincap.webp', ad: 'Sincap', i: 'Sincap ağaçlarda yuva yapar.', a: 'Sincabın habitatı ormandır.' },
+    { kart: 'varlik:k_agackakan.webp', ad: 'Ağaçkakan', i: 'Ağaçkakan ağaç gövdelerinde yaşar.', a: 'Ağaçkakanın habitatı ormandır.' }],
+  dag: [{ kart: 'varlik:k_dagkecisi.webp', ad: 'Dağ keçisi', i: 'Dağ keçisi sarp kayalıklara tırmanır.', a: 'Dağ keçisinin habitatı dağlardır.' }],
+};
+const SEPET_CC = [
+  { id: 'canli', resim: 'varlik:sepet_canli.webp', yazi: 'varlik:y_canli.webp', ad: 'Canlı' },
+  { id: 'cansiz', resim: 'varlik:sepet_cansiz.webp', yazi: 'varlik:y_cansiz.webp', ad: 'Cansız' },
+];
+const CANLI_I = 'Canlılar beslenir, büyür ve çoğalır.', CANSIZ_I = 'Bu varlık beslenmez, büyümez ve çoğalmaz.';
+const CC_KART = {
+  canli: [
+    { kart: 'varlik:k_agac.webp', ad: 'Ağaç', a: 'Ağaç bir canlıdır.' },
+    { kart: 'varlik:k_mantar.webp', ad: 'Mantar', a: 'Mantar bir canlıdır.' },
+    { kart: 'varlik:k_serce.webp', ad: 'Serçe', a: 'Serçe bir canlıdır.' },
+    { kart: 'varlik:k_ugurbocegi.webp', ad: 'Uğur böceği', a: 'Uğur böceği bir canlıdır.' }],
+  cansiz: [
+    { kart: 'varlik:k_tas.webp', ad: 'Taş', a: 'Taş cansız bir varlıktır.' },
+    { kart: 'varlik:k_toprak.webp', ad: 'Toprak', a: 'Toprak cansız bir varlıktır.' },
+    { kart: 'varlik:k_su.webp', ad: 'Su', a: 'Su cansız bir varlıktır.' },
+    { kart: 'varlik:k_gunes.webp', ad: 'Güneş ışığı', a: 'Güneş ışığı cansız bir etkendir.' }],
+};
+const SEPET_BH = [
+  { id: 'bitki', resim: 'varlik:sepet_canli.webp', yazi: 'varlik:y_bitki.webp', ad: 'Bitki' },
+  { id: 'hayvan', resim: 'varlik:sepet_canli.webp', yazi: 'varlik:y_hayvan.webp', ad: 'Hayvan' },
+];
+const BH_KART = {
+  bitki: [
+    { kart: 'varlik:k_agac.webp', ad: 'Ağaç' }, { kart: 'varlik:k_papatya.webp', ad: 'Papatya' }, { kart: 'varlik:k_egrelti.webp', ad: 'Eğrelti otu' }],
+  hayvan: [
+    { kart: 'varlik:k_kelebek.webp', ad: 'Kelebek' }, { kart: 'varlik:k_serce.webp', ad: 'Serçe' }, { kart: 'varlik:k_sincap.webp', ad: 'Sincap' },
+    { kart: 'varlik:k_ugurbocegi.webp', ad: 'Uğur böceği' }, { kart: 'varlik:k_kurbaga.webp', ad: 'Kurbağa' }],
+};
+const OLCUTLER = [
+  { goster: ['varlik:k_kartal.webp', 'varlik:k_kelebek.webp', 'varlik:k_ari.webp'], s: 'Kartal, kelebek ve arı aynı gruba konmuş. Bu gruplandırmanın ölçütü ne?',
+    secenek: ['Uçabilenler', 'Suda yaşayanlar', 'Bitkiler'], i: 'Üçünün de kanatları var.', a: 'Ölçüt: uçabilen canlılar.' },
+  { goster: ['varlik:k_hamsi.webp', 'varlik:k_yunus.webp', 'varlik:k_kurbaga.webp'], s: 'Hamsi, yunus ve kurbağa aynı gruba konmuş. Bu gruplandırmanın ölçütü ne?',
+    secenek: ['Yüzebilenler', 'Uçabilenler', 'Ağaçta yaşayanlar'], i: 'Üçü de suda hareket edebilir.', a: 'Ölçüt: yüzebilen canlılar.' },
+];
+const ETKENLER = ['İklim', 'Su', 'Işık', 'Toprak yapısı', 'Yeryüzü şekilleri'];
+const SAHTE_ETKEN = ['Bankların rengi', 'Tabelalardaki yazılar', 'Haftanın günleri', 'Takvimdeki ay adı'];
+const SAHNELER = [{ id: 'park', resim: 'varlik:s_park.webp', ad: 'Şehir parkı', sahne: true }, { id: 'orman', resim: 'varlik:s_orman.webp', ad: 'Orman', sahne: true }];
+const ASAMA_YAZI = { a1: 'varlik:a_habitat.webp', a2: 'varlik:a_canli.webp', a3: 'varlik:a_grup.webp', a4: 'varlik:a_park.webp' };
+const ASAMA_AD = { a1: 'Habitat eşleştirme', a2: 'Canlı mı cansız mı?', a3: 'Gruplandırma', a4: 'Park mı orman mı?' };
+const metinHedef = arr => arr.map(m => ({ id: m, metin: m }));
+
+function b2Adimlar() {
+  const ad = [];
+  // 1. Habitat eşleştirme: her habitattan bir canlı
+  karistir(HABITATLAR.map(h => ({ ...sec1(HABITAT_KART[h.id]), d: h.id }))).forEach(k =>
+    ad.push({ asama: 'a1', s: `${k.ad} nerede yaşar? Onu habitatına yerleştir.`, ...k, hedefler: HABITATLAR }));
+  // 2. Orman ekosisteminde canlı / cansız: ikişer tane
+  const cc = karistir([...karistir(CC_KART.canli).slice(0, 2).map(k => ({ ...k, d: 'canli', i: CANLI_I })),
+    ...karistir(CC_KART.cansiz).slice(0, 2).map(k => ({ ...k, d: 'cansiz', i: CANSIZ_I }))]);
+  cc.forEach(k => ad.push({ asama: 'a2', s: `Ormandaki bu varlık canlı mı, cansız mı? (${k.ad})`, ...k, hedefler: SEPET_CC }));
+  // 3. Gruplandırma: ölçüt verilir (bitki / hayvan), sonra ölçüt bulunur
+  const bh = karistir([...karistir(BH_KART.bitki).slice(0, 2).map(k => ({ ...k, d: 'bitki', i: 'Bitkiler toprağa kök salar ve yer değiştirmez.', a: `${k.ad} bir bitkidir.` })),
+    ...karistir(BH_KART.hayvan).slice(0, 2).map(k => ({ ...k, d: 'hayvan', i: 'Hayvanlar yer değiştirebilir ve besinini dışarıdan alır.', a: `${k.ad} bir hayvandır.` }))]);
+  bh.forEach(k => ad.push({ asama: 'a3', s: `Ölçütümüz: bitki mi, hayvan mı? (${k.ad})`, ...k, hedefler: SEPET_BH }));
+  const o = sec1(OLCUTLER);
+  ad.push({ asama: 'a3', s: o.s, goster: o.goster, d: o.secenek[0], i: o.i, a: o.a, hedefler: metinHedef(karistir(o.secenek)) });
+  // 4. Park mı orman mı: karşılaştırma ve biyoçeşitliliği etkileyen etkenler
+  ad.push({ asama: 'a4', s: 'Hangisinde biyoçeşitlilik daha fazla?', d: 'orman', i: 'Hangisinde daha çok çeşit bitki ve hayvan görüyorsun?',
+    a: 'Ormanda canlı çeşidi parktakinden fazladır. Bu yüzden ormanın biyoçeşitliliği daha fazladır.', hedefler: SAHNELER });
+  const sahte = karistir(SAHTE_ETKEN);
+  karistir(ETKENLER).slice(0, 2).forEach((e, n) => ad.push({ asama: 'a4', s: 'Hangisi bir bölgedeki biyoçeşitliliği etkiler?', d: e,
+    i: 'Canlıların yaşamını etkileyen doğal etkenleri düşün.', a: `${e}, bir bölgedeki biyoçeşitliliği etkiler.`,
+    hedefler: metinHedef(karistir([e, sahte[n * 2], sahte[n * 2 + 1]])) }));
+  return ad;
+}
+
+const b2 = {};
+function bolum2Baslat() {
+  Object.assign(b2, { adimlar: b2Adimlar(), i: -1, ilkDogru: 0, asama: null, yerlesen: {} });
+  oyun.takimlar.forEach(t => t.puan = 0);
+  git('bolum2');
+  b2Sonraki();
+}
+function b2Sonraki() {
+  b2.i++;
+  if (b2.i >= b2.adimlar.length) { $('devam2').hidden = true; return bolumBitir(2, b2.ilkDogru, b2.adimlar.length); }
+  const q = b2.adimlar[b2.i];
+  b2.aktif = b2.i % oyun.takimlar.length; b2.bitti = false; b2.yanlis = 0; b2.secili = false;
+  if (q.asama !== b2.asama) {
+    b2.asama = q.asama; b2.yerlesen = {};
+    const bb = $('b2Baslik'); bb.src = ASAMA_YAZI[q.asama]; bb.alt = ASAMA_AD[q.asama];
+    bb.style.animation = 'none'; bb.offsetWidth; bb.style.animation = 'kartGel .5s cubic-bezier(.3,1.6,.5,1)';
+  }
+  $('b2Sayac').textContent = `${b2.i + 1} / ${b2.adimlar.length}`;
+  $('b2Metin').textContent = q.s; $('b2Metin').classList.remove('dogru');
+  $('devam2').hidden = true;
+  // Tepsi: sürüklenecek kart ya da gösterilen grup
+  const tepsi = $('tepsi');
+  tepsi.innerHTML = q.kart ? `<div class="oyunKart" id="oyunKart" tabindex="0" role="button" aria-label="${q.ad} kartı"><img src="${q.kart}" alt="${q.ad}"></div>`
+    : q.goster ? q.goster.map(g => `<img src="${g}" alt="">`).join('') : '';
+  // Hedefler
+  const h = $('hedefler');
+  h.className = 'hedefler' + (q.hedefler.length === 4 ? ' dort' : '');
+  h.innerHTML = q.hedefler.map(x => x.metin
+    ? `<button class="hedef secenek" data-id="${x.id}"><span class="metinBtn yazi">${x.metin}</span></button>`
+    : `<button class="hedef${x.sahne ? ' sahne' : ''}" data-id="${x.id}" aria-label="${x.ad}">
+        <img class="hres" src="${x.resim}" alt="">${x.yazi ? `<span class="plaka"><img src="${x.yazi}" alt=""></span>` : ''}
+        <span class="icinde">${(b2.yerlesen[x.id] || []).map(k => `<img src="${k}" alt="">`).join('')}</span></button>`).join('');
+  h.querySelectorAll('.hedef').forEach(el => el.onclick = () => hedefTikla(el));
+  if (q.kart) kartHazirla($('oyunKart'));
+  b2SiraCiz('Sıra: ');
+}
+function b2SiraCiz(ek = '') {
+  const t = oyun.takimlar[b2.aktif];
+  $('b2Sira').innerHTML = oyun.takimlar.length > 1 ? `${ek}<b class="yazi" style="background:${t.renk}">${t.ad}</b>` : (ek === 'Sıra: ' ? '' : ek);
+  skorCiz($('b2Skor'), oyun.takimlar.length > 1 ? b2.aktif : -1);
+}
+function hedefTikla(el) {
+  if (b2.bitti || el.classList.contains('kapali')) return;
+  const q = b2.adimlar[b2.i];
+  if (q.kart && !b2.secili) {
+    cal('tik'); goster(ayar.yerlestir === 'surukle' ? 'Kartı tutup bu alana sürükle.' : 'Önce karta dokun.'); return;
+  }
+  b2Sec(el.dataset.id);
+}
+function kartSecili(v) {
+  b2.secili = v; const k = $('oyunKart');
+  k && k.classList.toggle('secili', v); $('hedefler').classList.toggle('bekliyor', v);
+}
+function kartHazirla(k) {
+  let dx = 0, dy = 0;
+  k.onclick = () => { if (ayar.yerlestir === 'dokun' && !b2.bitti) { cal('tik'); kartSecili(!b2.secili); } };
+  k.onkeydown = e => { if ((e.key === 'Enter' || e.key === ' ') && !b2.bitti) { e.preventDefault(); cal('tik'); kartSecili(!b2.secili); } };
+  k.onpointerdown = e => {
+    if (ayar.yerlestir !== 'surukle' || b2.bitti) return;
+    e.preventDefault(); k.setPointerCapture(e.pointerId);
+    const x0 = e.clientX, y0 = e.clientY;
+    k.classList.add('tutuluyor'); k.classList.remove('geri'); cal('tik');
+    k.onpointermove = ev => {
+      dx = ev.clientX - x0; dy = ev.clientY - y0;
+      k.style.transform = `translate(${dx}px,${dy}px) scale(1.08) rotate(${Math.max(-8, Math.min(8, dx / 30))}deg)`;
+      const hb = hedefBul(ev.clientX, ev.clientY);
+      $('hedefler').querySelectorAll('.hedef').forEach(x => x.classList.toggle('uzerinde', x === hb));
+    };
+    k.onpointerup = k.onpointercancel = ev => {
+      k.onpointermove = k.onpointerup = k.onpointercancel = null;
+      k.classList.remove('tutuluyor');
+      $('hedefler').querySelectorAll('.uzerinde').forEach(x => x.classList.remove('uzerinde'));
+      const hb = Math.hypot(dx, dy) > 12 ? hedefBul(ev.clientX, ev.clientY) : null;
+      k.dataset.dx = dx; k.dataset.dy = dy;
+      if (hb) b2Sec(hb.dataset.id); else kartGeri();
+    };
+  };
+}
+function hedefBul(x, y) {
+  return [...$('hedefler').querySelectorAll('.hedef:not(.kapali)')].find(h => {
+    const r = h.getBoundingClientRect(); return x > r.left - 10 && x < r.right + 10 && y > r.top - 10 && y < r.bottom + 10;
+  });
+}
+function kartGeri() {
+  const k = $('oyunKart'); if (!k) return;
+  k.classList.add('geri'); k.style.transform = ''; k.dataset.dx = k.dataset.dy = 0;
+}
+function kartGotur(id, sonra) {
+  const k = $('oyunKart'), h = $('hedefler').querySelector(`[data-id="${id}"]`);
+  if (!k || !h) return sonra();
+  const kr = k.getBoundingClientRect(), hr = (h.querySelector('.hres') || h).getBoundingClientRect();
+  const dx = (+k.dataset.dx || 0) + hr.left + hr.width / 2 - (kr.left + kr.width / 2);
+  const dy = (+k.dataset.dy || 0) + hr.top + hr.height / 2 - (kr.top + kr.height / 2);
+  k.classList.remove('geri', 'secili'); k.classList.add('gidiyor');
+  k.style.transform = `translate(${dx}px,${dy}px) scale(.3)`;
+  setTimeout(sonra, 430);
+}
+function b2Sec(id) {
+  if (b2.bitti) return;
+  const q = b2.adimlar[b2.i], t = oyun.takimlar[b2.aktif], takimli = oyun.takimlar.length > 1;
+  const etiket = takimli ? `<b class="yazi" style="background:${t.renk}">${t.ad}</b> ` : '';
+  const el = $('hedefler').querySelector(`[data-id="${CSS.escape(id)}"]`);
+  const yerlestir = () => { if (q.kart) { (b2.yerlesen[q.d] = b2.yerlesen[q.d] || []).push(q.kart);
+    const ic = $('hedefler').querySelector(`[data-id="${q.d}"] .icinde`); ic && ic.insertAdjacentHTML('beforeend', `<img src="${q.kart}" alt="">`); } };
+  kartSecili(false);
+  if (id === q.d) {
+    t.puan += 1; if (!b2.yanlis) b2.ilkDogru++;
+    cal('dogru'); el.classList.add('dogru');
+    kartGotur(q.d, yerlestir);
+    $('b2Metin').textContent = 'Doğru! ' + q.a; $('b2Metin').classList.add('dogru');
+    b2SiraCiz();
+    const c = $('b2Skor').querySelector(`[data-i="${b2.aktif}"]`); c && c.classList.add('kazandi');
+    $('b2Sira').innerHTML = etiket + '+1 puan!';
+    b2Bitir();
+  } else if (!b2.yanlis) {
+    b2.yanlis = 1; cal('yanlis');
+    el.classList.add('kapali', 'titre'); setTimeout(() => el.classList.remove('titre'), 500);
+    const k = $('oyunKart'); if (k) { kartGeri(); k.classList.add('salla'); setTimeout(() => k.classList.remove('salla'), 500); }
+    $('b2Metin').innerHTML = '';
+    $('b2Metin').append(q.s, Object.assign(document.createElement('span'), { className: 'ipucu', textContent: 'İpucu: ' + q.i }));
+    $('b2Sira').innerHTML = etiket + 'Olmadı! İpucunu oku, bir daha dene.';
+  } else {
+    cal('yanlis'); el.classList.add('kapali', 'titre');
+    const dg = $('hedefler').querySelector(`[data-id="${CSS.escape(q.d)}"]`);
+    setTimeout(() => { dg.classList.add('dogru'); kartGotur(q.d, yerlestir); }, 500);
+    $('b2Metin').textContent = 'Doğru cevap: ' + q.a;
+    $('b2Sira').innerHTML = etiket + 'Olmadı! 0 puan';
+    b2Bitir();
+  }
+}
+function b2Bitir() {
+  b2.bitti = true;
+  $('hedefler').querySelectorAll('.hedef').forEach(x => x.disabled = true);
+  setTimeout(() => { $('devam2').hidden = false; $('devam2').focus(); }, 900);
+}
+$('devam2').onclick = () => { cal('tik'); b2Sonraki(); };
 $('sonucDevam').onclick = () => { cal('tik'); $('sonuc').hidden = true; haritaHazirla(); git('harita'); };
 }
 </script>
