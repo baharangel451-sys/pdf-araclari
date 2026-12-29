@@ -28,22 +28,23 @@ const satir = (y, hucre, ad, ust, alt) => `${hucre(y)}
  ${cekirdek(68, y)}${kromozom(175, y)}${dna(y)}
  <text x="68" y="${y+62}" class="e">${ad}</text>
  ${ayrac(X0+4*DX-10, X0+7*DX+10, y-52, -1, ust)}${alt ? ayrac(X0-10, X0+(N-1)*DX+10, y+52, 1, alt) : ''}`;
-const svg = `<svg viewBox="0 0 566 366" width="566" xmlns="http://www.w3.org/2000/svg">${satir(95, kas, 'Kas hücresi', 'L', 'K')}${satir(300, deri, 'Deri hücresi', 'M', '')}</svg>`;
+const svg = `<svg viewBox="0 0 566 520" width="566" xmlns="http://www.w3.org/2000/svg">${satir(95, kas, "Elif'in kas hücresi", 'L', 'K')}${satir(278, deri, "Elif'in deri hücresi", 'M', '')}${satir(434, deri, "Can'ın deri hücresi", 'R', '')}<text x="564" y="514" class="n">Şekil temsilîdir.</text></svg>`;
 const html = `<!doctype html><html lang="tr"><meta charset="utf-8"><title>DNA, kromozom ve gen sorusu</title><style>
 @page{size:A4;margin:18mm 0 0 0}body{margin:0;background:#fff}
 #s{width:610px;margin:auto;padding:24px 26px;font:17px/1.45 "Liberation Sans",Arial,sans-serif;color:#111;display:flex;gap:10px}
 .no{font-weight:700;color:#0b8a8f}p{margin:0 0 10px}svg{display:block;margin:4px 0 12px}
 .h{font:700 18px "Liberation Sans",Arial;text-anchor:middle}.e{font:16px "Liberation Sans",Arial;text-anchor:middle}
+.n{font:italic 13px "Liberation Sans",Arial;text-anchor:end}
 .o{display:grid;grid-template-columns:28px 1fr;row-gap:4px;margin-bottom:12px}
 .c{display:grid;grid-template-columns:1fr 1fr;row-gap:6px}</style>
 <div id="s"><div class="no">12.</div><div>
-<p>Bir araştırmacı, Elif'in kas ve deri hücrelerindeki aynı kromozomu incelemiştir. Bu kromozomdaki DNA'nın yapısı şekilde K, L ve M harfleri kullanılarak gösterilmiştir.</p>
+<p>Bir araştırmacı, Elif'in kas ve deri hücreleri ile Can'ın deri hücresindeki göz rengi genini incelemiştir. İncelenen yapılar şekilde K, L, M ve R harfleri kullanılarak gösterilmiştir.</p>
 ${svg}
-<p>L ve M bölümleri, Elif'in göz rengiyle ilgili kalıtsal bilgiyi taşımaktadır. Araştırmacı, Can'ın deri hücresinde göz rengiyle ilgili aynı geni de incelemiş ve bu geni R olarak adlandırmıştır. İncelenen hücrelerde mutasyon gerçekleşmemiştir.</p>
+<p>L, M ve R göz rengi genini göstermektedir. L ve M, Elif'in aynı kromozomunda bulunmaktadır. İncelenen hücrelerde mutasyon gerçekleşmemiştir.</p>
 <p>Buna göre,</p>
-<div class="o"><span>I.</span><span>K, birçok gen içeren bir DNA molekülüdür.</span><span>II.</span><span>L ile M'nin nükleotit dizilimleri aynıdır.</span><span>III.</span><span>R'nin nükleotit dizilimi, L'nin nükleotit diziliminden kesinlikle farklıdır.</span></div>
+<div class="o"><span>I.</span><span>K'nin nükleotit sayısı, L'nin nükleotit sayısından fazladır.</span><span>II.</span><span>L ile M'nin nükleotit dizilimleri aynıdır.</span><span>III.</span><span>L ile R, farklı kişilere ait oldukları için farklı nükleotit dizilimine sahip olmak zorundadır.</span></div>
 <p><b>yargılarından hangileri doğrudur?</b></p>
-<div class="c"><span>A) Yalnız II</span><span>B) I ve II</span><span>C) II ve III</span><span>D) I, II ve III</span></div>
+<div class="c"><span>A) Yalnız I</span><span>B) I ve II</span><span>C) II ve III</span><span>D) I, II ve III</span></div>
 </div></div></html>`;
 (async () => {
   const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 700, height: 900 }, deviceScaleFactor: 3 });
